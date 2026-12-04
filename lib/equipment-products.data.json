@@ -1,0 +1,4561 @@
+[
+  {
+    "slug": "sr-s10",
+    "model": "SR-S10",
+    "name": "Portable SF6 Gas Recovery Unit",
+    "category": "Recovery & treatment",
+    "tag": "Gas Recovery · Vacuum Pumping",
+    "summary": "Compact SF6 gas recovery unit with integrated vacuum pumping for equipment maintenance in confined spaces.",
+    "images": [
+      {
+        "src": "/images/services/equipment/sr-s10/01.png",
+        "alt": "SR-S10 Portable SF6 Gas Recovery Unit"
+      },
+      {
+        "src": "/images/services/equipment/sr-s10/02.png",
+        "alt": "SR-S10 Portable SF6 Gas Recovery Unit — view 2"
+      },
+      {
+        "src": "/images/services/equipment/sr-s10/03.png",
+        "alt": "SR-S10 Portable SF6 Gas Recovery Unit — view 3"
+      }
+    ],
+    "keySpecifications": [
+      {
+        "name": "Oil-free compressor displacement",
+        "value": "4 m³/h"
+      },
+      {
+        "name": "Final output pressure",
+        "value": "50 bar"
+      },
+      {
+        "name": "Vacuum pump speed",
+        "value": "17 m³/h"
+      },
+      {
+        "name": "Ultimate vacuum",
+        "value": "≤0.1 mbar"
+      }
+    ],
+    "overview": [
+      {
+        "type": "paragraph",
+        "text": "The SR-S10 Portable SF6 Gas Recovery Unit combines gas recovery and vacuum pumping in a compact unit. It supports maintenance of small SF6-filled equipment where access is limited, including switchgear rooms and distributed industrial installations."
+      },
+      {
+        "type": "heading",
+        "text": "Recovery and vacuum pumping"
+      },
+      {
+        "type": "paragraph",
+        "text": "The oil-free compressor has a displacement of 4 m³/h and a final output pressure of 50 bar. The separate two-stage oil-sealed vacuum pump has a pumping speed of 17 m³/h and an ultimate vacuum of ≤0.1 mbar. A vacuum gauge displays pressure during evacuation. The unit uses air cooling, and its filter removes moisture, decomposition products, and solid particles, with a filtration particle size of ≤1 μm."
+      },
+      {
+        "type": "heading",
+        "text": "Pressure monitoring and protection"
+      },
+      {
+        "type": "paragraph",
+        "text": "Inlet and outlet pressure gauges allow operators to monitor working pressures. An inlet-line pressure regulator controls the pressure supplied to the recovery system. A pressure switch at the compressor discharge provides pressure protection, while a check valve helps prevent reverse flow. Operation must remain within the specified equipment limits."
+      },
+      {
+        "type": "heading",
+        "text": "Hoses and connections"
+      },
+      {
+        "type": "paragraph",
+        "text": "The recovery hose is DN13 and 10 m long. The refill hose is DN13 and 3 m long. Each hose has a DN20 self-sealing connector at one end and a ball valve with a cylinder connector at the other end. DN13 identifies the hose size; DN20 identifies the self-sealing connector size."
+      }
+    ],
+    "applications": [
+      "Maintenance of small SF6 switches and gas compartments in switchgear rooms",
+      "Servicing of equipment distributed across metallurgical plants",
+      "On-site maintenance and emergency response involving SF6 equipment in petrochemical facilities"
+    ],
+    "features": [
+      "Integrated gas recovery and vacuum pumping",
+      "Oil-free compressor and two-stage oil-sealed vacuum pump",
+      "Real-time vacuum indication and inlet and outlet pressure gauges",
+      "Inlet-line pressure regulator",
+      "Self-sealing external connectors",
+      "Compressor discharge pressure switch and check valve",
+      "Air cooling and filtration of moisture, decomposition products, and solid particles"
+    ],
+    "specificationGroups": [
+      {
+        "title": "Recovery, Vacuum & Filtration",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Oil-free compressor displacement",
+            "4 m³/h"
+          ],
+          [
+            "Final output pressure",
+            "50 bar"
+          ],
+          [
+            "Vacuum pump speed",
+            "17 m³/h"
+          ],
+          [
+            "Ultimate vacuum",
+            "≤0.1 mbar"
+          ],
+          [
+            "Filter",
+            "Removes moisture, decomposition products, and solid particles"
+          ],
+          [
+            "Filtration particle size",
+            "≤1 μm"
+          ],
+          [
+            "Cooling method",
+            "Air-cooled"
+          ]
+        ]
+      },
+      {
+        "title": "Gauges, Hoses & Power",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Inlet pressure gauge range",
+            "−1 to 10 bar"
+          ],
+          [
+            "Outlet pressure gauge range",
+            "0–70 bar"
+          ],
+          [
+            "Vacuum gauge range",
+            "0.001–1,000 mbar"
+          ],
+          [
+            "Recovery hose",
+            "DN13 × 10 m; one end: DN20 self-sealing connector; other end: ball valve and cylinder connector"
+          ],
+          [
+            "Refill hose",
+            "DN13 × 3 m; one end: DN20 self-sealing connector; other end: ball valve and cylinder connector"
+          ],
+          [
+            "Power supply",
+            "Three-phase, five-wire; 380 V AC, 50 Hz"
+          ],
+          [
+            "Dimensions (L × W × H)",
+            "1,020 × 550 × 700 mm"
+          ]
+        ]
+      }
+    ],
+    "specificationNotes": [],
+    "faqs": [
+      {
+        "question": "Does the SR-S10 provide both gas recovery and vacuum pumping?",
+        "answer": "Yes. It combines an oil-free recovery compressor with a separate two-stage oil-sealed vacuum pump."
+      },
+      {
+        "question": "Why do the hose specifications include both DN13 and DN20?",
+        "answer": "DN13 is the hose size, while DN20 is the self-sealing connector size. The recovery hose is 10 m long, and the refill hose is 3 m long."
+      },
+      {
+        "question": "How can operators monitor the process?",
+        "answer": "Inlet and outlet pressure gauges show working pressures. The vacuum gauge displays pressure during evacuation."
+      },
+      {
+        "question": "What pressure protection is provided?",
+        "answer": "An inlet-line regulator controls pressure entering the recovery system. A compressor discharge pressure switch and check valve provide pressure protection and help prevent reverse flow."
+      }
+    ],
+    "categorySlug": "recovery-treatment",
+    "categoryOrder": 0,
+    "cardImage": "/images/services/equipment/sr-s10/01-card.png"
+  },
+  {
+    "slug": "sf-jfc-plus",
+    "model": "SF-JFC+",
+    "name": "Mobile SF6 Gas Filling Unit",
+    "category": "Evacuation & refilling",
+    "tag": "Cylinder Heating · Integrated Weighing",
+    "summary": "Hand-pushed SF6 filling unit with cylinder heating, weighing and adjustable pressure for filling GIS and other SF6-filled electrical equipment.",
+    "images": [
+      {
+        "src": "/images/services/equipment/sf-jfc-plus/01.png",
+        "alt": "SF-JFC+ Mobile SF6 Gas Filling Unit"
+      },
+      {
+        "src": "/images/services/equipment/sf-jfc-plus/02.png",
+        "alt": "SF-JFC+ Mobile SF6 Gas Filling Unit — view 2"
+      },
+      {
+        "src": "/images/services/equipment/sf-jfc-plus/03.png",
+        "alt": "SF-JFC+ Mobile SF6 Gas Filling Unit — view 3"
+      }
+    ],
+    "keySpecifications": [
+      {
+        "name": "Pressure Adjustment Range",
+        "value": "0–1.6 MPa"
+      },
+      {
+        "name": "Cylinder Capacity",
+        "value": "40 L"
+      },
+      {
+        "name": "Weighing Range",
+        "value": "0–200 kg"
+      },
+      {
+        "name": "Rated Power",
+        "value": "1.5 kW"
+      }
+    ],
+    "overview": [
+      {
+        "type": "heading",
+        "text": "Mobile cylinder filling"
+      },
+      {
+        "type": "paragraph",
+        "text": "The SF-JFC+ is a hand-pushed SF6 filling unit designed for use with a 40 L gas cylinder. Two 10-inch PU wheels allow the unit to be moved between filling locations. The compact layout combines cylinder support, heating, weighing and pressure adjustment."
+      },
+      {
+        "type": "heading",
+        "text": "Heating, weighing and pressure control"
+      },
+      {
+        "type": "paragraph",
+        "text": "The cylinder heating system supports gas withdrawal when low temperatures reduce the available cylinder pressure. The integrated scale displays cylinder weight during filling, allowing operators to monitor changes in gas mass. A pressure-regulating valve adjusts the delivery pressure to suit the connected equipment. The unit provides an adjustable pressure range of 0–1.6 MPa."
+      }
+    ],
+    "applications": [
+      "SF6 filling and refilling of GIS, ring main units and other SF6-filled electrical equipment",
+      "On-site filling operations requiring a mobile cylinder platform, heating, weighing and pressure adjustment",
+      "Pressure-controlled SF6 top-ups during switchgear commissioning."
+    ],
+    "features": [
+      "Hand-pushed design with two 10-inch polyurethane (PU) wheels for site mobility",
+      "Cylinder heating to support SF6 gas delivery at low ambient temperatures",
+      "Integrated weighing system that displays the cylinder weight during filling",
+      "Pressure-regulating valve for adjusting the SF6 delivery pressure",
+      "Separate heating, weighing and pressure-adjustment functions"
+    ],
+    "specificationGroups": [
+      {
+        "title": "Gas Filling and Cylinder",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Pressure adjustment range",
+            "0–1.6 MPa"
+          ],
+          [
+            "Cylinder specification",
+            "40 L"
+          ],
+          [
+            "Pressure regulation",
+            "Pressure-regulating valve"
+          ]
+        ]
+      },
+      {
+        "title": "Weighing and Heating",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Weighing range",
+            "0–200 kg"
+          ],
+          [
+            "Weighing display",
+            "Cylinder weight displayed during filling"
+          ],
+          [
+            "Cylinder heating",
+            "Equipped"
+          ]
+        ]
+      },
+      {
+        "title": "Electrical and Mechanical",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Power",
+            "1.5 kW"
+          ],
+          [
+            "Power supply",
+            "220 VAC, 50 Hz"
+          ],
+          [
+            "Mobility",
+            "Hand-pushed; two 10-inch PU wheels"
+          ],
+          [
+            "Weight",
+            "60 kg"
+          ],
+          [
+            "Certification",
+            "CE certified (as stated in supplied specifications)"
+          ]
+        ]
+      }
+    ],
+    "specificationNotes": [],
+    "faqs": [
+      {
+        "question": "What is the SF-JFC+ used for?",
+        "answer": "It is used to fill and refill SF6 gas in GIS, ring main units and other SF6-filled electrical equipment."
+      },
+      {
+        "question": "Why does the unit include cylinder heating?",
+        "answer": "Heating helps maintain gas delivery from the SF6 cylinder when low temperatures reduce cylinder pressure."
+      },
+      {
+        "question": "Can operators monitor the amount of SF6 supplied?",
+        "answer": "The integrated scale displays cylinder weight during filling. The difference between the initial and final readings can be used to determine the mass of gas transferred."
+      },
+      {
+        "question": "Is the SF-JFC+ suitable for use at different work locations?",
+        "answer": "Yes. The hand-pushed frame has two 10-inch PU wheels for moving the unit between filling locations."
+      }
+    ],
+    "categorySlug": "evacuation-refilling",
+    "categoryOrder": 10,
+    "cardImage": "/images/services/equipment/sf-jfc-plus/01-card.png"
+  },
+  {
+    "slug": "sa-914",
+    "model": "SA-914",
+    "name": "SF6 Gas Comprehensive Analyzer (8-in-1)",
+    "category": "Gas analysis",
+    "tag": "Eight Measurement Parameters · Capacitive Dew Point Measurement",
+    "summary": "SF6 gas analyzer for measuring moisture, purity, air content through oxygen conversion, CF4, SO2, H2S, CO, and H2.",
+    "images": [
+      {
+        "src": "/images/services/equipment/sa-914/01.png",
+        "alt": "SA-914 SF6 Gas Comprehensive Analyzer (8-in-1)"
+      },
+      {
+        "src": "/images/services/equipment/sa-914/02.png",
+        "alt": "SA-914 SF6 Gas Comprehensive Analyzer (8-in-1) — view 2"
+      },
+      {
+        "src": "/images/services/equipment/sa-914/03.png",
+        "alt": "SA-914 SF6 Gas Comprehensive Analyzer (8-in-1) — view 3"
+      },
+      {
+        "src": "/images/services/equipment/sa-914/04.png",
+        "alt": "SA-914 SF6 Gas Comprehensive Analyzer (8-in-1) — view 4"
+      }
+    ],
+    "keySpecifications": [
+      {
+        "name": "Measurement parameters",
+        "value": "8"
+      },
+      {
+        "name": "Dew point range",
+        "value": "−60 to +20 °C DP"
+      },
+      {
+        "name": "Maximum permissible dew point error",
+        "value": "±2 °C DP"
+      },
+      {
+        "name": "Moisture response time",
+        "value": "≤3 min"
+      }
+    ],
+    "overview": [
+      {
+        "type": "paragraph",
+        "text": "The SA-914 SF6 Gas Comprehensive Analyzer (8-in-1) measures moisture, SF6 purity, air content through oxygen conversion, carbon tetrafluoride, sulfur dioxide, hydrogen sulfide, carbon monoxide, and hydrogen. It provides gas composition measurements for SF6 equipment inspection and maintenance."
+      },
+      {
+        "type": "heading",
+        "text": "Humidity measurement"
+      },
+      {
+        "type": "paragraph",
+        "text": "The capacitive humidity channel measures dew point from −60 to +20 °C DP. Its maximum permissible error is ±2 °C DP, and its response time is ≤3 min."
+      },
+      {
+        "type": "heading",
+        "text": "Purity and gas component measurement"
+      },
+      {
+        "type": "paragraph",
+        "text": "The SF6 purity range is 0–100% vol or 90–100% vol, with a maximum permissible error of ±0.5% vol. Separate measurement ranges and permissible errors apply to air, CF4, SO2, H2S, CO, and H2, as listed below."
+      }
+    ],
+    "applications": [
+      "SF6 gas quality checks during commissioning and maintenance of gas-insulated electrical equipment",
+      "Measurement of moisture, SF6 purity, and decomposition gases during equipment inspection",
+      "SF6 gas testing during electrical equipment manufacturing and factory inspection."
+    ],
+    "features": [
+      "Eight measurement parameters in one instrument",
+      "Capacitive humidity measurement, expressed as dew point",
+      "SF6 purity ranges of 0–100% vol or 90–100% vol, depending on configuration",
+      "Air measurement based on oxygen conversion"
+    ],
+    "specificationGroups": [
+      {
+        "title": "General & Moisture (Humidity)",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Measurement parameters",
+            "Moisture, SF6 purity, air with oxygen conversion, CF4, SO2, H2S, CO, and H2"
+          ],
+          [
+            "Moisture measurement principle",
+            "Capacitive"
+          ],
+          [
+            "Dew point measurement range",
+            "-60 to +20 °C DP"
+          ],
+          [
+            "Dew point maximum permissible error",
+            "±2 °C DP"
+          ],
+          [
+            "Moisture response time",
+            "≤3 min"
+          ]
+        ]
+      },
+      {
+        "title": "SF6 Purity & Air Content",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "SF6 purity measurement range",
+            "0–100% vol or 90–100% vol"
+          ],
+          [
+            "SF6 purity maximum permissible error",
+            "±0.5% vol"
+          ],
+          [
+            "SF6 purity response time",
+            "≤40 s"
+          ],
+          [
+            "Air measurement range",
+            "0–5,000 µL/L; based on 21% O2 conversion"
+          ],
+          [
+            "Air maximum permissible error",
+            "±2.5% F.S."
+          ],
+          [
+            "Air response time",
+            "≤40 s"
+          ]
+        ]
+      },
+      {
+        "title": "CF4 & Decomposition Gases (SO2, H2S, CO, H2)",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "CF4 measurement range",
+            "0–2,000 µL/L"
+          ],
+          [
+            "CF4 maximum permissible error",
+            "±2.5% F.S."
+          ],
+          [
+            "CF4 response time",
+            "≤40 s"
+          ],
+          [
+            "SO2 measurement range",
+            "0–100 µL/L"
+          ],
+          [
+            "SO2 maximum permissible error",
+            "0–10 µL/L: ±0.5 µL/L; 10–100 µL/L: ±5%"
+          ],
+          [
+            "SO2 response time",
+            "≤40 s"
+          ],
+          [
+            "H2S measurement range",
+            "0–100 µL/L"
+          ],
+          [
+            "H2S maximum permissible error",
+            "0–10 µL/L: ±0.5 µL/L; 10–100 µL/L: ±5%"
+          ],
+          [
+            "H2S response time",
+            "≤40 s"
+          ],
+          [
+            "CO measurement range",
+            "0–500 µL/L"
+          ],
+          [
+            "CO maximum permissible error",
+            "0–50 µL/L: ±2 µL/L; 50–500 µL/L: ±4%"
+          ],
+          [
+            "CO response time",
+            "≤40 s"
+          ],
+          [
+            "H2 measurement range",
+            "0–100 µL/L"
+          ],
+          [
+            "H2 maximum permissible error",
+            "±5% F.S."
+          ],
+          [
+            "H2 response time",
+            "≤60 s"
+          ]
+        ]
+      }
+    ],
+    "specificationNotes": [],
+    "faqs": [
+      {
+        "question": "What does 8-in-1 refer to?",
+        "answer": "It refers to eight measurement parameters: moisture, SF6 purity, air content through oxygen conversion, CF4, SO2, H2S, CO, and H2. Moisture is expressed as dew point."
+      },
+      {
+        "question": "Which SF6 purity ranges are available?",
+        "answer": "The specifications list 0–100% vol or 90–100% vol. Confirm the range for the selected instrument configuration before ordering."
+      }
+    ],
+    "categorySlug": "gas-analysis",
+    "categoryOrder": 14,
+    "cardImage": "/images/services/equipment/sa-914/01-card.png"
+  },
+  {
+    "slug": "ld-32",
+    "model": "LD-32",
+    "name": "Portable SF6 Infrared Leak Detector",
+    "category": "Leak detection",
+    "tag": "NDIR Detection · Pump Sampling",
+    "summary": "Portable NDIR SF6 leak detector for point-by-point inspection of gas-insulated equipment.",
+    "images": [
+      {
+        "src": "/images/services/equipment/ld-32/01.png",
+        "alt": "LD-32 Portable SF6 Infrared Leak Detector"
+      },
+      {
+        "src": "/images/services/equipment/ld-32/02.png",
+        "alt": "LD-32 Portable SF6 Infrared Leak Detector — view 2"
+      },
+      {
+        "src": "/images/services/equipment/ld-32/03.png",
+        "alt": "LD-32 Portable SF6 Infrared Leak Detector — view 3"
+      },
+      {
+        "src": "/images/services/equipment/ld-32/04.png",
+        "alt": "LD-32 Portable SF6 Infrared Leak Detector — view 4"
+      }
+    ],
+    "keySpecifications": [
+      {
+        "name": "Standard range",
+        "value": "0–1,000 ppm"
+      },
+      {
+        "name": "High-sensitivity range",
+        "value": "0–50 ppm"
+      },
+      {
+        "name": "Sensitivity",
+        "value": "0.1 ppm standard; 0.01 ppm high-sensitivity"
+      },
+      {
+        "name": "Response time",
+        "value": "1–5 s"
+      }
+    ],
+    "overview": [
+      {
+        "type": "paragraph",
+        "text": "The LD-32 Portable SF6 Infrared Leak Detector uses non-dispersive infrared (NDIR) sensing and pump sampling to locate SF6 leaks. Operators can move the probe around valves, flanges, joints, and seals while observing changes in gas concentration."
+      },
+      {
+        "type": "heading",
+        "text": "Measurement specifications"
+      },
+      {
+        "type": "paragraph",
+        "text": "The standard measurement range is 0–1,000 ppm, with a sensitivity of 0.1 ppm and an accuracy specification of 1 ppm. The high-sensitivity range is 0–50 ppm, with a sensitivity of 0.01 ppm and an accuracy specification of 0.1 ppm. Sensitivity and accuracy are separate specifications."
+      },
+      {
+        "type": "heading",
+        "text": "Field inspection"
+      },
+      {
+        "type": "paragraph",
+        "text": "The response time is 1–5 s, and warm-up takes 100 s. A 22 cm probe supports inspection at potential leakage points. Audible and visual alarms indicate changes during inspection. The detector uses a 4.2 V DC, 2,200 mAh lithium-ion battery and operates from −20 to +60 °C."
+      }
+    ],
+    "applications": [
+      "Locating SF6 leaks around valves, flanges, joints, and seals",
+      "Leak checks during maintenance of GIS and other SF6-filled equipment",
+      "Inspection of repaired connections after maintenance"
+    ],
+    "features": [
+      "Non-dispersive infrared detection",
+      "Pump sampling",
+      "Standard and high-sensitivity measurement specifications",
+      "22 cm probe",
+      "Audible and visual alarms",
+      "Rechargeable lithium-ion battery"
+    ],
+    "specificationGroups": [
+      {
+        "title": "Detection Performance",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Detection principle",
+            "NDIR"
+          ],
+          [
+            "Measurement range",
+            "Standard: 0–1,000 ppm; high-sensitivity: 0–50 ppm"
+          ],
+          [
+            "Sensitivity",
+            "Standard: 0.1 ppm; high-sensitivity: 0.01 ppm"
+          ],
+          [
+            "Accuracy",
+            "Standard: 1 ppm; high-sensitivity: 0.1 ppm"
+          ],
+          [
+            "Sampling method",
+            "Pump sampling"
+          ]
+        ]
+      },
+      {
+        "title": "Operation & Power",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Operating temperature",
+            "−20 to +60 °C"
+          ],
+          [
+            "Power supply",
+            "4.2 V DC, 2,200 mAh lithium-ion battery"
+          ],
+          [
+            "Response time",
+            "1–5 s"
+          ],
+          [
+            "Warm-up time",
+            "100 s"
+          ],
+          [
+            "Probe length",
+            "22 cm"
+          ],
+          [
+            "Service life",
+            ">10 years"
+          ],
+          [
+            "Calibration interval",
+            "Every 6 months"
+          ],
+          [
+            "Alarm method",
+            "Audible and visual"
+          ]
+        ]
+      }
+    ],
+    "specificationNotes": [],
+    "faqs": [
+      {
+        "question": "What is the difference between sensitivity and accuracy?",
+        "answer": "The standard specifications list a sensitivity of 0.1 ppm and accuracy of 1 ppm. The high-sensitivity specifications list 0.01 ppm and 0.1 ppm, respectively. These values are separate specifications."
+      },
+      {
+        "question": "Where should the probe be used?",
+        "answer": "Move the probe around valves, flanges, joints, seals, and other suspected leakage points on SF6-filled equipment."
+      },
+      {
+        "question": "How long does the detector take to respond?",
+        "answer": "The specified response time is 1–5 s, after a warm-up period of 100 s."
+      },
+      {
+        "question": "How often should it be calibrated?",
+        "answer": "The specified calibration interval is every six months."
+      }
+    ],
+    "categorySlug": "leak-detection",
+    "categoryOrder": 16,
+    "cardImage": "/images/services/equipment/ld-32/01-card.png"
+  },
+  {
+    "slug": "lm-1000",
+    "model": "LM-1000",
+    "name": "SF6 Gas Leakage Online Monitoring and Alarm System",
+    "category": "Leak detection",
+    "tag": "Continuous Monitoring · Up to 64 Channels · Ventilation Interlock",
+    "summary": "Fixed monitoring system for ambient SF6 concentration, oxygen concentration, temperature, and relative humidity in rooms containing SF6-insulated electrical equipment.",
+    "images": [
+      {
+        "src": "/images/services/equipment/lm-1000/01.png",
+        "alt": "LM-1000 SF6 Gas Leakage Online Monitoring and Alarm System"
+      },
+      {
+        "src": "/images/services/equipment/lm-1000/02.png",
+        "alt": "LM-1000 SF6 Gas Leakage Online Monitoring and Alarm System — view 2"
+      },
+      {
+        "src": "/images/services/equipment/lm-1000/03.png",
+        "alt": "LM-1000 SF6 Gas Leakage Online Monitoring and Alarm System — view 3"
+      },
+      {
+        "src": "/images/services/equipment/lm-1000/04.png",
+        "alt": "LM-1000 SF6 Gas Leakage Online Monitoring and Alarm System — view 4"
+      },
+      {
+        "src": "/images/services/equipment/lm-1000/05.png",
+        "alt": "LM-1000 SF6 Gas Leakage Online Monitoring and Alarm System — view 5"
+      }
+    ],
+    "keySpecifications": [
+      {
+        "name": "SF6 measurement range",
+        "value": "0–1,500 ppm"
+      },
+      {
+        "name": "oxygen measurement range",
+        "value": "0–25% vol"
+      },
+      {
+        "name": "controller input channels",
+        "value": "1–64"
+      },
+      {
+        "name": "communication interface",
+        "value": "RS-485"
+      }
+    ],
+    "overview": [
+      {
+        "type": "paragraph",
+        "text": "The SF6 Gas Leakage Online Monitoring and Alarm System combines an LM-1000 multi-channel controller with LM-1000 gas detectors. Detectors installed at designated monitoring points measure ambient SF6 and oxygen concentrations, temperature, and relative humidity. The controller displays connected readings and supports configured alarm and ventilation functions."
+      },
+      {
+        "type": "heading",
+        "text": "Multi-parameter monitoring"
+      },
+      {
+        "type": "paragraph",
+        "text": "Infrared sensors measure SF6 concentrations from 0 to 1,500 ppm. Oxygen measurement covers 0–25% vol. Temperature and humidity readings provide additional information about conditions at each monitoring location. The system supports continuous room monitoring around SF6-insulated electrical equipment."
+      },
+      {
+        "type": "heading",
+        "text": "Alarm and ventilation control"
+      },
+      {
+        "type": "paragraph",
+        "text": "The system can be configured with voice prompts, audible and visual alarms, and fan interlocks. An optional infrared human-presence detector can initiate configured ventilation sequences. Ventilation duration is adjustable. Alarm thresholds and control sequences are established for the installation."
+      },
+      {
+        "type": "heading",
+        "text": "Centralized communication"
+      },
+      {
+        "type": "paragraph",
+        "text": "The LM-1000 receives readings from 1–64 smart-transmitter channels over an RS-485 bus. The specified transmission distance is up to 1,000 m. A compatible DCS can receive measurement data through the interface, subject to confirmation of the communication protocol and integration requirements."
+      }
+    ],
+    "applications": [
+      "Ambient SF6 and oxygen monitoring in GIS rooms and enclosed switchgear areas",
+      "Monitoring of electrical installations in power, metallurgical, and petrochemical facilities",
+      "Centralized collection of readings from multiple gas detection points",
+      "Integration with site alarm, ventilation, and supervisory systems"
+    ],
+    "features": [
+      "Infrared SF6 gas detection",
+      "Measures and displays SF6 concentration, oxygen concentration, temperature, and relative humidity",
+      "Wall-mounted controller with TFT256-color display",
+      "Supports 1–64 smart-transmitter channels through an RS-485 bus",
+      "Configurable voice prompts, audible and visual alarms, and fan interlocks",
+      "Optional infrared human-presence detection for configured ventilation sequences",
+      "Adjustable ventilation duration",
+      "Measurement data transmission to a compatible DCS through RS-485"
+    ],
+    "specificationGroups": [
+      {
+        "title": "Controller & Communication",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Controller model",
+            "LM-1000"
+          ],
+          [
+            "Controller display",
+            "TFT256 color"
+          ],
+          [
+            "Communication interface",
+            "RS-485 bus"
+          ],
+          [
+            "Transmission distance",
+            "≤1,000 m"
+          ],
+          [
+            "Connection cable",
+            "RVVP 4 × 0.75 mm² shielded cable; bus topology"
+          ],
+          [
+            "Controller input capacity",
+            "1–64 smart-transmitter channels"
+          ],
+          [
+            "Controller supply voltage",
+            "85–265 VAC, 50/60 Hz"
+          ],
+          [
+            "Controller ambient temperature",
+            "-30 to +60 °C"
+          ],
+          [
+            "Controller ambient humidity",
+            "0–95% RH, non-condensing"
+          ],
+          [
+            "Controller mounting",
+            "Wall-mounted"
+          ],
+          [
+            "Controller dimensions",
+            "440 × 330 × 140 mm (L × W × H)"
+          ],
+          [
+            "Controller weight",
+            "10 kg"
+          ]
+        ]
+      },
+      {
+        "title": "SF6 & Oxygen Detection",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Gas detector model",
+            "LM-1000"
+          ],
+          [
+            "SF6 measurement principle",
+            "Infrared"
+          ],
+          [
+            "SF6 measurement range",
+            "0–1,500 ppm"
+          ],
+          [
+            "SF6 maximum permissible error",
+            "±30 ppm or ±5% of reading"
+          ],
+          [
+            "SF6 repeatability",
+            "≤3%"
+          ],
+          [
+            "SF6 span and zero drift",
+            "±3% F.S."
+          ],
+          [
+            "SF6 response time",
+            "<60 s"
+          ],
+          [
+            "Oxygen measurement range",
+            "0–25% vol"
+          ],
+          [
+            "Oxygen maximum permissible error",
+            "±0.5% vol"
+          ],
+          [
+            "Oxygen repeatability",
+            "≤1%"
+          ],
+          [
+            "Oxygen span and zero drift",
+            "±1% F.S."
+          ],
+          [
+            "Oxygen response time",
+            "<60 s"
+          ]
+        ]
+      },
+      {
+        "title": "Environment, Alarms & Options",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Temperature measurement range",
+            "-40 to +100 °C"
+          ],
+          [
+            "Temperature maximum permissible error",
+            "±2 °C"
+          ],
+          [
+            "Relative humidity measurement range",
+            "0–99% RH"
+          ],
+          [
+            "Relative humidity maximum permissible error",
+            "±5% RH"
+          ],
+          [
+            "Alarm and control options",
+            "Voice prompts, audible and visual alarms, and fan interlocks"
+          ],
+          [
+            "Human-presence detection",
+            "Optional infrared detector"
+          ]
+        ]
+      }
+    ],
+    "specificationNotes": [],
+    "faqs": [
+      {
+        "question": "What does the system measure?",
+        "answer": "The supplied detector specifications cover SF6 concentration, oxygen concentration, temperature, and relative humidity. Confirm the required sensor configuration for each monitoring point."
+      },
+      {
+        "question": "Can one controller monitor several detectors?",
+        "answer": "The LM-1000 supports 1–64 smart-transmitter channels through an RS-485 bus. The specified transmission distance is up to 1,000 m. Confirm channel allocation, cable routing, and power requirements during system design."
+      },
+      {
+        "question": "Can the system control ventilation?",
+        "answer": "Fan interlock and adjustable ventilation duration are available according to configuration. Optional infrared human-presence detection can support configured ventilation sequences. Establish alarm thresholds and the required operating sequence for the site."
+      },
+      {
+        "question": "Can the system send readings to an existing DCS?",
+        "answer": "RS-485 communication supports transmission to a compatible DCS. Confirm the protocol, register map, and integration requirements before connection."
+      }
+    ],
+    "categorySlug": "leak-detection",
+    "categoryOrder": 17,
+    "cardImage": "/images/services/equipment/lm-1000/01-card.png"
+  },
+  {
+    "slug": "sd-1100p",
+    "model": "SD-1100P",
+    "name": "Battery-Powered Wireless SF6 Gas Density Sensor",
+    "category": "Density monitoring",
+    "tag": "LoRa Communication · Battery Powered",
+    "summary": "Battery-powered LoRa sensor for monitoring SF6 gas density, pressure, and temperature.",
+    "images": [
+      {
+        "src": "/images/services/equipment/sd-1100p/01.png",
+        "alt": "SD-1100P Battery-Powered Wireless SF6 Gas Density Sensor"
+      },
+      {
+        "src": "/images/services/equipment/sd-1100p/02.png",
+        "alt": "SD-1100P Battery-Powered Wireless SF6 Gas Density Sensor — view 2"
+      }
+    ],
+    "keySpecifications": [
+      {
+        "name": "Pressure range",
+        "value": "−0.1 to 0.9 MPa"
+      },
+      {
+        "name": "Electronic density error",
+        "value": "≤±0.5% F.S."
+      },
+      {
+        "name": "Temperature range",
+        "value": "−40 to +70 °C"
+      },
+      {
+        "name": "Communication",
+        "value": "LoRa wireless transmission"
+      }
+    ],
+    "overview": [
+      {
+        "type": "paragraph",
+        "text": "The SD-1100P Battery-Powered Wireless SF6 Gas Density Sensor monitors SF6 gas density, pressure, and temperature in high-voltage electrical equipment. It combines pressure and temperature measurement units and applies temperature compensation. The connected monitoring platform can display trends and generate abnormal-condition alarms."
+      },
+      {
+        "type": "paragraph",
+        "text": "LoRa communication provides a stated transmission distance of 300–500 m, with relay extension available. The sensor is battery-powered, with a stated battery service life of five years. Site conditions and receiver placement affect wireless coverage."
+      }
+    ],
+    "applications": [
+      "Gas density, pressure, and temperature monitoring in SF6-insulated high-voltage equipment",
+      "Remote monitoring of GIS gas compartments",
+      "Trend display and abnormal-condition alarms through a connected monitoring platform"
+    ],
+    "features": [
+      "Gas density, pressure, and temperature measurement",
+      "Temperature compensation over a wide temperature range",
+      "Electromagnetic interference resistance for electrical equipment installations",
+      "M20 × 1.5 and G1/2 process connections; custom connections available"
+    ],
+    "specificationGroups": [
+      {
+        "title": "Measurement & Accuracy",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Sensor model",
+            "SD-1100P"
+          ],
+          [
+            "Monitored parameters",
+            "Gas density, pressure, and temperature"
+          ],
+          [
+            "Communication method",
+            "LoRa wireless transmission"
+          ],
+          [
+            "Pressure measurement range",
+            "−0.1 to 0.9 MPa"
+          ],
+          [
+            "Electronic density error",
+            "≤±0.5% F.S."
+          ],
+          [
+            "Temperature measurement range",
+            "−40 to +70 °C"
+          ],
+          [
+            "Temperature measurement error",
+            "±1 °C"
+          ],
+          [
+            "Density accuracy classes at 20 °C",
+            "Class 1.0 / Class 1.6, optional"
+          ],
+          [
+            "Density accuracy classes from −40 to +60 °C",
+            "Class 1.6 / Class 2.5, optional"
+          ]
+        ]
+      },
+      {
+        "title": "Electrical, Mechanical & Communication",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Leak-tightness specification",
+            "1 × 10^-9 Pa·m³/s, helium leak test"
+          ],
+          [
+            "Process connections",
+            "M20 × 1.5; G1/2; custom options available"
+          ],
+          [
+            "Insulation resistance",
+            "≥100 MΩ"
+          ],
+          [
+            "Dielectric strength",
+            "2 kV for 1 min, without breakdown"
+          ],
+          [
+            "Compatible gases",
+            "SF6, SF6/N2, SF6/CF4"
+          ],
+          [
+            "Wireless transmission distance",
+            "300–500 m; relay extension available"
+          ],
+          [
+            "Battery service life",
+            "5 years"
+          ]
+        ]
+      }
+    ],
+    "specificationNotes": [],
+    "faqs": [
+      {
+        "question": "What does the sensor measure?",
+        "answer": "It measures gas density, pressure, and temperature. Temperature compensation supports density monitoring as ambient conditions change."
+      },
+      {
+        "question": "How are readings transmitted?",
+        "answer": "Through LoRa wireless communication to a compatible receiving system."
+      },
+      {
+        "question": "Can it monitor SF6 gas mixtures?",
+        "answer": "The listed gases include SF6, SF6/N2, and SF6/CF4. Confirm the mixture composition and calibration requirements for the application."
+      },
+      {
+        "question": "How are trends and alarms provided?",
+        "answer": "The sensor sends readings to a connected monitoring platform. Trend charts and abnormal-condition alarms depend on the platform configuration."
+      }
+    ],
+    "categorySlug": "density-monitoring",
+    "categoryOrder": 21,
+    "cardImage": "/images/services/equipment/sd-1100p/01-card.png"
+  },
+  {
+    "slug": "sr-051",
+    "model": "SR-051",
+    "name": "SF6 Gas Recovery and Filling Machine",
+    "category": "Recovery & treatment",
+    "tag": "Gas Filtration · Negative-Pressure Recovery",
+    "summary": "Integrated SF6 gas recovery, evacuation, and filling equipment for switchgear maintenance and field service.",
+    "images": [
+      {
+        "src": "/images/services/equipment/sr-051/01.png",
+        "alt": "SR-051 SF6 Gas Recovery and Filling Machine"
+      }
+    ],
+    "keySpecifications": [
+      {
+        "name": "Oil-free, water-cooled compressor displacement",
+        "value": "15 m³/h"
+      },
+      {
+        "name": "Final output pressure",
+        "value": "50 bar"
+      },
+      {
+        "name": "Pressure-regulated output",
+        "value": "1–10 bar"
+      },
+      {
+        "name": "Filtration particle size",
+        "value": "≤1 μm"
+      }
+    ],
+    "overview": [
+      {
+        "type": "paragraph",
+        "text": "The SR-051 SF6 Gas Recovery and Filling Machine combines evacuation, gas recovery, filtration, and refilling in one unit. It supports maintenance of SF6 equipment in substations, switchgear rooms, and distributed installations. The semi-enclosed, modular construction provides access to components for servicing."
+      },
+      {
+        "type": "heading",
+        "text": "Recovery and evacuation"
+      },
+      {
+        "type": "paragraph",
+        "text": "The system recovers SF6 into its integrated tank or an external cylinder. Negative-pressure recovery removes residual gas after the main recovery stage. The PLC screen displays vacuum conditions during evacuation. An oil backflow prevention valve on the vacuum pump helps prevent oil from entering the connected gas system."
+      },
+      {
+        "type": "heading",
+        "text": "Filtration and refilling"
+      },
+      {
+        "type": "paragraph",
+        "text": "The filter removes moisture, decomposition products, and solid particles, with a specified filtration particle size of ≤1 μm. Refilling modes include direct filling, pressure-regulated output, and pressurized gas or liquid filling. The regulated output range is 1–10 bar, and the vaporizer is rated at 1.5 kW. Recovered gas should be checked against the applicable gas-quality requirements before reuse."
+      },
+      {
+        "type": "heading",
+        "text": "Compressor and cooling"
+      },
+      {
+        "type": "paragraph",
+        "text": "The oil-free, water-cooled compressor has a displacement of 15 m³/h and a final output pressure of 50 bar. Auxiliary cooling is water-cooled. The specified overall dimensions are 1,490 × 1,070 × 2,030 mm."
+      }
+    ],
+    "applications": [
+      "SF6 recovery and refilling for 72.5–110 kV equipment",
+      "Servicing of 220 kV and 500 kV porcelain circuit breakers",
+      "Maintenance of SF6 equipment in substations, switchgear rooms, and distributed outdoor installations"
+    ],
+    "features": [
+      "Integrated evacuation, recovery, and refilling functions",
+      "Negative-pressure recovery for residual SF6",
+      "Recovery into an integrated storage tank or an external cylinder",
+      "Direct, pressure-regulated, and pressurized gas or liquid filling",
+      "Filtration of moisture, decomposition products, and solid particles",
+      "PLC display for monitoring vacuum conditions",
+      "Vacuum pump with an oil backflow prevention valve",
+      "Gas vaporizer for refilling",
+      "Semi-enclosed, modular construction for component access"
+    ],
+    "specificationGroups": [
+      {
+        "title": "Filtration, Refilling & Connections",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Filter",
+            "Removes moisture, decomposition products, and solid particles"
+          ],
+          [
+            "Filtration particle size",
+            "≤1 μm"
+          ],
+          [
+            "Pressure-regulated output",
+            "1–10 bar"
+          ],
+          [
+            "Vaporizer power",
+            "1.5 kW"
+          ],
+          [
+            "Recovery hose",
+            "DN19 × 10 m; one end: DN20 self-sealing connector; other end: ball valve and cylinder connector"
+          ],
+          [
+            "Refill hose",
+            "DN13 × 3 m; one end: DN20 self-sealing connector; other end: ball valve and cylinder connector"
+          ]
+        ]
+      },
+      {
+        "title": "Compressor, Cooling & Physical Data",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Auxiliary cooling method",
+            "Water-cooled"
+          ],
+          [
+            "Applicable equipment",
+            "72.5–110 kV SF6 equipment; 220 kV and 500 kV porcelain circuit breakers"
+          ],
+          [
+            "Oil-free, water-cooled compressor displacement",
+            "15 m³/h"
+          ],
+          [
+            "Final output pressure",
+            "50 bar"
+          ],
+          [
+            "Dimensions (L × W × H)",
+            "1,490 × 1,070 × 2,030 mm"
+          ]
+        ]
+      }
+    ],
+    "specificationNotes": [],
+    "faqs": [
+      {
+        "question": "Which functions does the SR-051 combine?",
+        "answer": "It combines evacuation, gas recovery, filtration, and refilling. It supports direct, pressure-regulated, and pressurized gas or liquid filling."
+      },
+      {
+        "question": "Can recovered gas be stored externally?",
+        "answer": "Yes. Gas can be recovered into the integrated tank or an external cylinder."
+      },
+      {
+        "question": "Does filtration alone confirm that recovered SF6 is suitable for reuse?",
+        "answer": "No. Filtration removes contaminants, but recovered gas should be tested against the applicable gas-quality requirements before reuse."
+      },
+      {
+        "question": "What hose sizes are specified?",
+        "answer": "The recovery hose is DN19 × 10 m, and the refill hose is DN13 × 3 m. Each has a DN20 self-sealing connector at one end and a ball valve with a cylinder connector at the other."
+      }
+    ],
+    "categorySlug": "recovery-treatment",
+    "categoryOrder": 1,
+    "cardImage": "/images/services/equipment/sr-051/01-card.png"
+  },
+  {
+    "slug": "sr-151",
+    "model": "SR-151",
+    "name": "SF6 Gas Recycling and Filling Equipment",
+    "category": "Recovery & treatment",
+    "tag": "Gas/Liquid Transfer · Gas Storage",
+    "summary": "SF6 handling and storage for medium- and high-voltage equipment maintenance.",
+    "images": [
+      {
+        "src": "/images/services/equipment/sr-151/01.png",
+        "alt": "SR-151 SF6 Gas Recycling and Filling Equipment"
+      },
+      {
+        "src": "/images/services/equipment/sr-151/02.png",
+        "alt": "SR-151 SF6 Gas Recycling and Filling Equipment — view 2"
+      }
+    ],
+    "keySpecifications": [
+      {
+        "name": "Equipment Range",
+        "value": "MV/HV"
+      },
+      {
+        "name": "Oil-free Compressor",
+        "value": "15 m³/h"
+      },
+      {
+        "name": "Vacuum Pump",
+        "value": "64 m³/h"
+      },
+      {
+        "name": "Storage",
+        "value": "300–1,000 L"
+      }
+    ],
+    "overview": [
+      {
+        "type": "heading",
+        "text": "MV/HV service capability"
+      },
+      {
+        "type": "paragraph",
+        "text": "The SR-151 SF6 Gas Handling Unit is designed for routine service of medium- and high-voltage gas-insulated equipment. Its 64 m³/h vacuum capacity and 300–1,000 L storage options make it suitable for maintenance jobs involving greater gas volumes and external gas storage."
+      },
+      {
+        "type": "heading",
+        "text": "Gas transfer and storage"
+      },
+      {
+        "type": "paragraph",
+        "text": "Recovered SF6 can be transferred to an external tank or cylinder for temporary storage and subsequent reuse. Gas and liquid SF6 transfer provides flexibility for storage and refilling during longer maintenance work."
+      },
+      {
+        "type": "paragraph",
+        "text": "Gas compartments, connecting pipelines and storage vessels can be evacuated before transfer or filling. After maintenance, the stored SF6 can be returned to the equipment for recommissioning."
+      }
+    ],
+    "applications": [
+      "SF6 recovery, storage and refilling during maintenance of medium-voltage switchgear, high-voltage GIS, circuit breakers and other gas-insulated equipment.",
+      "Transfer of recovered SF6 into storage vessels during service work.",
+      "Evacuation of gas compartments and connecting lines before SF6 filling."
+    ],
+    "features": [
+      "SF6 recovery and transfer to external storage tanks or cylinders",
+      "Gas and liquid SF6 transfer for flexible storage and refilling",
+      "Oil-free compression supports continued recovery under negative-pressure conditions",
+      "Separate evacuation of equipment, pipelines and external storage vessels with vacuum monitoring",
+      "Molecular-sieve drying and filtration during recovered-gas handling"
+    ],
+    "specificationGroups": [
+      {
+        "title": "Power & Operating Environment",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Power supply",
+            "3 phases, 5 cores, AC380V±10%, 50Hz"
+          ],
+          [
+            "Rated power",
+            "25 kW"
+          ],
+          [
+            "Working temperature",
+            "(-10 ~ +40) °C"
+          ],
+          [
+            "Working humidity",
+            "< 85% (no condensation)"
+          ]
+        ]
+      },
+      {
+        "title": "Recovery, Vacuum & Storage",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Oil-free compressor",
+            "15m³/h"
+          ],
+          [
+            "Oil-free vacuum compressor",
+            "15m³/h, final vacuum ≤ 1mbar"
+          ],
+          [
+            "Vacuum pump",
+            "64 m³/h, final vacuum ≤ 1mbar"
+          ],
+          [
+            "Booster speed",
+            "5m³/h"
+          ],
+          [
+            "Tank",
+            "300L/600L/1000L"
+          ],
+          [
+            "Designed pressure",
+            "50 bar"
+          ],
+          [
+            "Operation mode",
+            "12\" touch screen"
+          ],
+          [
+            "Refrigeration unit",
+            "3P"
+          ]
+        ]
+      },
+      {
+        "title": "Controls, Filtration & Dimensions",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Dust filter precision",
+            "< 1µm"
+          ],
+          [
+            "Annual leakage rate",
+            "≤1%"
+          ],
+          [
+            "Dimension",
+            "2030mm*1230mm*1930mm (L*W*H)"
+          ],
+          [
+            "Weight",
+            "1800kg"
+          ]
+        ]
+      }
+    ],
+    "specificationNotes": [],
+    "faqs": [
+      {
+        "question": "Is the SR-151 suitable for my GIS or circuit breaker?",
+        "answer": "The SR-151 is designed for medium- and high-voltage gas-insulated equipment, including 10–40.5 kV switchgear, 110 kV GIS and high-voltage circuit breakers. Final selection also depends on the SF6 quantity and required service capacity."
+      },
+      {
+        "question": "Which storage size should I choose: 300 L, 600 L or 1,000 L?",
+        "answer": "The storage configuration should match the amount of SF6 handled during one maintenance job. Larger gas quantities or longer service operations generally require more storage capacity."
+      },
+      {
+        "question": "Can the SR-151 handle both gaseous and liquid SF6 transfer?",
+        "answer": "Yes. The SR-151 supports both gas and liquid SF6 transfer, giving technicians more flexibility for storage and refilling during maintenance work."
+      },
+      {
+        "question": "Can the SR-151 evacuate the equipment, pipelines and storage vessels before filling?",
+        "answer": "Yes. The system can evacuate gas compartments, connecting pipelines and external storage vessels as part of the service process."
+      }
+    ],
+    "categorySlug": "recovery-treatment",
+    "categoryOrder": 2,
+    "cardImage": "/images/services/equipment/sr-151/01-card.png"
+  },
+  {
+    "slug": "sr-391",
+    "model": "SR-391",
+    "name": "Large-Scale SF6 Gas Recovery and Filling Equipment",
+    "category": "Recovery & treatment",
+    "tag": "Gas Filtration · Negative-Pressure Recovery",
+    "summary": "Integrated SF6 recovery, evacuation, storage, and refilling equipment for maintenance of 110–500 kV GIS.",
+    "images": [
+      {
+        "src": "/images/services/equipment/sr-391/01.png",
+        "alt": "SR-391 Large-Scale SF6 Gas Recovery and Filling Equipment"
+      },
+      {
+        "src": "/images/services/equipment/sr-391/02.png",
+        "alt": "SR-391 Large-Scale SF6 Gas Recovery and Filling Equipment — view 2"
+      },
+      {
+        "src": "/images/services/equipment/sr-391/03.png",
+        "alt": "SR-391 Large-Scale SF6 Gas Recovery and Filling Equipment — view 3"
+      }
+    ],
+    "keySpecifications": [
+      {
+        "name": "Oil-free, water-cooled compressor displacement",
+        "value": "30 m³/h"
+      },
+      {
+        "name": "Oil-free booster flow rate",
+        "value": "5 m³/h with liquid SF6"
+      },
+      {
+        "name": "Final output pressure",
+        "value": "50 bar"
+      },
+      {
+        "name": "Pressure-regulated output",
+        "value": "1–10 bar"
+      }
+    ],
+    "overview": [
+      {
+        "type": "paragraph",
+        "text": "The SR-391 Large-Scale SF6 Gas Recovery and Filling Equipment combines evacuation, gas recovery, filtration, storage, and refilling. It is intended for maintenance of 110–500 kV GIS. A semi-enclosed, modular structure provides access to components during servicing."
+      },
+      {
+        "type": "heading",
+        "text": "Recovery and evacuation"
+      },
+      {
+        "type": "paragraph",
+        "text": "The unit recovers SF6 into its integrated storage tank or external cylinders. Negative-pressure recovery removes residual gas after the main recovery stage. The PLC screen displays vacuum conditions during evacuation. An oil backflow prevention valve on the vacuum pump helps prevent oil from entering the connected gas system."
+      },
+      {
+        "type": "heading",
+        "text": "Filtration and refilling"
+      },
+      {
+        "type": "paragraph",
+        "text": "The filter removes moisture, decomposition products, and solid particles, with a specified filtration particle size of ≤1 μm. Filling modes include direct filling, pressure-regulated output, and pressurized gas or liquid filling. The regulated output range is 1–10 bar, and the vaporizer is rated at 1.5 kW. Recovered SF6 should be checked against the applicable gas-quality requirements before reuse."
+      },
+      {
+        "type": "heading",
+        "text": "Compressor, booster, and cooling"
+      },
+      {
+        "type": "paragraph",
+        "text": "The oil-free, water-cooled compressor has a displacement of 30 m³/h. The oil-free booster is rated at 5 m³/h with liquid SF6. The final output pressure is 50 bar. The specified auxiliary cooling method is water cooling; cooling requirements should be confirmed for the intended installation conditions."
+      },
+      {
+        "type": "heading",
+        "text": "Hoses and connections"
+      },
+      {
+        "type": "paragraph",
+        "text": "The recovery hose is DN19 × 10 m, and the refill hose is DN13 × 3 m. Each hose has a DN20 self-sealing connector at one end and a ball valve with a cylinder connector at the other."
+      }
+    ],
+    "applications": [
+      "SF6 recovery and refilling for 110–500 kV GIS",
+      "Gas handling during scheduled maintenance and emergency service of SF6 electrical equipment",
+      "Cylinder filling and gas storage during maintenance operations"
+    ],
+    "features": [
+      "Integrated evacuation, recovery, refilling, and cylinder filling",
+      "Negative-pressure recovery for residual SF6",
+      "Recovery into an integrated storage tank or external cylinders",
+      "Direct, pressure-regulated, and pressurized gas or liquid filling",
+      "Filtration of moisture, decomposition products, and solid particles",
+      "PLC display for monitoring vacuum conditions",
+      "Vacuum pump with an oil backflow prevention valve",
+      "Gas vaporizer for refilling",
+      "Semi-enclosed, modular construction for component access",
+      "Cooling configuration can be selected for the intended operating environment"
+    ],
+    "specificationGroups": [
+      {
+        "title": "Filtration, Refilling & Connections",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Filter",
+            "Removes moisture, decomposition products, and solid particles"
+          ],
+          [
+            "Filtration particle size",
+            "≤1 μm"
+          ],
+          [
+            "Pressure-regulated output",
+            "1–10 bar"
+          ],
+          [
+            "Vaporizer power",
+            "1.5 kW"
+          ],
+          [
+            "Recovery hose",
+            "DN19 × 10 m; one end: DN20 self-sealing connector; other end: ball valve and cylinder connector"
+          ],
+          [
+            "Refill hose",
+            "DN13 × 3 m; one end: DN20 self-sealing connector; other end: ball valve and cylinder connector"
+          ]
+        ]
+      },
+      {
+        "title": "Compressor, Cooling & Physical Data",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Auxiliary cooling method",
+            "Water-cooled"
+          ],
+          [
+            "Applicable equipment",
+            "110–500 kV GIS"
+          ],
+          [
+            "Oil-free, water-cooled compressor displacement",
+            "30 m³/h"
+          ],
+          [
+            "Oil-free booster flow rate",
+            "5 m³/h with liquid SF6"
+          ],
+          [
+            "Final output pressure",
+            "50 bar"
+          ],
+          [
+            "Dimensions (L × W × H)",
+            "2,850 × 1,500 × 1,760 mm"
+          ]
+        ]
+      }
+    ],
+    "specificationNotes": [],
+    "faqs": [
+      {
+        "question": "What equipment is the SR-391 intended to service?",
+        "answer": "It is intended for SF6 recovery and refilling in 110–500 kV GIS."
+      },
+      {
+        "question": "Can recovered gas be stored in external cylinders?",
+        "answer": "Yes. The unit supports recovery into its integrated storage tank or external cylinders."
+      },
+      {
+        "question": "Does the 50 bar output specification determine the GIS filling pressure?",
+        "answer": "No. The GIS filling pressure must follow the equipment manufacturer's requirements and the service procedure. The specified pressure-regulated output range is 1–10 bar."
+      },
+      {
+        "question": "Does filtration alone confirm that recovered SF6 can be reused?",
+        "answer": "No. Test the recovered gas against the applicable gas-quality requirements before reuse."
+      }
+    ],
+    "categorySlug": "recovery-treatment",
+    "categoryOrder": 3,
+    "cardImage": "/images/services/equipment/sr-391/01-card.png"
+  },
+  {
+    "slug": "sp-50h",
+    "model": "SP-50H",
+    "name": "Live-Line SF6 Gas Purification System",
+    "category": "Recovery & treatment",
+    "tag": "Online Gas Treatment · Continuous Moisture Monitoring",
+    "summary": "Online system for drying, filtering, and circulating SF6 gas in energized high-voltage switchgear without taking the electrical equipment out of service.",
+    "images": [
+      {
+        "src": "/images/services/equipment/sp-50h/01.png",
+        "alt": "SP-50H Live-Line SF6 Gas Purification System"
+      },
+      {
+        "src": "/images/services/equipment/sp-50h/02.png",
+        "alt": "SP-50H Live-Line SF6 Gas Purification System — view 2"
+      }
+    ],
+    "keySpecifications": [
+      {
+        "name": "Particulate Treatment",
+        "value": "≤1 µm"
+      },
+      {
+        "name": "Gas Replacement Pressure Fluctuation (product listing)",
+        "value": "0.01 MPa"
+      },
+      {
+        "name": "Vacuum Pumping Rate",
+        "value": "17 m³/h"
+      },
+      {
+        "name": "Ultimate Vacuum (product listing)",
+        "value": "<10 Pa"
+      }
+    ],
+    "overview": [
+      {
+        "type": "heading",
+        "text": "Online gas treatment"
+      },
+      {
+        "type": "paragraph",
+        "text": "The SP-50H treats SF6 gas in energized high-voltage switchgear. It withdraws gas from the compartment, removes moisture and contaminants, and returns the treated gas through a controlled circulation process. Single-port and dual-port operating modes accommodate different switchgear connection arrangements. Treatment can proceed without an electrical shutdown when operating conditions and site procedures permit."
+      },
+      {
+        "type": "heading",
+        "text": "Pressure control and system preparation"
+      },
+      {
+        "type": "paragraph",
+        "text": "The PLC controls gas withdrawal and refilling according to configured compartment pressure limits. Pressure protection monitors the process and stops operation when a protection threshold is exceeded. The unit also supports evacuation and vacuum checking of its internal system and connecting lines before treatment. SF6 moisture monitoring helps operators assess the progress of drying."
+      }
+    ],
+    "applications": [
+      "Online treatment of SF6 gas in energized GIS and high-voltage switchgear with elevated moisture levels",
+      "On-site gas drying and circulation in single-port or dual-port SF6 gas compartments",
+      "Moisture reduction in SF6 gas compartments during equipment maintenance."
+    ],
+    "features": [
+      "Online SF6 drying, filtration, and gas replacement while the connected switchgear remains energized",
+      "Molecular-sieve treatment for moisture and decomposition byproducts, with particulate filtration",
+      "Single-port and dual-port operating modes for different gas compartment connections",
+      "Two-level gas compartment pressure monitoring and protection, including automatic shutdown at protection limits",
+      "PLC control with touchscreen operation and SF6 moisture monitoring during treatment"
+    ],
+    "specificationGroups": [
+      {
+        "title": "Published SP-50H Product Listing",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Particulate treatment",
+            "≤1 µm"
+          ],
+          [
+            "Decomposition byproduct treatment",
+            "Adsorption type"
+          ],
+          [
+            "Gas replacement pressure fluctuation",
+            "0.01 MPa"
+          ],
+          [
+            "Vacuum pumping rate",
+            "17 m³/h"
+          ],
+          [
+            "Annual leakage rate",
+            "<0.5%"
+          ],
+          [
+            "Ultimate vacuum",
+            "<10 Pa"
+          ]
+        ]
+      },
+      {
+        "title": "Functions and Controls (RF-50H family description; applicability to SP-50H to be confirmed)",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Treatment modes",
+            "Single-port / Dual-port"
+          ],
+          [
+            "Control system",
+            "PLC with touchscreen"
+          ],
+          [
+            "Online monitoring",
+            "SF6 moisture monitoring"
+          ],
+          [
+            "Pressure protection",
+            "Two-level monitoring and automatic protective shutdown"
+          ],
+          [
+            "System preparation",
+            "Vacuum pumping and vacuum checking of internal and external lines"
+          ],
+          [
+            "Gas treatment",
+            "Drying, molecular-sieve adsorption, particulate filtration, and gas circulation"
+          ]
+        ]
+      },
+      {
+        "title": "Separate RF-50H-III Reference Data — NOT confirmed for SP-50H",
+        "headers": [
+          "Parameter name",
+          "RF-50H-III source value"
+        ],
+        "rows": [
+          [
+            "Power supply",
+            "380 VAC, 50 Hz"
+          ],
+          [
+            "Rated power",
+            "8.5 kW maximum"
+          ],
+          [
+            "Compressor flow rate",
+            "5 m³/h"
+          ],
+          [
+            "Gas cylinder",
+            "40 L"
+          ],
+          [
+            "Gas replacement pressure fluctuation",
+            "0.02 MPa"
+          ],
+          [
+            "Vacuum pumping rate",
+            "17 m³/h"
+          ],
+          [
+            "Ultimate vacuum",
+            "≤10 Pa"
+          ],
+          [
+            "Annual leakage rate",
+            "≤1%"
+          ],
+          [
+            "Particulate filtration",
+            "Particles <1 µm"
+          ],
+          [
+            "Weight",
+            "900 kg"
+          ],
+          [
+            "Dimensions",
+            "1400 × 950 × 1970 mm"
+          ]
+        ]
+      }
+    ],
+    "specificationNotes": [],
+    "faqs": [
+      {
+        "question": "Can the SP-50H treat SF6 without shutting down the switchgear?",
+        "answer": "The system is intended for online treatment while the connected switchgear remains energized, subject to the equipment's operating limits and approved site procedures."
+      },
+      {
+        "question": "What contaminants does the system treat?",
+        "answer": "The supplied material describes moisture removal, adsorption of decomposition byproducts, and particulate filtration."
+      },
+      {
+        "question": "Can it connect to switchgear with only one gas port?",
+        "answer": "The product family documentation describes single-port and dual-port operating modes. Confirm the supplied SP-50H configuration before installation."
+      },
+      {
+        "question": "How is the progress of gas drying monitored?",
+        "answer": "SF6 moisture is monitored during treatment so operators can check the drying process and determine when the required condition has been reached."
+      }
+    ],
+    "categorySlug": "recovery-treatment",
+    "categoryOrder": 4,
+    "cardImage": "/images/services/equipment/sp-50h/01-card.png"
+  },
+  {
+    "slug": "sh-1000",
+    "model": "SH-1000",
+    "name": "UHV GIS SF6 Gas Handling System",
+    "category": "Recovery & treatment",
+    "tag": "Multi-cylinder Filling · Wireless Control",
+    "summary": "Full-process SF6 handling for 1000 kV GIS installation and maintenance.",
+    "images": [
+      {
+        "src": "/images/services/equipment/sh-1000/01.png",
+        "alt": "SH-1000 UHV GIS SF6 Gas Handling System"
+      },
+      {
+        "src": "/images/services/equipment/sh-1000/02.png",
+        "alt": "SH-1000 UHV GIS SF6 Gas Handling System — view 2"
+      }
+    ],
+    "keySpecifications": [
+      {
+        "name": "Dedicated UHV field service",
+        "value": "1000 kV GIS"
+      },
+      {
+        "name": "Alternating cylinder operation",
+        "value": "2 × 4 Cylinder Groups"
+      },
+      {
+        "name": "Liquid SF6 transfer from a 40 L cylinder",
+        "value": "5–8 min / 50 kg"
+      },
+      {
+        "name": "Integrated on-site lifting equipment",
+        "value": "1.5 t Lifting Capacity"
+      }
+    ],
+    "overview": [
+      {
+        "type": "heading",
+        "text": "UHV field gas handling"
+      },
+      {
+        "type": "paragraph",
+        "text": "The SH-1000 UHV GIS SF6 Gas Handling System is designed for installation and maintenance of 1000 kV GIS. It combines recovery, evacuation, liquid filling and cylinder handling for large-volume field operations."
+      },
+      {
+        "type": "paragraph",
+        "text": "Two four-cylinder groups can be operated alternately, with automatic cylinder tilting for liquid SF6 transfer. Approximately 50 kg of SF6 can be transferred from a 40 L cylinder in about 5–8 minutes. Separate recovery and filling lines help reduce cross-contamination, while filtration removes moisture, oil and particles from the gas circuit."
+      },
+      {
+        "type": "heading",
+        "text": "Integrated control and field deployment"
+      },
+      {
+        "type": "paragraph",
+        "text": "Electronic weighing monitors the amount of SF6 transferred during recovery and filling. A residual-gas recovery compressor helps reduce the gas remaining in cylinders after transfer."
+      },
+      {
+        "type": "paragraph",
+        "text": "Wireless control links the main unit and auxiliary equipment and transmits recovery, evacuation and filling data in real time. Self-propelled drive, self-loading and unloading functions, and an integrated 1.5 t lifting system support equipment movement and tool handling on site."
+      }
+    ],
+    "applications": [
+      "On-site SF6 recovery, evacuation, liquid filling and gas transfer for installation and maintenance of 1000 kV UHV GIS.",
+      "Evacuation of UHV GIS gas compartments before filling.",
+      "Liquid SF6 transfer and cylinder handling during UHV GIS maintenance."
+    ],
+    "features": [
+      "Two four-cylinder groups with automatic cylinder tilting for continuous liquid SF6 filling",
+      "Separate recovery and filling lines with filtration for moisture, oil and particles",
+      "Electronic weighing and residual-gas recovery for controlled SF6 transfer",
+      "Wireless linked control with real-time transmission of recovery, evacuation and filling data"
+    ],
+    "specificationGroups": [
+      {
+        "title": "Gas Handling Performance",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Recovery rate",
+            "120 m³/h"
+          ],
+          [
+            "Booster",
+            "5 m³/h"
+          ],
+          [
+            "Vacuuming rate",
+            "17 m³/h"
+          ],
+          [
+            "Limited degree",
+            "≤10 Pa"
+          ],
+          [
+            "Storage tank",
+            "300 L, design pressure: 5MPa"
+          ],
+          [
+            "Refilling rate",
+            "250 kg/h"
+          ]
+        ]
+      },
+      {
+        "title": "Capacity, Power & Physical Data",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Annual leakage",
+            "≤0.5%"
+          ],
+          [
+            "Dust filter accuracy",
+            "< 1μm"
+          ],
+          [
+            "Self loading and unloading load",
+            "8000kg"
+          ],
+          [
+            "Self driving distance",
+            "3km"
+          ],
+          [
+            "Lifting load",
+            "≤1500kg"
+          ],
+          [
+            "Dimension",
+            "4850mm*1800mm*2700mm (L*W*H)"
+          ]
+        ]
+      }
+    ],
+    "specificationNotes": [],
+    "faqs": [
+      {
+        "question": "What equipment is the SH-1000 designed to service?",
+        "answer": "The SH-1000 is designed for full-process SF6 recovery, evacuation, liquid filling, and cylinder handling during installation and maintenance of 1000 kV UHV GIS."
+      },
+      {
+        "question": "How fast can the SH-1000 transfer liquid SF6 from cylinders?",
+        "answer": "Using two four-cylinder groups operated alternately with automatic cylinder tilting, approximately 50 kg of SF6 can be transferred from a 40 L cylinder in about 5–8 minutes, with a specified refilling rate of 250 kg/h."
+      },
+      {
+        "question": "What on-site mobility and lifting features are built in?",
+        "answer": "The system includes a self-propelled drive with a 3 km self-driving distance, self-loading and unloading rated to 8,000 kg, and an integrated lifting system rated up to 1,500 kg."
+      }
+    ],
+    "categorySlug": "recovery-treatment",
+    "categoryOrder": 5,
+    "cardImage": "/images/services/equipment/sh-1000/01-card.png"
+  },
+  {
+    "slug": "sh-1001",
+    "model": "SH-1001",
+    "name": "Integrated Mobile SF6 Service Workstation",
+    "category": "Recovery & treatment",
+    "tag": "Full-process Handling · Remote Control",
+    "summary": "Mobile full-process SF6 handling for large GIS and GIL project sites.",
+    "images": [
+      {
+        "src": "/images/services/equipment/sh-1001/01.png",
+        "alt": "SH-1001 Integrated Mobile SF6 Service Workstation"
+      },
+      {
+        "src": "/images/services/equipment/sh-1001/02.png",
+        "alt": "SH-1001 Integrated Mobile SF6 Service Workstation — view 2"
+      },
+      {
+        "src": "/images/services/equipment/sh-1001/03.png",
+        "alt": "SH-1001 Integrated Mobile SF6 Service Workstation — view 3"
+      }
+    ],
+    "keySpecifications": [
+      {
+        "name": "Centralized SF6 storage and controlled gas transfer",
+        "value": "6 Storage Tanks"
+      },
+      {
+        "name": "On-site SF6 purification",
+        "value": "Dual-column Rectification"
+      },
+      {
+        "name": "Pre-/post-treatment gas-quality verification",
+        "value": "Integrated Gas Analysis"
+      },
+      {
+        "name": "Real-time process monitoring and operation",
+        "value": "Remote Digital Control"
+      }
+    ],
+    "overview": [
+      {
+        "type": "heading",
+        "text": "Mobile project deployment"
+      },
+      {
+        "type": "paragraph",
+        "text": "The SH-1001 Mobile Integrated SF6 Service Workstation brings a complete SF6 service capability directly to large GIS and GIL project sites. By integrating the main handling processes into one vehicle-mounted facility, it reduces the need to mobilize and coordinate multiple independent service units during installation, commissioning and maintenance."
+      },
+      {
+        "type": "paragraph",
+        "text": "Dedicated operating sections allow recovery, evacuation, storage and filling activities to be organized within the same mobile platform."
+      },
+      {
+        "type": "heading",
+        "text": "Full-process gas management"
+      },
+      {
+        "type": "paragraph",
+        "text": "Recovered SF6 can be collected in the integrated storage section and routed to the treatment area when further purification is required. Dual-column rectification is combined with gas-quality analysis, allowing treated SF6 to be evaluated before subsequent storage, refilling or reuse."
+      },
+      {
+        "type": "paragraph",
+        "text": "A digital control system coordinates the main operating sections and provides local and remote access to process parameters. This centralized operating concept allows the SH-1001 to function as a mobile SF6 service center rather than a collection of independent handling devices."
+      }
+    ],
+    "applications": [
+      "Full-process SF6 handling for installation, commissioning and maintenance of large GIS and GIL projects",
+      "Centralized on-site gas service where large SF6 quantities and multiple handling operations must be coordinated",
+      "On-site gas quality analysis and treatment during large GIS maintenance projects."
+    ],
+    "features": [
+      "Full-process SF6 service capability integrated into one mobile workstation",
+      "High-capacity recovery, high-speed evacuation and continuous high-flow filling for large project operations",
+      "Six integrated storage tanks for centralized SF6 storage and controlled gas transfer",
+      "Dual-column rectification and integrated gas analysis for on-site purification and gas-quality verification",
+      "Digital control room with remote operation and real-time process monitoring"
+    ],
+    "specificationGroups": [
+      {
+        "title": "Gas Handling Performance",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Recovery speed",
+            "60 m³/h"
+          ],
+          [
+            "Negative pressure recovery speed",
+            "160 m³/h"
+          ],
+          [
+            "Limited pressure",
+            "≤ 100 Pa"
+          ],
+          [
+            "Final vacuum",
+            "≤ 0.8 Pa"
+          ],
+          [
+            "Vacuum pumping speed",
+            "500 m³/h"
+          ],
+          [
+            "Gas-filling speed",
+            "150 kg/h"
+          ]
+        ]
+      },
+      {
+        "title": "Capacity, Power & Physical Data",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Gas-filling pressure",
+            "(0.1-1.0) MPa"
+          ],
+          [
+            "Standard",
+            "GB/T 12022"
+          ],
+          [
+            "Annual leakage rate",
+            "≤ 1%"
+          ],
+          [
+            "Tank volume",
+            "1600L"
+          ],
+          [
+            "Power supply",
+            "3 phases, 5 cores, AC380V±10%, 50Hz"
+          ],
+          [
+            "Power",
+            "70kW"
+          ]
+        ]
+      }
+    ],
+    "specificationNotes": [],
+    "faqs": [
+      {
+        "question": "What operations are combined in the SH-1001 mobile workstation?",
+        "answer": "It integrates SF6 recovery, evacuation, centralized storage in six tanks (1,600 L total tank volume), dual-column rectification, gas-quality analysis, and gas refilling in one vehicle-mounted platform."
+      },
+      {
+        "question": "What recovery, vacuum, and filling capacities are specified?",
+        "answer": "The specifications list a recovery speed of 60 m³/h (160 m³/h negative-pressure recovery), vacuum pumping speed of 500 m³/h down to ≤0.8 Pa final vacuum, and gas-filling speed of 150 kg/h at 0.1–1.0 MPa."
+      },
+      {
+        "question": "What power supply does the SH-1001 require?",
+        "answer": "The specified power supply is 3-phase, 5-core AC 380 V ± 10%, 50 Hz, with a rated power of 70 kW."
+      }
+    ],
+    "categorySlug": "recovery-treatment",
+    "categoryOrder": 6,
+    "cardImage": "/images/services/equipment/sh-1001/01-card.png"
+  },
+  {
+    "slug": "sh-101j",
+    "model": "SH-101J",
+    "name": "Centralized SF6 Recovery and Treatment System",
+    "category": "Recovery & treatment",
+    "tag": "Rectification · Quality Control",
+    "summary": "Centralized treatment of recovered SF6 for purification, quality verification and reuse preparation.",
+    "images": [
+      {
+        "src": "/images/services/equipment/sh-101j/01.png",
+        "alt": "SH-101J Centralized SF6 Recovery and Treatment System"
+      },
+      {
+        "src": "/images/services/equipment/sh-101j/02.png",
+        "alt": "SH-101J Centralized SF6 Recovery and Treatment System — view 2"
+      },
+      {
+        "src": "/images/services/equipment/sh-101j/03.png",
+        "alt": "SH-101J Centralized SF6 Recovery and Treatment System — view 3"
+      },
+      {
+        "src": "/images/services/equipment/sh-101j/04.png",
+        "alt": "SH-101J Centralized SF6 Recovery and Treatment System — view 4"
+      }
+    ],
+    "keySpecifications": [
+      {
+        "name": "Recovered SF6 treatment capacity",
+        "value": "80 kg/h Purification Rate"
+      },
+      {
+        "name": "Centralized gas processing",
+        "value": "60 t/year Annual Capacity"
+      },
+      {
+        "name": "Deep purification of recovered SF6",
+        "value": "Rectification + Cryogenic Treatment"
+      },
+      {
+        "name": "Pre-treatment · Power · Purification",
+        "value": "3 Functional Sections"
+      }
+    ],
+    "overview": [
+      {
+        "type": "heading",
+        "text": "Centralized SF6 treatment"
+      },
+      {
+        "type": "paragraph",
+        "text": "The SH-101J Centralized SF6 Recovery and Treatment System is designed for facilities that process recovered SF6 from multiple maintenance operations. It combines pre-treatment, purification, gas analysis and storage preparation in one centralized system."
+      },
+      {
+        "type": "paragraph",
+        "text": "With a purification rate of 80 kg/h and an annual processing capacity of approximately 60 t, the SH-101J is suitable for repeated and large-volume SF6 treatment."
+      },
+      {
+        "type": "heading",
+        "text": "Purification and gas-quality verification"
+      },
+      {
+        "type": "paragraph",
+        "text": "Recovered SF6 can be sampled and analyzed before treatment to determine its condition. The gas then passes through the required pre-treatment and purification stages, including rectification and cryogenic separation, to reduce contaminants and improve gas quality."
+      },
+      {
+        "type": "paragraph",
+        "text": "After treatment, the SF6 can be analyzed again before storage, refilling or reuse. This allows operators to confirm the gas condition before it is returned to service."
+      },
+      {
+        "type": "heading",
+        "text": "Modular operation and control"
+      },
+      {
+        "type": "paragraph",
+        "text": "The system is divided into separate pre-treatment, power and purification sections. Guide-rail-mounted modules provide easier access during commissioning, maintenance and servicing."
+      },
+      {
+        "type": "paragraph",
+        "text": "The PLC control system provides touchscreen operation and remote real-time monitoring. Operators can view the main process parameters from one control interface during treatment."
+      }
+    ],
+    "applications": [
+      "Centralized purification and treatment of recovered SF6 before storage, refilling or reuse.",
+      "Processing of recovered SF6 from substations, switchgear maintenance and other repeated gas-handling operations.",
+      "Preparation of recovered SF6 for quality verification before reuse."
+    ],
+    "features": [
+      "80 kg/h purification rate with an annual processing capacity of approximately 60 t",
+      "Rectification and cryogenic separation for deep purification of recovered SF6",
+      "Gas analysis before and after treatment to verify SF6 quality",
+      "Separate pre-treatment, power and purification sections in a modular system",
+      "PLC control with touchscreen operation and remote real-time monitoring"
+    ],
+    "specificationGroups": [
+      {
+        "title": "System & Processing Performance",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Power supply",
+            "3 phases, 5 cores, AC380V±10%, 50Hz"
+          ],
+          [
+            "Ambient temperature",
+            "(10~+40) °C"
+          ],
+          [
+            "Relative humidity",
+            "< 85 %  (no condensation)"
+          ],
+          [
+            "Working power",
+            "380 V ± 10 %, 50Hz"
+          ],
+          [
+            "Power consumption",
+            "65 kW"
+          ],
+          [
+            "Compressor",
+            "38 m³/h"
+          ],
+          [
+            "Vacuum compressor",
+            "31.3 m³/h"
+          ],
+          [
+            "Vacuum pump",
+            "64 m³/h"
+          ]
+        ]
+      },
+      {
+        "title": "Operating Conditions & Physical Data",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Buffer tank",
+            "220 L"
+          ],
+          [
+            "Ultimate vacuum",
+            "≤10 Pa"
+          ],
+          [
+            "Gas inlet pressure",
+            "< 0.6 MPa"
+          ],
+          [
+            "Cylinder refilling pressure",
+            "≤3.5 MPa"
+          ],
+          [
+            "Filling speed",
+            "80 kg/h (Max)"
+          ],
+          [
+            "Annual leakage rate",
+            "≤1 %"
+          ],
+          [
+            "Quality of treated gas",
+            "Meet the new gas standard in IEC60480"
+          ],
+          [
+            "Dimension",
+            "2.29m1.56m2.4m+2.32m1.94m2.5m+2.31m1.91m2.4m (If the distillation column rising, the height could reach to 5.2m)"
+          ]
+        ]
+      }
+    ],
+    "specificationNotes": [],
+    "faqs": [
+      {
+        "question": "What is the treatment capacity of the SH-101J?",
+        "answer": "The SH-101J has a specified purification and maximum filling rate of 80 kg/h and an annual processing capacity of approximately 60 t."
+      },
+      {
+        "question": "How does the SH-101J purify and verify recovered SF6?",
+        "answer": "Recovered SF6 can be sampled and analyzed before treatment, processed through pre-treatment, rectification, and cryogenic separation, and analyzed again before storage, refilling, or reuse. The specification states treated gas quality meets the new gas standard in IEC 60480."
+      },
+      {
+        "question": "How is the system organized for operation and maintenance?",
+        "answer": "The modular system is divided into separate pre-treatment, power, and purification sections on guide-rail-mounted modules, controlled by a PLC with touchscreen operation and remote real-time monitoring."
+      }
+    ],
+    "categorySlug": "recovery-treatment",
+    "categoryOrder": 7,
+    "cardImage": "/images/services/equipment/sh-101j/01-card.png"
+  },
+  {
+    "slug": "sh-300j",
+    "model": "SH-300J",
+    "name": "SF6 Recovery and Rectification System",
+    "category": "Recovery & treatment",
+    "tag": "Rectification · Reuse",
+    "summary": "SF6 recovery and dual-column rectification for gas purification and reuse.",
+    "images": [
+      {
+        "src": "/images/services/equipment/sh-300j/01.png",
+        "alt": "SH-300J SF6 Recovery and Rectification System"
+      }
+    ],
+    "keySpecifications": [
+      {
+        "name": "High-capacity SF6 gas recovery",
+        "value": "150 kg/h Recovery"
+      },
+      {
+        "name": "Moisture ≤40 ppmv after purification",
+        "value": "≥99.9% Purity"
+      },
+      {
+        "name": "64 m³/h vacuum pump",
+        "value": "≤10 Pa Ultimate Vacuum"
+      },
+      {
+        "name": "80 kg/h gas-state refilling",
+        "value": "300 L Storage Tank"
+      }
+    ],
+    "overview": [
+      {
+        "type": "paragraph",
+        "text": "The SH-300J Recovery and Rectification System is designed for applications where recovered SF6 requires more than basic filtration before reuse. After recovery and preliminary filtration, the gas can be further treated through a dual-column rectification process to improve gas quality before storage or refilling."
+      },
+      {
+        "type": "paragraph",
+        "text": "Molecular-sieve treatment reduces moisture, decomposition products and particles before the gas enters the deeper purification stage. The dual-column arrangement supports continuous or repeated treatment according to the condition of the recovered SF6."
+      },
+      {
+        "type": "heading",
+        "text": "Integrated gas handling"
+      },
+      {
+        "type": "paragraph",
+        "text": "Recovery, evacuation, purification and refilling are coordinated through a PLC-controlled operating system. Separate gas paths are provided for recovery and refilling, while vacuum conditions and transfer pressure can be monitored during operation."
+      },
+      {
+        "type": "paragraph",
+        "text": "After treatment, SF6 can be transferred to storage or returned to the equipment by direct or compressor-assisted filling."
+      }
+    ],
+    "applications": [
+      "Recovery, rectification purification, evacuation and refilling of SF6 for equipment maintenance, gas reuse and centralized gas treatment.",
+      "Purification of recovered SF6 before gas-quality verification for reuse.",
+      "Evacuation and refilling of SF6 gas compartments during maintenance."
+    ],
+    "features": [
+      "Dual-column rectification for deeper purification of recovered SF6",
+      "Molecular-sieve pretreatment reduces moisture, decomposition products and particles before rectification",
+      "Oil-free compression with separate pipelines for SF6 recovery and refilling",
+      "Independent evacuation of the gas-handling system and connected equipment with real-time vacuum monitoring",
+      "PLC-controlled automatic operation with direct and pressure-assisted refilling"
+    ],
+    "specificationGroups": [
+      {
+        "title": "System & Processing Performance",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Power supply",
+            "3 phases, 5 cores, AC380V±10%, 50Hz"
+          ],
+          [
+            "Storage tank",
+            "300L"
+          ],
+          [
+            "Vacuum pump",
+            "64 m³/h (max)"
+          ],
+          [
+            "Compressor",
+            "38 m³/h"
+          ],
+          [
+            "Vacuum compressor",
+            "31.3 m³/h"
+          ],
+          [
+            "Ultimate vacuum",
+            "≤10 Pa"
+          ],
+          [
+            "Gas cylinder refilling pressure",
+            "< 3.5 MPa"
+          ],
+          [
+            "Recovery speed",
+            "150 kg/h"
+          ]
+        ]
+      },
+      {
+        "title": "Operating Conditions & Physical Data",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Refilling speed",
+            "80kg/h (gaseous state)"
+          ],
+          [
+            "Environment temperature",
+            "(-10 ~ +40)°C"
+          ],
+          [
+            "Environment humidity",
+            "< 90%RH"
+          ],
+          [
+            "Leakage rate/year",
+            "< 1%"
+          ],
+          [
+            "Accuracy of dust filtration",
+            "<1μm"
+          ],
+          [
+            "Dimensions",
+            "2400mm*1400mm*2150mm (L*W*H)"
+          ],
+          [
+            "Weight",
+            "1800kg"
+          ]
+        ]
+      }
+    ],
+    "specificationNotes": [],
+    "faqs": [
+      {
+        "question": "What type of SF6 treatment is the SH-300J designed for?",
+        "answer": "The SH-300J is designed for recovered SF6 that requires further purification before storage, refilling or reuse. In addition to recovery and basic filtration, it uses dual-column rectification for deeper gas treatment."
+      },
+      {
+        "question": "How is the SH-300J different from a standard SF6 gas handling unit?",
+        "answer": "A standard gas handling unit mainly focuses on recovery, evacuation, filtration and refilling. The SH-300J adds dual-column rectification, allowing recovered SF6 to receive deeper purification within the same system."
+      },
+      {
+        "question": "What gas quality can the SH-300J achieve after purification?",
+        "answer": "The specified purification performance includes SF6 purity of ≥99.9%, moisture ≤40 ppmv, CF4 ≤0.01% and air ≤0.03%. Final reuse should still be based on the applicable gas-quality requirements."
+      },
+      {
+        "question": "Can the purified SF6 be returned directly to the equipment?",
+        "answer": "The SH-300J can refill treated SF6 back into the equipment, but gas quality should be verified before return to service. Purification performance and the applicable gas-quality requirements should both be considered before reuse."
+      }
+    ],
+    "categorySlug": "recovery-treatment",
+    "categoryOrder": 8,
+    "cardImage": "/images/services/equipment/sh-300j/01-card.png"
+  },
+  {
+    "slug": "sv-s",
+    "model": "SV-S",
+    "name": "SF6 Vacuum Pumping Equipment",
+    "category": "Evacuation & refilling",
+    "tag": "Mobile Operation · Automatic Vacuum Stop",
+    "summary": "Mobile vacuum pumping equipment for evacuating SF6 gas compartments in electrical switchgear and circuit breakers, with a cylinder-to-compartment filling function.",
+    "images": [
+      {
+        "src": "/images/services/equipment/sv-s/01.png",
+        "alt": "SV-S SF6 Vacuum Pumping Equipment"
+      },
+      {
+        "src": "/images/services/equipment/sv-s/02.png",
+        "alt": "SV-S SF6 Vacuum Pumping Equipment — view 2"
+      },
+      {
+        "src": "/images/services/equipment/sv-s/03.png",
+        "alt": "SV-S SF6 Vacuum Pumping Equipment — view 3"
+      },
+      {
+        "src": "/images/services/equipment/sv-s/04.png",
+        "alt": "SV-S SF6 Vacuum Pumping Equipment — view 4"
+      },
+      {
+        "src": "/images/services/equipment/sv-s/05.png",
+        "alt": "SV-S SF6 Vacuum Pumping Equipment — view 5"
+      }
+    ],
+    "keySpecifications": [
+      {
+        "name": "Vacuum Pumping Speed (six listed models)",
+        "value": "8–300 m³/h"
+      },
+      {
+        "name": "Ultimate Vacuum (series catalog)",
+        "value": "10 Pa"
+      },
+      {
+        "name": "Power Supply",
+        "value": "380 VAC, 50 Hz"
+      },
+      {
+        "name": "Certification (as stated in supplied catalog)",
+        "value": "CE"
+      }
+    ],
+    "overview": [
+      {
+        "type": "heading",
+        "text": "Vacuum pumping and SF6 filling"
+      },
+      {
+        "type": "paragraph",
+        "text": "The SV-S is designed for vacuum pumping in SF6 electrical equipment, including GIS and high-voltage circuit breakers. Six models provide nominal pumping speeds from 8 to 300 m³/h. The equipment also supports filling SF6 from a gas cylinder into a gas compartment."
+      },
+      {
+        "type": "heading",
+        "text": "Operation and protection"
+      },
+      {
+        "type": "paragraph",
+        "text": "The unit provides an automatic vacuum stop function and an anti-oil-backflow valve. The valve helps prevent pump oil from entering the connected gas line after evacuation. An exhaust treatment device is provided for the vacuum pump discharge. The mobile frame includes a tool tray. SV-S100 and SV-S200 product descriptions also specify phase-sequence protection and a digital vacuum display."
+      }
+    ],
+    "applications": [
+      "Evacuation of SF6 gas compartments in 10–110 kV electrical equipment",
+      "Vacuum pumping for 220 kV and 500 kV porcelain-column circuit breakers",
+      "Evacuation of connecting pipelines before SF6 filling."
+    ],
+    "features": [
+      "Mobile frame with pump capacities available for different evacuation requirements",
+      "Vacuum pumping and SF6 filling from a gas cylinder into an equipment gas compartment",
+      "Automatic vacuum stop function",
+      "Anti-oil-backflow valve to limit oil migration into the connected gas line after pumping",
+      "Pump exhaust treatment device and integrated tool tray"
+    ],
+    "specificationGroups": [
+      {
+        "title": "SV-S Model Data (series catalog)",
+        "headers": [
+          "Model",
+          "Dimensions (L × W × H)",
+          "Weight",
+          "Pumping speed",
+          "Ultimate vacuum",
+          "Power supply",
+          "Certification"
+        ],
+        "rows": [
+          [
+            "SV-S8",
+            "750 × 530 × 610 mm",
+            "120 kg",
+            "8 m³/h",
+            "10 Pa",
+            "380 VAC, 50 Hz",
+            "CE"
+          ],
+          [
+            "SV-S17",
+            "750 × 530 × 610 mm",
+            "130 kg",
+            "17 m³/h",
+            "10 Pa",
+            "380 VAC, 50 Hz",
+            "CE"
+          ],
+          [
+            "SV-S64",
+            "950 × 650 × 1200 mm",
+            "260 kg",
+            "64 m³/h",
+            "10 Pa",
+            "380 VAC, 50 Hz",
+            "CE"
+          ],
+          [
+            "SV-S100",
+            "950 × 650 × 1200 mm",
+            "270 kg",
+            "100 m³/h",
+            "10 Pa",
+            "380 VAC, 50 Hz",
+            "CE"
+          ],
+          [
+            "SV-S200",
+            "1500 × 830 × 1200 mm",
+            "380 kg",
+            "200 m³/h",
+            "10 Pa",
+            "380 VAC, 50 Hz",
+            "CE"
+          ],
+          [
+            "SV-S300",
+            "1500 × 830 × 1200 mm",
+            "390 kg",
+            "300 m³/h",
+            "10 Pa",
+            "380 VAC, 50 Hz",
+            "CE"
+          ]
+        ]
+      },
+      {
+        "title": "SV-S100 Detailed Data (separate model sheet)",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Pumping speed",
+            "100 m³/h"
+          ],
+          [
+            "Ultimate vacuum",
+            "≤10 Pa"
+          ],
+          [
+            "Power supply",
+            "380 VAC, 50 Hz"
+          ],
+          [
+            "Maximum power",
+            "2.2 kW"
+          ],
+          [
+            "Ambient temperature",
+            "10–40 °C"
+          ],
+          [
+            "Ambient humidity",
+            "<85% RH, non-condensing"
+          ],
+          [
+            "Weight",
+            "220 kg"
+          ],
+          [
+            "Dimensions (L × W × H)",
+            "950 × 700 × 1000 mm"
+          ]
+        ]
+      },
+      {
+        "title": "SV-S200 Detailed Data (separate model sheet)",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Pumping speed",
+            "200 m³/h"
+          ],
+          [
+            "Ultimate vacuum",
+            "≤10 Pa"
+          ],
+          [
+            "Power supply",
+            "380 VAC, 50 Hz"
+          ],
+          [
+            "Maximum power",
+            "5.5 kW"
+          ],
+          [
+            "Ambient temperature",
+            "10–40 °C"
+          ],
+          [
+            "Ambient humidity",
+            "<85% RH, non-condensing"
+          ],
+          [
+            "Weight",
+            "300 kg"
+          ],
+          [
+            "Dimensions (L × W × H)",
+            "1260 × 700 × 1040 mm"
+          ]
+        ]
+      },
+      {
+        "title": "Supplied Components",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Emergency stop button",
+            "Standard"
+          ],
+          [
+            "Phase-sequence indicator",
+            "Standard"
+          ],
+          [
+            "Exhaust treatment device",
+            "Standard"
+          ],
+          [
+            "Solenoid valve and manual valve",
+            "Standard"
+          ],
+          [
+            "Switchgear connectors",
+            "2"
+          ],
+          [
+            "Cable reel",
+            "Listed with fixed and swivel wheels"
+          ],
+          [
+            "Tool tray and connector box",
+            "Includes power cable"
+          ]
+        ]
+      },
+      {
+        "title": "Optional Pump Configurations (separate English-language source)",
+        "headers": [
+          "Pumping speed",
+          "Backing pump speed",
+          "Ultimate vacuum"
+        ],
+        "rows": [
+          [
+            "252 m³/h",
+            "64 m³/h",
+            "≤0.08 mbar"
+          ],
+          [
+            "252 m³/h",
+            "200 m³/h",
+            "≤0.08 mbar"
+          ],
+          [
+            "505 m³/h",
+            "64 m³/h",
+            "≤0.08 mbar"
+          ],
+          [
+            "505 m³/h",
+            "200 m³/h",
+            "≤0.08 mbar"
+          ]
+        ]
+      }
+    ],
+    "specificationNotes": [
+      "Additional option: High-capacity pumping configuration of 1,000–2,000 m³/h (availability and model compatibility to be confirmed)."
+    ],
+    "faqs": [
+      {
+        "question": "What equipment can the SV-S evacuate?",
+        "answer": "The series is intended for SF6 electrical equipment rated 10–110 kV and for 220 kV and 500 kV porcelain-column circuit breakers."
+      },
+      {
+        "question": "Can the SV-S also fill SF6 gas?",
+        "answer": "Yes. The supplied product information specifies a filling function from an SF6 cylinder to an equipment gas compartment."
+      },
+      {
+        "question": "How does the unit help prevent pump oil backflow?",
+        "answer": "An anti-oil-backflow valve helps prevent oil from entering the connected gas line after vacuum pumping."
+      },
+      {
+        "question": "How do I select an SV-S model?",
+        "answer": "Select the pumping speed for the gas compartment and operating requirements. The six catalog models range from 8 to 300 m³/h. Confirm the applicable dimensions, weight, and ultimate vacuum with the manufacturer, particularly for SV-S100 and SV-S200."
+      }
+    ],
+    "categorySlug": "evacuation-refilling",
+    "categoryOrder": 9,
+    "cardImage": "/images/services/equipment/sv-s/01-card.png"
+  },
+  {
+    "slug": "sf-as2",
+    "model": "SF-AS2",
+    "name": "Automatic SF6 Gas Filling and Leak Assessment Unit",
+    "category": "Evacuation & refilling",
+    "tag": "Automatic Refilling · Leak Assessment",
+    "summary": "Automatic SF6 refilling and annual leakage assessment for energized GIS and GIL equipment rated 110 kV and above.",
+    "images": [
+      {
+        "src": "/images/services/equipment/sf-as2/01.png",
+        "alt": "SF-AS2 Automatic SF6 Gas Filling and Leak Assessment Unit"
+      },
+      {
+        "src": "/images/services/equipment/sf-as2/02.png",
+        "alt": "SF-AS2 Automatic SF6 Gas Filling and Leak Assessment Unit — view 2"
+      },
+      {
+        "src": "/images/services/equipment/sf-as2/03.png",
+        "alt": "SF-AS2 Automatic SF6 Gas Filling and Leak Assessment Unit — view 3"
+      },
+      {
+        "src": "/images/services/equipment/sf-as2/04.png",
+        "alt": "SF-AS2 Automatic SF6 Gas Filling and Leak Assessment Unit — view 4"
+      }
+    ],
+    "keySpecifications": [
+      {
+        "name": "Output Pressure",
+        "value": "≤1 MPa"
+      },
+      {
+        "name": "Filling Rate",
+        "value": "10–80 kg/h"
+      },
+      {
+        "name": "Weighing Resolution",
+        "value": "10 g"
+      },
+      {
+        "name": "Remote Data Transmission",
+        "value": "4G/5G"
+      }
+    ],
+    "overview": [
+      {
+        "type": "heading",
+        "text": "Automatic SF6 refilling"
+      },
+      {
+        "type": "paragraph",
+        "text": "The SF-AS2 refills SF6 in energized GIS and GIL equipment rated 110 kV and above. It supports automatic and manual filling, with adjustable output pressure. A precision pressure-reducing and regulating valve maintains the supplied SF6 in the gas phase. Operators control the unit through a 10-inch industrial touchscreen."
+      },
+      {
+        "type": "heading",
+        "text": "Leak assessment and remote monitoring"
+      },
+      {
+        "type": "paragraph",
+        "text": "The integrated weighing system measures the mass of SF6 added during refilling. Its 0–20 kg weighing range, C5 accuracy class and 10 g resolution provide data for annual leakage assessment. The unit supports 4G/5G data transmission for remote monitoring."
+      }
+    ],
+    "applications": [
+      "SF6 refilling of energized GIS and GIL equipment rated 110 kV and above",
+      "Annual SF6 leakage assessment using the measured mass of gas added during refilling",
+      "Recording SF6 refill quantities during planned gas-compartment maintenance."
+    ],
+    "features": [
+      "Automatic and manual SF6 filling modes",
+      "Adjustable output pressure up to 1 MPa",
+      "Weighing system with C5 accuracy class and 10 g resolution",
+      "Precision pressure-reducing and regulating valve for gaseous SF6 delivery",
+      "10-inch industrial touchscreen and 4G/5G remote data transmission"
+    ],
+    "specificationGroups": [
+      {
+        "title": "Gas Filling",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Output pressure",
+            "≤1 MPa"
+          ],
+          [
+            "Filling rate",
+            "10–80 kg/h"
+          ],
+          [
+            "Filling pressure error",
+            "<0.02 MPa±1% [source notation; requires confirmation]"
+          ],
+          [
+            "Filling modes",
+            "Automatic / Manual"
+          ]
+        ]
+      },
+      {
+        "title": "Weighing and Gas Supply",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Weighing range",
+            "0–20 kg"
+          ],
+          [
+            "Weighing accuracy",
+            "C5 class"
+          ],
+          [
+            "Weighing resolution",
+            "10 g"
+          ],
+          [
+            "SF6 cylinder",
+            "40 L @ 50 kg SF6 [as specified in source]"
+          ],
+          [
+            "Filling hose",
+            "DN13 × 5 m"
+          ],
+          [
+            "Hose connections",
+            "DN20 self-sealing connector at one end; three-way adapter to 3/8-inch ball valve at the other end"
+          ]
+        ]
+      },
+      {
+        "title": "Communication and Electrical",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Remote data transmission",
+            "4G/5G"
+          ],
+          [
+            "Power supply",
+            "220 VAC, 50 Hz"
+          ],
+          [
+            "Local interface",
+            "10-inch industrial touchscreen"
+          ]
+        ]
+      },
+      {
+        "title": "Physical Specifications",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Weight",
+            "65 kg"
+          ],
+          [
+            "Dimensions (L × W × H)",
+            "606 × 470 × 1700 mm"
+          ]
+        ]
+      }
+    ],
+    "specificationNotes": [],
+    "faqs": [
+      {
+        "question": "What equipment is the SF-AS2 designed for?",
+        "answer": "It is designed for SF6 refilling and leakage assessment in GIS and GIL equipment rated 110 kV and above."
+      },
+      {
+        "question": "Can it refill SF6 while the electrical equipment is energized?",
+        "answer": "Yes. The SF-AS2 is designed for SF6 refilling with the connected electrical equipment energized, subject to the site's operating procedures and equipment compatibility."
+      },
+      {
+        "question": "How does the unit support annual leakage assessment?",
+        "answer": "Its weighing system measures the mass of SF6 added during refilling. These measurements support leakage assessment; the source document does not specify the calculation method."
+      },
+      {
+        "question": "Can the SF-AS2 transmit data remotely?",
+        "answer": "Yes. It supports 4G/5G data transmission. The source document does not specify communication protocols or remote-control functions."
+      }
+    ],
+    "categorySlug": "evacuation-refilling",
+    "categoryOrder": 11,
+    "cardImage": "/images/services/equipment/sf-as2/01-card.png"
+  },
+  {
+    "slug": "sa-912",
+    "model": "SA-912",
+    "name": "High-Accuracy SF6 Gas Analyzer",
+    "category": "Gas analysis",
+    "tag": "Independent Gas Paths · Direct Sampling",
+    "summary": "Portable analyzer for SF6 purity, moisture and decomposition-gas measurement in GIS and switchgear.",
+    "images": [
+      {
+        "src": "/images/services/equipment/sa-912/01.png",
+        "alt": "SA-912 High-Accuracy SF6 Gas Analyzer"
+      }
+    ],
+    "keySpecifications": [
+      {
+        "name": "SF6 Purity",
+        "value": "0–100% vol"
+      },
+      {
+        "name": "Maximum Permissible Purity Error",
+        "value": "±0.5% vol"
+      },
+      {
+        "name": "Dew Point",
+        "value": "−60 to +20 °C"
+      },
+      {
+        "name": "Decomposition Products",
+        "value": "SO2 · H2S · CO"
+      }
+    ],
+    "overview": [
+      {
+        "type": "paragraph",
+        "text": "The SA-912 Portable SF6 Gas Analyzer is designed for precise multi-parameter analysis of SF6 during field inspection and maintenance. This version uses direct sampling without a pump-back system and measures SF6 purity, moisture and decomposition products in one instrument."
+      },
+      {
+        "type": "heading",
+        "text": "Measurement-focused design"
+      },
+      {
+        "type": "paragraph",
+        "text": "Independent gas paths and a multi-sensor arrangement help reduce cross-sensitivity during multi-parameter analysis. Automatic zero and span calibration of the moisture sensor, together with real-time flow and temperature compensation, helps maintain consistent measurement under changing field conditions."
+      },
+      {
+        "type": "paragraph",
+        "text": "The analyzer also supports conversion between mass and volume ratios for SF6 purity and automatic conversion of moisture values to standard reference conditions."
+      },
+      {
+        "type": "heading",
+        "text": "Field operation"
+      },
+      {
+        "type": "paragraph",
+        "text": "Measurement values are displayed in real time on the color touchscreen and can be stored for later review, printing and data management. Direct sampling keeps the measurement workflow straightforward, while integrated file management supports recording and reviewing field test results."
+      }
+    ],
+    "applications": [
+      "On-site SF6 gas analysis during GIS and circuit breaker commissioning and maintenance.",
+      "Gas quality checks before refilling electrical equipment with recovered SF6.",
+      "SF6 purity, moisture, and decomposition gas testing during electrical equipment manufacturing and factory inspection."
+    ],
+    "features": [
+      "Measures SF6 purity, moisture and decomposition products with one instrument",
+      "Independent gas paths and a multi-sensor arrangement help reduce cross-sensitivity",
+      "Automatic zero and span calibration of the moisture sensor",
+      "Real-time flow and temperature compensation help maintain stable measurement"
+    ],
+    "specificationGroups": [
+      {
+        "title": "SF6 Purity",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Measurement Principle",
+            "Thermal conductivity"
+          ],
+          [
+            "Measurement Range",
+            "0–100% vol"
+          ],
+          [
+            "Maximum Permissible Error",
+            "±0.5% vol"
+          ]
+        ]
+      },
+      {
+        "title": "Humidity",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Measurement Principle",
+            "Capacitive"
+          ],
+          [
+            "Measurement Range",
+            "−60 to +20 °C"
+          ],
+          [
+            "Maximum Permissible Error",
+            "±2 °C"
+          ]
+        ]
+      },
+      {
+        "title": "SO2 Detection",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Measurement Principle",
+            "Electrochemical"
+          ],
+          [
+            "Measurement Range",
+            "0–100 μL/L"
+          ],
+          [
+            "Maximum Permissible Error",
+            "0.5 μL/L for 0–10 μL/L; 5% for 10–100 μL/L"
+          ]
+        ]
+      },
+      {
+        "title": "H2S Detection",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Measurement Principle",
+            "Electrochemical"
+          ],
+          [
+            "Measurement Range",
+            "0–100 μL/L"
+          ],
+          [
+            "Maximum Permissible Error",
+            "0.5 μL/L for 0–10 μL/L; 5% for 10–100 μL/L"
+          ]
+        ]
+      },
+      {
+        "title": "CO Detection",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Measurement Principle",
+            "Electrochemical"
+          ],
+          [
+            "Measurement Range",
+            "0–500 μL/L"
+          ],
+          [
+            "Maximum Permissible Error",
+            "±2 μL/L for 0–50 μL/L; ±4% for 50–500 μL/L"
+          ]
+        ]
+      }
+    ],
+    "specificationNotes": [],
+    "faqs": [
+      {
+        "question": "What does “Direct Sampling” mean in actual field use?",
+        "answer": "Direct sampling means that the gas passes through the analyzer for measurement without an integrated pump-back process. Unlike the pump-back version, the sampled SF6 is not automatically returned to the gas compartment after the test, so sample-gas handling should follow the site procedure."
+      },
+      {
+        "question": "What supports stable measurement in the SA-912?",
+        "answer": "Independent gas paths and a multi-sensor arrangement help reduce cross-sensitivity during multi-parameter analysis. The analyzer also uses real-time flow and temperature compensation, while the moisture sensor performs automatic zero and span calibration."
+      },
+      {
+        "question": "What are the purity and humidity measurement ranges and permissible errors?",
+        "answer": "The SF6 purity range is 0–100% vol, with a maximum permissible error of ±0.5% vol. The humidity measurement range is −60 to +20 °C, with a maximum permissible error of ±2 °C."
+      },
+      {
+        "question": "Is the SA-912 suitable for repeated field measurements on different GIS compartments?",
+        "answer": "Yes. The analyzer is designed for portable field testing, with real-time display, internal data storage and file-management functions. For repeated measurements, operators should also consider how the sampled SF6 will be handled because this version does not include automatic pump-back."
+      }
+    ],
+    "categorySlug": "gas-analysis",
+    "categoryOrder": 12,
+    "cardImage": "/images/services/equipment/sa-912/01-card.png"
+  },
+  {
+    "slug": "sa-913",
+    "model": "SA-913",
+    "name": "SF6 Gas Analyzer with Pump-Back System",
+    "category": "Gas analysis",
+    "tag": "Zero-emission Sampling · Pump-back System",
+    "summary": "Multi-parameter gas analysis with sample gas return",
+    "images": [
+      {
+        "src": "/images/services/equipment/sa-913/01.png",
+        "alt": "SA-913 SF6 Gas Analyzer with Pump-Back System"
+      },
+      {
+        "src": "/images/services/equipment/sa-913/02.png",
+        "alt": "SA-913 SF6 Gas Analyzer with Pump-Back System — view 2"
+      },
+      {
+        "src": "/images/services/equipment/sa-913/03.png",
+        "alt": "SA-913 SF6 Gas Analyzer with Pump-Back System — view 3"
+      },
+      {
+        "src": "/images/services/equipment/sa-913/04.png",
+        "alt": "SA-913 SF6 Gas Analyzer with Pump-Back System — view 4"
+      },
+      {
+        "src": "/images/services/equipment/sa-913/05.png",
+        "alt": "SA-913 SF6 Gas Analyzer with Pump-Back System — view 5"
+      }
+    ],
+    "keySpecifications": [
+      {
+        "name": "SF6 purity, dew point, SO2, H2S, CO and H2",
+        "value": "6 Parameters"
+      },
+      {
+        "name": "Reduced SF6 loss",
+        "value": "Sample Gas Return"
+      },
+      {
+        "name": "Stable readings with automatic result lock",
+        "value": "Automatic Measurement"
+      },
+      {
+        "name": "Easy transfer of measurement records",
+        "value": "USB Data Export"
+      }
+    ],
+    "overview": [
+      {
+        "type": "paragraph",
+        "text": "The SA-913 SF6 Gas Analyzer with Pump-back System combines six-parameter gas analysis with automatic sample gas return. It is designed for SF6 gas-quality assessment during maintenance, gas handling, including checks before gas reuse or refilling. After measurement, the sampled gas can be returned to the gas compartment after measurement instead of being intentionally released."
+      },
+      {
+        "type": "heading",
+        "text": "Design"
+      },
+      {
+        "type": "paragraph",
+        "text": "A 10.4-inch touchscreen provides clear access to measurement values and operating functions, while physical keys offer an additional means of control. Automatic gas-flow adjustment maintains suitable sampling conditions throughout the measurement."
+      },
+      {
+        "type": "paragraph",
+        "text": "With one-touch operation, the analyzer continues measuring until the readings meet the required stability criteria and then locks the results automatically. An integrated diagnostic function compares the measured values with selected criteria to support on-site gas-condition assessment."
+      },
+      {
+        "type": "heading",
+        "text": "Field use"
+      },
+      {
+        "type": "paragraph",
+        "text": "The pump-back system enables zero-emission sampling during routine SF6 testing. Once measurement is complete, the sampled SF6 can be pumped directly back into the gas compartment. When direct return is not required, the gas can also be recovered to an external gas bag or suitable storage container for further handling."
+      },
+      {
+        "type": "paragraph",
+        "text": "Rechargeable battery operation, internal data storage and USB export support mobile field measurement. The wheeled protective case makes the analyzer easier to transport between measurement locations and protects the instrument in demanding field environments."
+      }
+    ],
+    "applications": [
+      "On-site SF6 gas analysis during GIS and circuit breaker commissioning and maintenance.",
+      "Repeated gas quality measurements across multiple SF6-filled compartments during scheduled inspections.",
+      "SF6 testing during field maintenance where sample gas must be recovered through the pump-back system."
+    ],
+    "features": [
+      "Zero-emission sampling with automatic return of the sampled SF6 to the gas compartment",
+      "Measures SF6 purity, dew point, SO2, H2S, CO and H2 with one instrument",
+      "One-touch measurement continues until the readings are stable, then locks the results automatically",
+      "Integrated diagnostic function evaluates gas condition against selected criteria"
+    ],
+    "specificationGroups": [
+      {
+        "title": "Purity",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Measuring principle",
+            "Thermal conductivity"
+          ],
+          [
+            "Measuring range",
+            "(0~-100)% Vol"
+          ],
+          [
+            "Measuring accuracy",
+            "±0.2% (volume percentage)"
+          ],
+          [
+            "Respond time(T)",
+            "<60s"
+          ]
+        ]
+      },
+      {
+        "title": "Moisture",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Measuring principle",
+            "Resistance-capacitance"
+          ],
+          [
+            "Measuring range",
+            "(-60-+20) °C"
+          ],
+          [
+            "Accuracy",
+            "±2 ℃"
+          ],
+          [
+            "Respond time",
+            "≤3 min"
+          ]
+        ]
+      },
+      {
+        "title": "Decomposition Products",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Measuring principle",
+            "Resistance-capacitance"
+          ],
+          [
+            "Measuring range",
+            "SO2: (0-100)ppm, H2S : (0-100)ppm, CO: (0~500)ppm"
+          ],
+          [
+            "Respond time",
+            "<60s"
+          ]
+        ]
+      },
+      {
+        "title": "Technical data",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Touch screen",
+            "10.4\""
+          ],
+          [
+            "Batery",
+            "5200 mAh chargeable li-ion battery"
+          ],
+          [
+            "Power",
+            "Input: (100-240) VAC, 50/60 Hz, 0.5 A; Output: 29.4 V 2.00 A,58.8 W MAX"
+          ],
+          [
+            "Charging time",
+            "≤6h"
+          ],
+          [
+            "Time of endurance",
+            ">12h"
+          ],
+          [
+            "Environment temperature",
+            "(-10 ~+40)℃"
+          ],
+          [
+            "Environment humidity",
+            "15-90% RH (No condensation)"
+          ],
+          [
+            "Dimension",
+            "560mm*455mm*265mm (L*W*H)"
+          ],
+          [
+            "Weight",
+            "25kg"
+          ]
+        ]
+      }
+    ],
+    "specificationNotes": [],
+    "faqs": [
+      {
+        "question": "Why choose the SA-913 with a pump-back system instead of a standard SF6 analyzer?",
+        "answer": "The pump-back system returns the sampled SF6 after measurement instead of intentionally releasing it to the atmosphere. This is especially useful when repeated gas-quality measurements are required or when minimizing SF6 loss is an important part of the maintenance procedure."
+      },
+      {
+        "question": "Where does the sampled SF6 go after the measurement is complete?",
+        "answer": "The sampled gas can be pumped directly back into the gas compartment. If direct return is not required, it can also be recovered to an external gas bag or suitable storage container for further handling."
+      },
+      {
+        "question": "Can the SA-913 be used to check recovered SF6 before reuse or refilling?",
+        "answer": "Yes. The analyzer can measure SF6 purity, dew point and decomposition gases in recovered SF6 before it is reused, treated or refilled. The measured values can then be compared with the applicable gas-quality requirements before the next handling step is selected."
+      },
+      {
+        "question": "How does the automatic measurement know when the test is complete?",
+        "answer": "After one-touch start, the analyzer continues measuring until the readings meet the selected stability criteria. The results are then locked automatically, reducing the need for the operator to decide manually when the values are stable enough to record."
+      }
+    ],
+    "categorySlug": "gas-analysis",
+    "categoryOrder": 13,
+    "cardImage": "/images/services/equipment/sa-913/01-card.png"
+  },
+  {
+    "slug": "sa-915",
+    "model": "SA-915",
+    "name": "Smart SF6 Gas Analyzer",
+    "category": "Gas analysis",
+    "tag": "Advanced Connectivity · Digital Access",
+    "summary": "Multi-parameter SF6 analysis with flexible testing and connected data access.",
+    "images": [
+      {
+        "src": "/images/services/equipment/sa-915/01.png",
+        "alt": "SA-915 Smart SF6 Gas Analyzer"
+      }
+    ],
+    "keySpecifications": [
+      {
+        "name": "Selectable Channels",
+        "value": "Multi-gas"
+      },
+      {
+        "name": "Sample Pressure",
+        "value": "0.3–1 MPa"
+      },
+      {
+        "name": "Connectivity",
+        "value": "Wi-Fi · USB · LAN"
+      },
+      {
+        "name": "Battery",
+        "value": "8000 mAh"
+      }
+    ],
+    "overview": [
+      {
+        "type": "paragraph",
+        "text": "The SA-915 Smart SF6 Gas Analyzer is designed for multi-parameter gas-quality measurement during the inspection and maintenance of SF6-filled electrical equipment. Measurement channels can be selected according to the field task, including SF6 purity, moisture, O2, decomposition products and selected mixed-gas components."
+      },
+      {
+        "type": "heading",
+        "text": "Flexible measurement setup"
+      },
+      {
+        "type": "paragraph",
+        "text": "Operators can configure the measurement type, gas source and test procedure according to the sensors installed in the instrument. Measurements can be completed automatically according to reading stability, by a preset time, or manually when required."
+      },
+      {
+        "type": "paragraph",
+        "text": "The analyzer automatically recognizes sampling pressure within the specified 0.3–1 MPa range. The main screen displays selected gas parameters, real-time sensor values, gas flow and measurement status throughout the test."
+      },
+      {
+        "type": "heading",
+        "text": "Field operation and data access"
+      },
+      {
+        "type": "paragraph",
+        "text": "The analyzer combines touchscreen operation with a rotary control for menu selection and confirmation. Status indicators provide a quick visual indication of normal, limit and alarm conditions during measurement."
+      },
+      {
+        "type": "paragraph",
+        "text": "Wi-Fi, USB and LAN interfaces support measurement-data export, device setup and network access, while the internal rechargeable battery supports mobile field use. Before measurement, the gas path can be purged to reduce the influence of residual air on the test result."
+      }
+    ],
+    "applications": [
+      "On-site SF6 gas quality testing during GIS and circuit breaker commissioning and maintenance.",
+      "Periodic gas condition checks across SF6-filled equipment in substations.",
+      "SF6 gas testing during electrical equipment manufacturing and factory inspection."
+    ],
+    "features": [
+      "Selectable measurement channels for SF6 purity, moisture, O2, decomposition products and selected mixed-gas components",
+      "Automatic, timed or manual measurement completion for different field test procedures",
+      "Touchscreen and rotary-control operation with real-time measurement and status display",
+      "Automatic sampling-pressure recognition within the 0.3–1 MPa operating range",
+      "Wi-Fi, USB and LAN connectivity for data export, device setup and network access"
+    ],
+    "specificationGroups": [
+      {
+        "title": "SF6 Gas Purity",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Measurement Principle",
+            "Thermal Conductivity"
+          ],
+          [
+            "Measurement Range",
+            "0–100% vol."
+          ],
+          [
+            "Maximum permissible errors",
+            "±0.5% vol."
+          ]
+        ]
+      },
+      {
+        "title": "Moisture",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Measurement Principle",
+            "Capacitive Sensor"
+          ],
+          [
+            "Measurement Range",
+            "−60°C to +20°C"
+          ],
+          [
+            "Maximum permissible errors",
+            "±2°C"
+          ]
+        ]
+      },
+      {
+        "title": "Sulfur Dioxide (SO2)",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Measurement Principle",
+            "Electrochemical Sensor"
+          ],
+          [
+            "Measurement Range",
+            "0–100 μL/L"
+          ],
+          [
+            "Maximum permissible errors",
+            "±0.5 μL/L (0–10 μL/L); ±5% (10–100 μL/L)"
+          ]
+        ]
+      },
+      {
+        "title": "Hydrogen Sulfide (H2S)",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Measurement Principle",
+            "Electrochemical Sensor"
+          ],
+          [
+            "Measurement Range",
+            "0–100 μL/L"
+          ],
+          [
+            "Maximum permissible errors",
+            "±0.5 μL/L (0–10 μL/L); ±5% (10–100 μL/L)"
+          ]
+        ]
+      },
+      {
+        "title": "Carbon Monoxide (CO)",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Measurement Principle",
+            "Electrochemical Sensor"
+          ],
+          [
+            "Measurement Range",
+            "0–500 μL/L"
+          ],
+          [
+            "Maximum permissible errors",
+            "±2 μL/L (0–50 μL/L); ±4% (50–500 μL/L)"
+          ]
+        ]
+      }
+    ],
+    "specificationNotes": [],
+    "faqs": [
+      {
+        "question": "Can I configure which gas parameters are measured?",
+        "answer": "Yes. The measurement channels can be configured according to the sensors installed in the analyzer and the required field task. Depending on the configuration, the instrument can measure SF6 purity, moisture, O2, decomposition products and selected mixed-gas components."
+      },
+      {
+        "question": "What is the difference between automatic, timed and manual measurement modes?",
+        "answer": "Automatic mode ends the measurement when the readings meet the stability criteria. Timed mode runs the test for a preset period, while manual mode allows the operator to decide when the measurement is complete. This gives technicians more flexibility for different test procedures and gas conditions."
+      },
+      {
+        "question": "What does the 0.3–1 MPa sample-pressure range mean for field testing?",
+        "answer": "The analyzer is designed to accept sample gas within the specified 0.3–1 MPa operating range. It recognizes the sampling pressure during measurement, helping the operator confirm that the connected gas source is within the intended test range."
+      },
+      {
+        "question": "What can I do with Wi-Fi, USB and LAN connectivity?",
+        "answer": "The connectivity options allow measurement data to be exported, transferred or accessed for further record keeping and analysis. USB can be used for local data transfer, while LAN and Wi-Fi support network-based access where the site configuration allows it. Yes. Gas measurement does not depend on a network connection. The analyzer can be operated locally using the touchscreen and rotary control, while measurement data can be stored in the instrument and exported later through USB."
+      }
+    ],
+    "categorySlug": "gas-analysis",
+    "categoryOrder": 15,
+    "cardImage": "/images/services/equipment/sa-915/01-card.png"
+  },
+  {
+    "slug": "sd-01",
+    "model": "SD-01",
+    "name": "Electronic SF6 Gas Density Monitor",
+    "category": "Density monitoring",
+    "tag": "Real-Time Density Monitoring · Remote Data Transmission",
+    "summary": "Electronic monitor for SF6 gas density, pressure and temperature, with trend display, leakage assessment and remote signal output.",
+    "images": [
+      {
+        "src": "/images/services/equipment/sd-01/01.png",
+        "alt": "SD-01 Electronic SF6 Gas Density Monitor"
+      },
+      {
+        "src": "/images/services/equipment/sd-01/02.png",
+        "alt": "SD-01 Electronic SF6 Gas Density Monitor — view 2"
+      },
+      {
+        "src": "/images/services/equipment/sd-01/03.png",
+        "alt": "SD-01 Electronic SF6 Gas Density Monitor — view 3"
+      },
+      {
+        "src": "/images/services/equipment/sd-01/04.png",
+        "alt": "SD-01 Electronic SF6 Gas Density Monitor — view 4"
+      },
+      {
+        "src": "/images/services/equipment/sd-01/05.png",
+        "alt": "SD-01 Electronic SF6 Gas Density Monitor — view 5"
+      }
+    ],
+    "keySpecifications": [
+      {
+        "name": "Pressure Measurement Range",
+        "value": "0.1 to 0.9 MPa"
+      },
+      {
+        "name": "Electronic Density Error",
+        "value": "≤±0.5% F.S."
+      },
+      {
+        "name": "Temperature Error",
+        "value": "±1 °C"
+      },
+      {
+        "name": "Enclosure Protection",
+        "value": "IP65"
+      }
+    ],
+    "overview": [
+      {
+        "type": "heading",
+        "text": "SF6 density monitoring"
+      },
+      {
+        "type": "paragraph",
+        "text": "The SD-01 monitors SF6 gas pressure, temperature and density in sealed electrical equipment. Temperature compensation supports density measurement as ambient conditions change. The device displays a trend curve so operators can review changes in gas density over time."
+      },
+      {
+        "type": "heading",
+        "text": "Trend assessment and remote signals"
+      },
+      {
+        "type": "paragraph",
+        "text": "The device calculates leakage rate and estimates when gas refilling may be needed based on monitored data. It provides electrical contact output at configured density thresholds and supports Modbus communication for transmitting readings and warning information to a remote monitoring system."
+      }
+    ],
+    "applications": [
+      "Continuous SF6 density monitoring in sealed gas compartments of electrical switchgear",
+      "Remote monitoring of SF6 density trends and warning conditions in power equipment",
+      "Gas density monitoring in GIS gas compartments."
+    ],
+    "features": [
+      "Continuous measurement of SF6 gas pressure, temperature and density",
+      "Temperature compensation and display of density trends",
+      "Leakage rate calculation and estimated refilling time",
+      "Electrical contact output when the density reaches a configured threshold",
+      "Modbus data transmission for remote monitoring"
+    ],
+    "specificationGroups": [
+      {
+        "title": "Measurement",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Pressure measurement range",
+            "-0.1 to 0.9 MPa"
+          ],
+          [
+            "Electronic density error",
+            "≤±0.5% F.S. (as stated in supplied specifications)"
+          ],
+          [
+            "Temperature error",
+            "±1 °C"
+          ],
+          [
+            "Density accuracy",
+            "Class 1.0/1.6 at 20 °C; Class 1.6/2.5 from -40 °C to +60 °C (optional; as stated in supplied specifications)"
+          ]
+        ]
+      },
+      {
+        "title": "Construction",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Sealing performance",
+            "1 × 10⁻⁹ Pa·m³/s (helium leak test)"
+          ],
+          [
+            "Enclosure protection",
+            "IP65"
+          ]
+        ]
+      },
+      {
+        "title": "Monitoring and Output",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Measured variables",
+            "SF6 gas density, pressure and temperature"
+          ],
+          [
+            "Trend display",
+            "Density trend curve"
+          ],
+          [
+            "Assessment functions",
+            "Leakage rate calculation; estimated refilling time"
+          ],
+          [
+            "Warning output",
+            "Electrical contact signal at configured density threshold"
+          ],
+          [
+            "Remote communication",
+            "Modbus protocol"
+          ]
+        ]
+      }
+    ],
+    "specificationNotes": [],
+    "faqs": [
+      {
+        "question": "What does the SD-01 monitor?",
+        "answer": "It monitors SF6 gas density, pressure and temperature in sealed electrical equipment."
+      },
+      {
+        "question": "Does the SD-01 compensate for temperature changes?",
+        "answer": "Yes. It uses temperature compensation to support density monitoring under changing temperature conditions."
+      },
+      {
+        "question": "Can the SD-01 show changes in gas density over time?",
+        "answer": "Yes. It displays a density trend curve and provides leakage rate calculation and an estimated refilling time."
+      },
+      {
+        "question": "Can readings be transmitted to a remote monitoring system?",
+        "answer": "Yes. The device supports Modbus data transmission for remote monitoring."
+      }
+    ],
+    "categorySlug": "density-monitoring",
+    "categoryOrder": 18,
+    "cardImage": "/images/services/equipment/sd-01/01-card.png"
+  },
+  {
+    "slug": "sd-100p",
+    "model": "SD-100P",
+    "name": "SF6 Gas Density Monitor",
+    "category": "Density monitoring",
+    "tag": "Temperature Compensation · Electrical Contact Output",
+    "summary": "Mechanical SF6 gas density monitor with local indication and electrical contact output for monitoring gas-filled electrical equipment.",
+    "images": [
+      {
+        "src": "/images/services/equipment/sd-100p/01.png",
+        "alt": "SD-100P SF6 Gas Density Monitor"
+      }
+    ],
+    "keySpecifications": [
+      {
+        "name": "Dial Diameter",
+        "value": "100 mm"
+      },
+      {
+        "name": "Measuring Range",
+        "value": "0.1 to 0.9 MPa"
+      },
+      {
+        "name": "Accuracy Class",
+        "value": "Class 1.0 / 1.6 at 20 °C"
+      },
+      {
+        "name": "Enclosure Protection",
+        "value": "IP65"
+      }
+    ],
+    "overview": [
+      {
+        "type": "heading",
+        "text": "Local density indication and switching"
+      },
+      {
+        "type": "paragraph",
+        "text": "The SD-100P monitors SF6 gas density in sealed electrical equipment. Its 100 mm dial provides a local indication, while a magnetic-assisted electrical contact switches when the density reaches a preset value. The monitor is intended for applications requiring local readings and a contact-based alarm signal."
+      },
+      {
+        "type": "heading",
+        "text": "Temperature compensation and installation"
+      },
+      {
+        "type": "paragraph",
+        "text": "A temperature-compensation mechanism supports density monitoring as ambient temperature changes. The specified operating temperature range is -40 to +60 °C. The unit has an IP65 enclosure and is available with an optional three-way self-sealing valve. Connection sizes are M20 × 1.5 or G1/2, with customization indicated in the source."
+      }
+    ],
+    "applications": [
+      "Local monitoring of SF6 gas density in sealed compartments of electrical equipment",
+      "Indoor and outdoor installations requiring a local density indication and electrical contact alarm output",
+      "Gas density indication during circuit breaker operation."
+    ],
+    "features": [
+      "Local dial indication of SF6 gas density",
+      "Electrical contact output when the density reaches a preset threshold",
+      "Built-in temperature compensation",
+      "Optional three-way self-sealing valve",
+      "IP65 enclosure for indoor and outdoor installation"
+    ],
+    "specificationGroups": [
+      {
+        "title": "Measurement and Accuracy",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Instrument diameter",
+            "100 mm"
+          ],
+          [
+            "Measuring range",
+            "-0.1 to 0.9 MPa"
+          ],
+          [
+            "Accuracy class at 20 °C",
+            "Class 1.0 / 1.6"
+          ],
+          [
+            "Accuracy class at -40 to +60 °C",
+            "Class 1.6 / 2.5"
+          ],
+          [
+            "Operating temperature",
+            "-40 to +60 °C"
+          ]
+        ]
+      },
+      {
+        "title": "Contact and Electrical",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Contact type",
+            "Magnetic-assisted electrical contact switch; nickel alloy with 20 µm gold-plated coating"
+          ],
+          [
+            "Contact rating",
+            "30 W / 50 VA; 1 A max."
+          ],
+          [
+            "Insulation resistance",
+            ">100 MΩ"
+          ],
+          [
+            "Dielectric strength",
+            "2 kV, 50/60 Hz, 1 min; no flashover or breakdown"
+          ]
+        ]
+      },
+      {
+        "title": "Mechanical and Environmental",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Leak tightness",
+            "1 × 10⁻⁹ Pa·m³/s (helium leak test)"
+          ],
+          [
+            "Connection sizes",
+            "M20 × 1.5; G1/2 (custom options indicated)"
+          ],
+          [
+            "Impact resistance",
+            "50 g (oil-filled type); 30 g (non-oil-filled type)"
+          ],
+          [
+            "Enclosure protection",
+            "IP65"
+          ],
+          [
+            "Weight",
+            "1.2 kg / 2.4 kg (variant correspondence not specified)"
+          ],
+          [
+            "Optional accessory",
+            "Three-way self-sealing valve"
+          ]
+        ]
+      }
+    ],
+    "specificationNotes": [],
+    "faqs": [
+      {
+        "question": "What does the SD-100P monitor?",
+        "answer": "It monitors SF6 gas density in a sealed compartment and displays the reading locally on a dial."
+      },
+      {
+        "question": "Does the SD-100P provide an alarm signal?",
+        "answer": "Yes. Its electrical contact switches when the monitored density reaches a preset value. The source does not specify fixed alarm setpoints."
+      },
+      {
+        "question": "Does it compensate for temperature changes?",
+        "answer": "Yes. The SD-100P includes temperature compensation and is specified for operation from -40 to +60 °C."
+      },
+      {
+        "question": "Which process connections are available?",
+        "answer": "The listed connection sizes are M20 × 1.5 and G1/2. Custom options and an optional three-way self-sealing valve are also indicated; confirm the configuration before ordering."
+      }
+    ],
+    "categorySlug": "density-monitoring",
+    "categoryOrder": 19,
+    "cardImage": "/images/services/equipment/sd-100p/01-card.png"
+  },
+  {
+    "slug": "sd-100pt",
+    "model": "SD-100PT",
+    "name": "SF6 Gas Density Monitor with Remote Transmission",
+    "category": "Density monitoring",
+    "tag": "Temperature Compensation · RS-485 Communication",
+    "summary": "Gas density monitor combining local mechanical indication, electrical contact outputs, and RS-485 data transmission for SF6-filled electrical equipment; compatible gas mixtures depend on the selected configuration.",
+    "images": [
+      {
+        "src": "/images/services/equipment/sd-100pt/01.png",
+        "alt": "SD-100PT SF6 Gas Density Monitor with Remote Transmission"
+      }
+    ],
+    "keySpecifications": [
+      {
+        "name": "Measuring Range",
+        "value": "0.1 to 0.9 MPa"
+      },
+      {
+        "name": "Accuracy Classes",
+        "value": "Class 1.0/1.6 at 20 °C"
+      },
+      {
+        "name": "Communication",
+        "value": "RS-485 Modbus RTU"
+      },
+      {
+        "name": "Enclosure Protection",
+        "value": "IP65"
+      }
+    ],
+    "overview": [
+      {
+        "type": "heading",
+        "text": "Local indication and alarm contacts"
+      },
+      {
+        "type": "paragraph",
+        "text": "The SD-100PT combines mechanical and electronic density measurement. The dial provides on-site indication, while electrical contacts signal when the gas density reaches a preset threshold. Temperature compensation supports density indication under changing ambient conditions."
+      },
+      {
+        "type": "heading",
+        "text": "Remote monitoring and installation"
+      },
+      {
+        "type": "paragraph",
+        "text": "The electronic section transmits density data over an RS-485 interface using Modbus RTU. The monitor is intended for electrical equipment containing SF6; the supplied technical summary also lists SF6/N2 and SF6/CF4 as selectable media. Process connections and mounting arrangements depend on the selected configuration."
+      }
+    ],
+    "applications": [
+      "Local gas density indication and alarm contact output for gas-insulated switchgear and related electrical equipment",
+      "Remote density monitoring in switchgear using SF6 or a supported SF6 gas mixture, subject to configuration",
+      "Integration of gas-compartment measurements into substation monitoring systems."
+    ],
+    "features": [
+      "Mechanical density indication combined with electronic measurement",
+      "Temperature compensation for density measurement over the specified operating range",
+      "Electrical contact output when a configured density threshold is reached",
+      "RS-485 communication for remote data transmission",
+      "Suitable for indoor or outdoor installation with an IP65 enclosure"
+    ],
+    "specificationGroups": [
+      {
+        "title": "Measurement",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Measuring range",
+            "-0.1 to 0.9 MPa (customizable according to the technical summary)"
+          ],
+          [
+            "Accuracy at 20 °C",
+            "Class 1.0 / 1.6"
+          ],
+          [
+            "Accuracy from -40 to +60 °C",
+            "Class 1.6 / 2.5"
+          ],
+          [
+            "Operating temperature",
+            "-40 to +60 °C"
+          ],
+          [
+            "Temperature compensation",
+            "Equipped"
+          ]
+        ]
+      },
+      {
+        "title": "Electrical and Communication",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Supply voltage",
+            "24 VDC"
+          ],
+          [
+            "Communication interface",
+            "RS-485"
+          ],
+          [
+            "Communication protocol",
+            "Modbus RTU"
+          ],
+          [
+            "Alarm output",
+            "Electrical contact signal at configured threshold"
+          ],
+          [
+            "Contact type",
+            "Magnetically assisted electrical contact; nickel alloy, 20 μm gold-plated coating"
+          ],
+          [
+            "Contact rating",
+            "30 W / 50 VA, 1 A maximum (as stated in supplied product table)"
+          ],
+          [
+            "Insulation resistance",
+            "≥100 MΩ"
+          ],
+          [
+            "Dielectric withstand voltage",
+            "2 kV, 50/60 Hz, 1 minute, without flashover or breakdown"
+          ]
+        ]
+      },
+      {
+        "title": "Mechanical and Environmental",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Dial diameter",
+            "100 mm"
+          ],
+          [
+            "Process connection",
+            "M20 × 1.5 or G1/2; other options subject to configuration"
+          ],
+          [
+            "Enclosure protection",
+            "IP65"
+          ],
+          [
+            "Sealing performance",
+            "1 × 10^-9 Pa·m³/s (helium leak test; see source note)"
+          ],
+          [
+            "Installation",
+            "Radial / axial options listed in the technical summary"
+          ],
+          [
+            "Applicable gas options",
+            "SF6; SF6/N2; SF6/CF4 (confirm selected configuration)"
+          ]
+        ]
+      }
+    ],
+    "specificationNotes": [],
+    "faqs": [
+      {
+        "question": "What does the SD-100PT measure?",
+        "answer": "It monitors gas density in sealed electrical equipment and provides local dial indication."
+      },
+      {
+        "question": "Does the SD-100PT provide alarm contacts?",
+        "answer": "Yes. An electrical contact signal is output when a configured density threshold is reached. The actual setpoints depend on the application."
+      },
+      {
+        "question": "Can density readings be sent to a remote monitoring system?",
+        "answer": "Yes. The supplied specifications list RS-485 communication with Modbus RTU. Register mapping and connection details were not provided."
+      },
+      {
+        "question": "Is it suitable for SF6 gas mixtures?",
+        "answer": "The supplied technical summary lists SF6/N2 and SF6/CF4 among selectable media. Confirm the gas mixture and corresponding calibration before ordering."
+      }
+    ],
+    "categorySlug": "density-monitoring",
+    "categoryOrder": 20,
+    "cardImage": "/images/services/equipment/sd-100pt/01-card.png"
+  },
+  {
+    "slug": "sd-1100p-w",
+    "model": "SD-1100P-W",
+    "name": "Wired SF6 Gas Density Sensor",
+    "category": "Density monitoring",
+    "tag": "RS-485 Output · Wired Monitoring",
+    "summary": "Wired RS-485 sensor for monitoring SF6 gas density, pressure, and temperature.",
+    "images": [
+      {
+        "src": "/images/services/equipment/sd-1100p-w/01.png",
+        "alt": "SD-1100P-W Wired SF6 Gas Density Sensor"
+      },
+      {
+        "src": "/images/services/equipment/sd-1100p-w/02.png",
+        "alt": "SD-1100P-W Wired SF6 Gas Density Sensor — view 2"
+      },
+      {
+        "src": "/images/services/equipment/sd-1100p-w/03.png",
+        "alt": "SD-1100P-W Wired SF6 Gas Density Sensor — view 3"
+      },
+      {
+        "src": "/images/services/equipment/sd-1100p-w/04.png",
+        "alt": "SD-1100P-W Wired SF6 Gas Density Sensor — view 4"
+      }
+    ],
+    "keySpecifications": [
+      {
+        "name": "Pressure range",
+        "value": "−0.1 to 0.9 MPa"
+      },
+      {
+        "name": "Electronic density error",
+        "value": "≤±0.5% F.S."
+      },
+      {
+        "name": "Temperature range",
+        "value": "−40 to +70 °C"
+      },
+      {
+        "name": "Communication",
+        "value": "RS-485 wired output"
+      }
+    ],
+    "overview": [
+      {
+        "type": "paragraph",
+        "text": "The SD-1100P-W Wired SF6 Gas Density Sensor monitors SF6 gas density, pressure, and temperature in high-voltage electrical equipment. It combines pressure and temperature measurement units and applies temperature compensation. The connected monitoring platform can display trends and generate abnormal-condition alarms."
+      },
+      {
+        "type": "paragraph",
+        "text": "The sensor transmits measurement data through an RS-485 wired interface. It has no battery."
+      }
+    ],
+    "applications": [
+      "Gas density, pressure, and temperature monitoring in SF6-insulated high-voltage equipment",
+      "Remote monitoring of GIS gas compartments",
+      "Trend display and abnormal-condition alarms through a connected monitoring platform"
+    ],
+    "features": [
+      "Gas density, pressure, and temperature measurement",
+      "Temperature compensation over a wide temperature range",
+      "Electromagnetic interference resistance for electrical equipment installations",
+      "M20 × 1.5 and G1/2 process connections; custom connections available"
+    ],
+    "specificationGroups": [
+      {
+        "title": "Measurement & Accuracy",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Sensor model",
+            "SD-1100P-W"
+          ],
+          [
+            "Monitored parameters",
+            "Gas density, pressure, and temperature"
+          ],
+          [
+            "Communication method",
+            "RS-485 wired output"
+          ],
+          [
+            "Pressure measurement range",
+            "−0.1 to 0.9 MPa"
+          ],
+          [
+            "Electronic density error",
+            "≤±0.5% F.S."
+          ],
+          [
+            "Temperature measurement range",
+            "−40 to +70 °C"
+          ],
+          [
+            "Temperature measurement error",
+            "±1 °C"
+          ],
+          [
+            "Density accuracy classes at 20 °C",
+            "Class 1.0 / Class 1.6, optional"
+          ],
+          [
+            "Density accuracy classes from −40 to +60 °C",
+            "Class 1.6 / Class 2.5, optional"
+          ]
+        ]
+      },
+      {
+        "title": "Electrical, Mechanical & Communication",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Leak-tightness specification",
+            "1 × 10^-9 Pa·m³/s, helium leak test"
+          ],
+          [
+            "Process connections",
+            "M20 × 1.5; G1/2; custom options available"
+          ],
+          [
+            "Insulation resistance",
+            "≥100 MΩ"
+          ],
+          [
+            "Dielectric strength",
+            "2 kV for 1 min, without breakdown"
+          ],
+          [
+            "Compatible gases",
+            "SF6, SF6/N2, SF6/CF4"
+          ],
+          [
+            "Battery",
+            "None"
+          ]
+        ]
+      }
+    ],
+    "specificationNotes": [],
+    "faqs": [
+      {
+        "question": "What does the sensor measure?",
+        "answer": "It measures gas density, pressure, and temperature. Temperature compensation supports density monitoring as ambient conditions change."
+      },
+      {
+        "question": "How are readings transmitted?",
+        "answer": "Through an RS-485 wired interface."
+      },
+      {
+        "question": "Can it monitor SF6 gas mixtures?",
+        "answer": "The listed gases include SF6, SF6/N2, and SF6/CF4. Confirm the mixture composition and calibration requirements for the application."
+      },
+      {
+        "question": "How are trends and alarms provided?",
+        "answer": "The sensor sends readings to a connected monitoring platform. Trend charts and abnormal-condition alarms depend on the platform configuration."
+      }
+    ],
+    "categorySlug": "density-monitoring",
+    "categoryOrder": 22,
+    "cardImage": "/images/services/equipment/sd-1100p-w/01-card.png"
+  },
+  {
+    "slug": "sc-jfp",
+    "model": "SC-JFP",
+    "name": "SF6 Filling and Pressure Control Set",
+    "category": "Connections",
+    "tag": "Pressure Control · Clean Filling",
+    "summary": "Controlled SF6 transfer from gas cylinders to gas compartments for field service.",
+    "images": [
+      {
+        "src": "/images/services/equipment/sc-jfp/01.png",
+        "alt": "SC-JFP SF6 Filling and Pressure Control Set"
+      }
+    ],
+    "keySpecifications": [
+      {
+        "name": "Pressure regulation from SF6 cylinders",
+        "value": "0–250 bar Inlet"
+      },
+      {
+        "name": "Adjustable filling pressure",
+        "value": "0–10 bar Outlet"
+      },
+      {
+        "name": "For connection to gas compartments",
+        "value": "DN20 / DN8 Couplings"
+      },
+      {
+        "name": "Stainless-steel filling line",
+        "value": "5 m DN13 Hose"
+      }
+    ],
+    "overview": [
+      {
+        "type": "heading",
+        "text": "Controlled filling"
+      },
+      {
+        "type": "paragraph",
+        "text": "The SC JFP SF6 Filling Set is used to transfer SF6 from gas cylinders to gas-insulated equipment. The pressure reducer lowers the cylinder pressure to the required filling pressure, adjustable from 0–10 bar."
+      },
+      {
+        "type": "paragraph",
+        "text": "An optional filter can be installed in the filling line to reduce particles and impurities entering the equipment during gas transfer."
+      },
+      {
+        "type": "heading",
+        "text": "Flexible field connection"
+      },
+      {
+        "type": "paragraph",
+        "text": "The filling set includes a 5 m DN13 stainless-steel hose with DN20 and DN8 equipment couplings. Cylinder connector options include W21.8 × 1/14\", CGA590 and G5/8 for different cylinder interfaces."
+      }
+    ],
+    "applications": [
+      "Pressure-regulated SF6 filling during GIS and circuit breaker maintenance.",
+      "Connection of SF6 supply cylinders to gas-insulated equipment for refilling.",
+      "Controlled SF6 top-ups during commissioning and routine equipment servicing."
+    ],
+    "features": [
+      "Pressure reducer for cylinder pressures up to 250 bar, with adjustable filling pressure from 0–10 bar",
+      "Optional filter reduces particles and impurities entering the gas compartment during filling",
+      "DN20 and DN8 couplings for connection to SF6-filled equipment",
+      "5 m DN13 stainless-steel hose with W21.8 × 1/14\", CGA590 and G5/8 cylinder connector options"
+    ],
+    "specificationGroups": [
+      {
+        "title": "Technical Parameters",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Pressure regulating valve",
+            "Range of high pressure: (0~250)bar, range of low pressure: (0~10)bar"
+          ],
+          [
+            "Refilling couplings",
+            "DN20 and DN8"
+          ],
+          [
+            "Bottle connector",
+            "W21.8 x 1/14'; CGA590; G5/8\""
+          ],
+          [
+            "Hose",
+            "5m long DN13 stainless steel hose"
+          ]
+        ]
+      }
+    ],
+    "specificationNotes": [],
+    "faqs": [
+      {
+        "question": "What inlet and outlet pressure ranges does the SC-JFP support?",
+        "answer": "The pressure-regulating valve handles cylinder pressures from 0–250 bar on the high-pressure side and provides an adjustable filling pressure of 0–10 bar on the low-pressure side."
+      },
+      {
+        "question": "Which equipment couplings and cylinder connectors are supplied?",
+        "answer": "The set includes a 5 m DN13 stainless-steel hose with DN20 and DN8 refilling couplings, along with W21.8 × 1/14\", CGA590, and G5/8\" cylinder connector options."
+      },
+      {
+        "question": "Can a filter be used during SF6 filling?",
+        "answer": "Yes. An optional filter can be installed in the filling line to reduce particles and impurities entering the gas compartment during gas transfer."
+      }
+    ],
+    "categorySlug": "connections",
+    "categoryOrder": 23,
+    "cardImage": "/images/services/equipment/sc-jfp/01-card.png"
+  }
+]

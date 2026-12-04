@@ -17,9 +17,13 @@
 
 @theme {
     --font-sans:
-        ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif,
+        var(--font-inter), "Inter", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif,
         "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol",
         "Noto Color Emoji";
+    --font-display:
+        var(--font-oswald), "Oswald", ui-sans-serif, system-ui, -apple-system, sans-serif;
+    --font-commissioner:
+        var(--font-commissioner), "Commissioner", var(--font-inter), ui-sans-serif, system-ui, sans-serif;
 
     --color-border: hsl(var(--border));
     --color-input: hsl(var(--input));
@@ -151,5 +155,57 @@
 
     .section-title {
         @apply text-4xl font-semibold leading-[1.05] tracking-[-0.035em] sm:text-5xl lg:text-6xl;
+    }
+}
+
+@keyframes partnerBeamFlow {
+    0% {
+        stroke-dashoffset: 340;
+        opacity: 0;
+    }
+    15% {
+        opacity: 0.95;
+    }
+    85% {
+        opacity: 0.95;
+    }
+    100% {
+        stroke-dashoffset: 0;
+        opacity: 0;
+    }
+}
+
+@keyframes hubPulse {
+    0% {
+        transform: scale(1);
+        opacity: 0.75;
+    }
+    70% {
+        transform: scale(2.1);
+        opacity: 0;
+    }
+    100% {
+        transform: scale(2.1);
+        opacity: 0;
+    }
+}
+
+.partner-beam-pulse {
+    stroke-dasharray: 56 340;
+    animation: partnerBeamFlow 3.4s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+.partner-hub-ring {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: hubPulse 2.4s ease-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .partner-beam-pulse,
+    .partner-hub-ring {
+        animation: none;
+        opacity: 0.65;
+        stroke-dasharray: none;
     }
 }

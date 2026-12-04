@@ -1,7 +1,7 @@
-
-import { T, TV } from "@/components/i18n/text";
+import { TV } from "@/components/i18n/text";
 import React from "react";
 import Script from "next/script";
+import { Commissioner, Inter, Oswald } from "next/font/google";
 import "../globals.css";
 
 import { Nav } from "@/components/layout/nav";
@@ -17,6 +17,27 @@ import { siteConfig } from "@/site.config";
 
 import type { Metadata } from "next";
 
+const inter = Inter({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-inter",
+  display: "swap",
+});
+
+const oswald = Oswald({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-oswald",
+  display: "swap",
+});
+
+const commissioner = Commissioner({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-commissioner",
+  display: "swap",
+});
+
 // Always revalidate page HTML at the server. Versioned Next.js assets and
 // public images keep their own long-lived cache headers, but customers should
 // never be left on an old landing-page document after a deployment.
@@ -25,11 +46,20 @@ export const revalidate = 0;
 
 export const metadata: Metadata = {
   title: {
-    default: siteConfig.site_name,
+    default: "Professional SF6 Gas Handling Services | SSS",
     template: "%s | " + siteConfig.site_name,
   },
   description: siteConfig.site_description,
-  keywords: ["digital induction heating power supply", "induction heating energy monitoring", "induction heating", "induction heating machine", "induction heating solutions", "induction brazing", "induction hardening", "induction forging"],
+  keywords: [
+    "SF6 gas handling services",
+    "SF6 recovery",
+    "SF6 evacuation",
+    "SF6 refilling",
+    "SF6 gas analysis",
+    "SF6 leak detection",
+    "GIS maintenance",
+    "SF6 handling equipment",
+  ],
   authors: [{ name: siteConfig.brand.legalName }],
   metadataBase: new URL(siteConfig.site_domain),
   openGraph: {
@@ -37,12 +67,14 @@ export const metadata: Metadata = {
     title: siteConfig.site_name,
     description: siteConfig.site_description,
     siteName: siteConfig.site_name,
-    images: [{
-      url: "/opengraph-image.jpeg",
-      width: 1200,
-      height: 630,
-      alt: siteConfig.site_name,
-    }],
+    images: [
+      {
+        url: "/opengraph-image.jpeg",
+        width: 1200,
+        height: 630,
+        alt: siteConfig.site_name,
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
@@ -73,7 +105,12 @@ export default async function RootLayout({
   const catalog = await translateCatalog(sourceCatalog, locale);
   const availableLocales = getPublishedLocales();
   return (
-    <html lang={locale} dir={locale === "ar" ? "rtl" : "ltr"} suppressHydrationWarning>
+    <html
+      lang={locale}
+      dir={locale === "ar" ? "rtl" : "ltr"}
+      className={`${inter.variable} ${oswald.variable} ${commissioner.variable}`}
+      suppressHydrationWarning
+    >
       <head />
       <body className="min-h-screen font-sans antialiased">
         <a

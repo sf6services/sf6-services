@@ -1,25 +1,31 @@
 // Define the menu items
 export const mainMenu = {
-  products: "/products",
-  solutions: "/solutions",
-  whyInduction: "/#why-induction",
-  whyUs: "/why-us",
-  industries: "/#industries",
-  contact: "/#quote",
+  services: "/",
+  experience: "/experience",
+  equipment: "/equipment",
+  getService: "/get-service",
+  technicalExchange: "/technical-exchange",
 };
 
 export const contentMenu = {
-  home: "/",
-  products: "/products",
-  fifthGeneration: "/fifth-generation-digital-induction-heating-power-supply",
-  contact: "/contact",
+  services: "/",
+  experience: "/experience",
+  equipment: "/equipment",
+  getService: "/get-service",
+  technicalExchange: "/technical-exchange",
+};
+
+const labelMap: Record<string, string> = {
+  services: "Services",
+  experience: "Experience",
+  equipment: "Equipment",
+  getService: "Get Service",
+  technicalExchange: "Technical Exchange",
+  home: "Home",
+  products: "Equipment",
+  solutions: "Services",
+  contact: "Get Service",
 };
 
 export const menuLabel = (key: string) =>
-  key === "whyInduction"
-    ? "Why Use Induction"
-    : key === "whyUs"
-      ? "Why Us"
-      : key === "fifthGeneration"
-        ? "5th Generation"
-        : key.charAt(0).toUpperCase() + key.slice(1);
+  labelMap[key] ?? key.charAt(0).toUpperCase() + key.slice(1);

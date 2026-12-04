@@ -46,6 +46,7 @@ next-env.d.ts
 .factory
 RAILWAY-SETUP.md
 
-# Local source photography; optimized web assets are committed under public/images/kc.
+# Local source photography; optimized web assets are committed under public/images/kc and public/images/services.
 /pics/company/
 /pics/pics/
+/pics/Services/

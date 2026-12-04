@@ -6,6 +6,7 @@ type SiteConfig = {
     legalName: string;
     logoPath: string;
     logoUrl: string;
+    footerLogoPath: string;
     socialLinks: string[];
   };
   contact: {
@@ -23,26 +24,27 @@ type SiteConfig = {
 };
 
 export const siteConfig: SiteConfig = {
-  site_name: "KC Induction",
-  site_description: "Self-developed fifth-generation digital induction heating power supplies from 0.1 to 1000 kHz, with engineered systems up to 2000 kW and real-time power and energy tracking.",
-  site_domain: "https://www.kc-induction.com",
+  site_name: "SSS — SF6 Services",
+  site_description:
+    "Professional SF6 gas handling services. Higher efficiency, lower costs, and fewer emissions for power utilities, switchgear manufacturers, and contractors worldwide.",
+  site_domain: "https://www.sf6-services.com",
   brand: {
-    legalName: "Zhengzhou Kechuang Electronics Co., Ltd.",
-    logoPath: "/images/kc/logo-color-dark.webp",
-    logoUrl: "/images/kc/logo-color-dark.webp",
+    legalName: "SSS SF6 Services",
+    logoPath: "/images/services/home/logo-sss-horizontal.png",
+    logoUrl: "/images/services/home/logo-sss-horizontal.png",
+    footerLogoPath: "/images/services/home/logo-sss-square.png",
     socialLinks: [],
   },
   contact: {
     phone: "+86 139 3710 9134",
-    email: "sales@kc-induction.com",
+    email: "sales@sf6-services.com",
     address: "Building 21, Liandong International Enterprise Port, Zhengzhou, Henan, China",
     hoursLong: "Monday - Friday: 9:00 AM - 6:00 PM",
     hoursShort: "Mon-Fri: 9:00-18:00",
   },
   footer: {
-    copyrightName: "KC Induction",
+    copyrightName: "sf6-services.com",
     copyrightYears: "2026",
-    summary:
-      "Application-led induction heating systems for heat treatment, brazing, forging, melting and automated production lines.",
+    summary: "Higher Efficiency. Lower Costs. Fewer Emissions.",
   },
 };
