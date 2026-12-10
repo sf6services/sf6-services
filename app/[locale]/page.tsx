@@ -78,10 +78,9 @@ const whoWeServeCards = [
 const serviceTools = [
   {
     lines: ["SF6 RECOVERY", "EQUIPMENT"],
-    image:
-      "/images/services/home/service-tools/05-service-tools-01-rf-051-sf6-recovery-equipment.webp",
-    alt: "SF6 gas recovery equipment unit",
-    href: "/equipment/sr-051",
+    image: "/images/services/equipment/sr-6151/01-card.png",
+    alt: "SR-6151 SF6 Gas Recovery and Filling Machine",
+    href: "/equipment/sr-6151",
   },
   {
     lines: ["SF6 FILLING", "EQUIPMENT"],
