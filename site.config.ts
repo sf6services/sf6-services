@@ -36,8 +36,8 @@ export const siteConfig: SiteConfig = {
     socialLinks: [],
   },
   contact: {
-    phone: "+86 139 3710 9134",
-    email: "sales@sf6-services.com",
+    phone: "+86-0371-68988008",
+    email: "sales@sf6relations.com",
     address: "Building 21, Liandong International Enterprise Port, Zhengzhou, Henan, China",
     hoursLong: "Monday - Friday: 9:00 AM - 6:00 PM",
     hoursShort: "Mon-Fri: 9:00-18:00",

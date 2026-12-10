@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { siteConfig } from "@/site.config";
 import { PageHero } from "@/components/layout/page-hero";
 import { GetServiceForm } from "./get-service-form";
 
@@ -86,18 +87,24 @@ export function GetServiceView({ initialProduct }: GetServiceViewProps) {
                   <span className="text-[14px] font-semibold leading-[20px] text-white">
                     WhatsApp / Phone
                   </span>
-                  <span className="text-[14px] font-normal leading-[20px] text-[#F3DADC]">
-                    [Company phone number]
-                  </span>
+                  <a
+                    href={`tel:${siteConfig.contact.phone}`}
+                    className="w-fit text-[14px] font-normal leading-[20px] text-[#F3DADC] transition hover:text-white hover:underline"
+                  >
+                    {siteConfig.contact.phone}
+                  </a>
                 </div>
 
                 <div className="flex flex-col gap-[4px] py-[16px]">
                   <span className="text-[14px] font-semibold leading-[20px] text-white">
                     Email
                   </span>
-                  <span className="text-[14px] font-normal leading-[20px] text-[#F3DADC]">
-                    [Company inquiry email]
-                  </span>
+                  <a
+                    href={`mailto:${siteConfig.contact.email}`}
+                    className="w-fit text-[14px] font-normal leading-[20px] text-[#F3DADC] transition hover:text-white hover:underline"
+                  >
+                    {siteConfig.contact.email}
+                  </a>
                 </div>
               </div>
 
