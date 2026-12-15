@@ -8,7 +8,7 @@ import {
 } from "@/lib/equipment-products";
 
 describe("Equipment 25-product catalog integrity", () => {
-  it("contains all 25 unique products including SH-6300N and renamed models", () => {
+  it("contains all 25 unique products matching the final model lineup", () => {
     expect(equipmentProducts).toHaveLength(25);
 
     const slugs = equipmentProducts.map((p) => p.slug);
@@ -17,16 +17,16 @@ describe("Equipment 25-product catalog integrity", () => {
     expect(new Set(models).size).toBe(25);
 
     const expectedModels = [
-      "SR-S604",
-      "SR-6151",
-      "SR-6152",
-      "SR-630",
-      "SP-617H",
-      "SH-6120",
-      "SH-660",
-      "SH-680J",
-      "SH-6150J",
-      "SH-6300N",
+      "SR-S10",
+      "EQR050",
+      "EQR052",
+      "EQR053",
+      "SP-50H",
+      "EQH601",
+      "EQH602",
+      "EQH603",
+      "EQH604",
+      "EQH605",
       "SV-S",
       "SF-JFC+",
       "SF-AS2",
@@ -48,15 +48,23 @@ describe("Equipment 25-product catalog integrity", () => {
     }
 
     const obsoleteSlugs = [
-      "sr-s10",
+      "sr-s604",
       "sr-051",
+      "sr-6151",
       "sr-151",
+      "sr-6152",
       "sr-391",
-      "sp-50h",
+      "sr-630",
+      "sp-617h",
       "sh-1000",
+      "sh-6120",
       "sh-1001",
+      "sh-660",
       "sh-101j",
+      "sh-680j",
       "sh-300j",
+      "sh-6150j",
+      "sh-6300n",
     ];
     for (const oldSlug of obsoleteSlugs) {
       expect(getEquipmentBySlug(oldSlug)).toBeUndefined();

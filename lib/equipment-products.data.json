@@ -1,23 +1,23 @@
 [
   {
-    "slug": "sr-s604",
-    "model": "SR-S604",
+    "slug": "sr-s10",
+    "model": "SR-S10",
     "name": "Portable SF6 Gas Recovery Unit",
     "category": "Recovery & treatment",
     "tag": "Gas Recovery · Vacuum Pumping",
     "summary": "Compact SF6 gas recovery unit with integrated vacuum pumping for equipment maintenance in confined spaces.",
     "images": [
       {
-        "src": "/images/services/equipment/sr-s604/01.png",
-        "alt": "SR-S604 Portable SF6 Gas Recovery Unit"
+        "src": "/images/services/equipment/sr-s10/01.png",
+        "alt": "SR-S10 Portable SF6 Gas Recovery Unit"
       },
       {
-        "src": "/images/services/equipment/sr-s604/02.png",
-        "alt": "SR-S604 Portable SF6 Gas Recovery Unit – view 2"
+        "src": "/images/services/equipment/sr-s10/02.png",
+        "alt": "SR-S10 Portable SF6 Gas Recovery Unit – view 2"
       },
       {
-        "src": "/images/services/equipment/sr-s604/03.png",
-        "alt": "SR-S604 Portable SF6 Gas Recovery Unit – view 3"
+        "src": "/images/services/equipment/sr-s10/03.png",
+        "alt": "SR-S10 Portable SF6 Gas Recovery Unit – view 3"
       }
     ],
     "keySpecifications": [
@@ -41,7 +41,7 @@
     "overview": [
       {
         "type": "paragraph",
-        "text": "The SR-S604 Portable SF6 Gas Recovery Unit combines gas recovery and vacuum pumping in a compact unit. It supports maintenance of small SF6-filled equipment where access is limited, including switchgear rooms and distributed industrial installations."
+        "text": "The SR-S10 Portable SF6 Gas Recovery Unit combines gas recovery and vacuum pumping in a compact unit. It supports maintenance of small SF6-filled equipment where access is limited, including switchgear rooms and distributed industrial installations."
       },
       {
         "type": "heading",
@@ -161,7 +161,7 @@
     "specificationNotes": [],
     "faqs": [
       {
-        "question": "Does the SR-S604 provide both gas recovery and vacuum pumping?",
+        "question": "Does the SR-S10 provide both gas recovery and vacuum pumping?",
         "answer": "Yes. It combines an oil-free recovery compressor with a separate two-stage oil-sealed vacuum pump."
       },
       {
@@ -179,7 +179,7 @@
     ],
     "categorySlug": "recovery-treatment",
     "categoryOrder": 0,
-    "cardImage": "/images/services/equipment/sr-s604/01-card.png"
+    "cardImage": "/images/services/equipment/sr-s10/01-card.png"
   },
   {
     "slug": "sf-jfc-plus",
@@ -1172,16 +1172,16 @@
     "cardImage": "/images/services/equipment/sd-1100p/01-card.png"
   },
   {
-    "slug": "sr-6151",
-    "model": "SR-6151",
+    "slug": "eqr050",
+    "model": "EQR050",
     "name": "SF6 Gas Recovery and Filling Machine",
     "category": "Recovery & treatment",
     "tag": "Gas Filtration · Negative-Pressure Recovery",
     "summary": "Integrated SF6 gas recovery, evacuation, and filling equipment for switchgear maintenance and field service.",
     "images": [
       {
-        "src": "/images/services/equipment/sr-6151/01.png",
-        "alt": "SR-6151 SF6 Gas Recovery and Filling Machine"
+        "src": "/images/services/equipment/eqr050/01.png",
+        "alt": "EQR050 SF6 Gas Recovery and Filling Machine"
       }
     ],
     "keySpecifications": [
@@ -1205,7 +1205,7 @@
     "overview": [
       {
         "type": "paragraph",
-        "text": "The SR-6151 SF6 Gas Recovery and Filling Machine combines evacuation, gas recovery, filtration, and refilling in one unit. It supports maintenance of SF6 equipment in substations, switchgear rooms, and distributed installations. The semi-enclosed, modular construction provides access to components for servicing."
+        "text": "The EQR050 SF6 Gas Recovery and Filling Machine combines evacuation, gas recovery, filtration, and refilling in one unit. It supports maintenance of SF6 equipment in substations, switchgear rooms, and distributed installations. The semi-enclosed, modular construction provides access to components for servicing."
       },
       {
         "type": "heading",
@@ -1315,7 +1315,7 @@
     "specificationNotes": [],
     "faqs": [
       {
-        "question": "Which functions does the SR-6151 combine?",
+        "question": "Which functions does the EQR050 combine?",
         "answer": "It combines evacuation, gas recovery, filtration, and refilling. It supports direct, pressure-regulated, and pressurized gas or liquid filling."
       },
       {
@@ -1333,23 +1333,23 @@
     ],
     "categorySlug": "recovery-treatment",
     "categoryOrder": 1,
-    "cardImage": "/images/services/equipment/sr-6151/01-card.png"
+    "cardImage": "/images/services/equipment/eqr050/01-card.png"
   },
   {
-    "slug": "sr-6152",
-    "model": "SR-6152",
+    "slug": "eqr052",
+    "model": "EQR052",
     "name": "SF6 Gas Recycling and Filling Equipment",
     "category": "Recovery & treatment",
     "tag": "Gas/Liquid Transfer · Gas Storage",
     "summary": "SF6 handling and storage for medium- and high-voltage equipment maintenance.",
     "images": [
       {
-        "src": "/images/services/equipment/sr-6152/01.png",
-        "alt": "SR-6152 SF6 Gas Recycling and Filling Equipment"
+        "src": "/images/services/equipment/eqr052/01.png",
+        "alt": "EQR052 SF6 Gas Recycling and Filling Equipment"
       },
       {
-        "src": "/images/services/equipment/sr-6152/02.png",
-        "alt": "SR-6152 SF6 Gas Recycling and Filling Equipment – view 2"
+        "src": "/images/services/equipment/eqr052/02.png",
+        "alt": "EQR052 SF6 Gas Recycling and Filling Equipment – view 2"
       }
     ],
     "keySpecifications": [
@@ -1377,7 +1377,7 @@
       },
       {
         "type": "paragraph",
-        "text": "The SR-6152 SF6 Gas Handling Unit is designed for routine service of medium- and high-voltage gas-insulated equipment. Its 64 m³/h vacuum capacity and 300–1,000 L storage options make it suitable for maintenance jobs involving greater gas volumes and external gas storage."
+        "text": "The EQR052 SF6 Gas Handling Unit is designed for routine service of medium- and high-voltage gas-insulated equipment. Its 64 m³/h vacuum capacity and 300–1,000 L storage options make it suitable for maintenance jobs involving greater gas volumes and external gas storage."
       },
       {
         "type": "heading",
@@ -1500,45 +1500,45 @@
     "specificationNotes": [],
     "faqs": [
       {
-        "question": "Is the SR-6152 suitable for my GIS or circuit breaker?",
-        "answer": "The SR-6152 is designed for medium- and high-voltage gas-insulated equipment, including 10–40.5 kV switchgear, 110 kV GIS and high-voltage circuit breakers. Final selection also depends on the SF6 quantity and required service capacity."
+        "question": "Is the EQR052 suitable for my GIS or circuit breaker?",
+        "answer": "The EQR052 is designed for medium- and high-voltage gas-insulated equipment, including 10–40.5 kV switchgear, 110 kV GIS and high-voltage circuit breakers. Final selection also depends on the SF6 quantity and required service capacity."
       },
       {
         "question": "Which storage size should I choose: 300 L, 600 L or 1,000 L?",
         "answer": "The storage configuration should match the amount of SF6 handled during one maintenance job. Larger gas quantities or longer service operations generally require more storage capacity."
       },
       {
-        "question": "Can the SR-6152 handle both gaseous and liquid SF6 transfer?",
-        "answer": "Yes. The SR-6152 supports both gas and liquid SF6 transfer, giving technicians more flexibility for storage and refilling during maintenance work."
+        "question": "Can the EQR052 handle both gaseous and liquid SF6 transfer?",
+        "answer": "Yes. The EQR052 supports both gas and liquid SF6 transfer, giving technicians more flexibility for storage and refilling during maintenance work."
       },
       {
-        "question": "Can the SR-6152 evacuate the equipment, pipelines and storage vessels before filling?",
+        "question": "Can the EQR052 evacuate the equipment, pipelines and storage vessels before filling?",
         "answer": "Yes. The system can evacuate gas compartments, connecting pipelines and external storage vessels as part of the service process."
       }
     ],
     "categorySlug": "recovery-treatment",
     "categoryOrder": 2,
-    "cardImage": "/images/services/equipment/sr-6152/01-card.png"
+    "cardImage": "/images/services/equipment/eqr052/01-card.png"
   },
   {
-    "slug": "sr-630",
-    "model": "SR-630",
+    "slug": "eqr053",
+    "model": "EQR053",
     "name": "Large-Scale SF6 Gas Recovery and Filling Equipment",
     "category": "Recovery & treatment",
     "tag": "Gas Filtration · Negative-Pressure Recovery",
     "summary": "Integrated SF6 recovery, evacuation, storage, and refilling equipment for maintenance of 110–500 kV GIS.",
     "images": [
       {
-        "src": "/images/services/equipment/sr-630/01.png",
-        "alt": "SR-630 Large-Scale SF6 Gas Recovery and Filling Equipment"
+        "src": "/images/services/equipment/eqr053/01.png",
+        "alt": "EQR053 Large-Scale SF6 Gas Recovery and Filling Equipment"
       },
       {
-        "src": "/images/services/equipment/sr-630/02.png",
-        "alt": "SR-630 Large-Scale SF6 Gas Recovery and Filling Equipment – view 2"
+        "src": "/images/services/equipment/eqr053/02.png",
+        "alt": "EQR053 Large-Scale SF6 Gas Recovery and Filling Equipment – view 2"
       },
       {
-        "src": "/images/services/equipment/sr-630/03.png",
-        "alt": "SR-630 Large-Scale SF6 Gas Recovery and Filling Equipment – view 3"
+        "src": "/images/services/equipment/eqr053/03.png",
+        "alt": "EQR053 Large-Scale SF6 Gas Recovery and Filling Equipment – view 3"
       }
     ],
     "keySpecifications": [
@@ -1562,7 +1562,7 @@
     "overview": [
       {
         "type": "paragraph",
-        "text": "The SR-630 Large-Scale SF6 Gas Recovery and Filling Equipment combines evacuation, gas recovery, filtration, storage, and refilling. It is intended for maintenance of 110–500 kV GIS. A semi-enclosed, modular structure provides access to components during servicing."
+        "text": "The EQR053 Large-Scale SF6 Gas Recovery and Filling Equipment combines evacuation, gas recovery, filtration, storage, and refilling. It is intended for maintenance of 110–500 kV GIS. A semi-enclosed, modular structure provides access to components during servicing."
       },
       {
         "type": "heading",
@@ -1685,7 +1685,7 @@
     "specificationNotes": [],
     "faqs": [
       {
-        "question": "What equipment is the SR-630 intended to service?",
+        "question": "What equipment is the EQR053 intended to service?",
         "answer": "It is intended for SF6 recovery and refilling in 110–500 kV GIS."
       },
       {
@@ -1703,23 +1703,23 @@
     ],
     "categorySlug": "recovery-treatment",
     "categoryOrder": 3,
-    "cardImage": "/images/services/equipment/sr-630/01-card.png"
+    "cardImage": "/images/services/equipment/eqr053/01-card.png"
   },
   {
-    "slug": "sp-617h",
-    "model": "SP-617H",
+    "slug": "sp-50h",
+    "model": "SP-50H",
     "name": "Live-Line SF6 Gas Purification System",
     "category": "Recovery & treatment",
     "tag": "Online Gas Treatment · Continuous Moisture Monitoring",
     "summary": "Online system for drying, filtering, and circulating SF6 gas in energized high-voltage switchgear without taking the electrical equipment out of service.",
     "images": [
       {
-        "src": "/images/services/equipment/sp-617h/01.png",
-        "alt": "SP-617H Live-Line SF6 Gas Purification System"
+        "src": "/images/services/equipment/sp-50h/01.png",
+        "alt": "SP-50H Live-Line SF6 Gas Purification System"
       },
       {
-        "src": "/images/services/equipment/sp-617h/02.png",
-        "alt": "SP-617H Live-Line SF6 Gas Purification System – view 2"
+        "src": "/images/services/equipment/sp-50h/02.png",
+        "alt": "SP-50H Live-Line SF6 Gas Purification System – view 2"
       }
     ],
     "keySpecifications": [
@@ -1747,7 +1747,7 @@
       },
       {
         "type": "paragraph",
-        "text": "The SP-617H treats SF6 gas in energized high-voltage switchgear. It withdraws gas from the compartment, removes moisture and contaminants, and returns the treated gas through a controlled circulation process. Single-port and dual-port operating modes accommodate different switchgear connection arrangements. Treatment can proceed without an electrical shutdown when operating conditions and site procedures permit."
+        "text": "The SP-50H treats SF6 gas in energized high-voltage switchgear. It withdraws gas from the compartment, removes moisture and contaminants, and returns the treated gas through a controlled circulation process. Single-port and dual-port operating modes accommodate different switchgear connection arrangements. Treatment can proceed without an electrical shutdown when operating conditions and site procedures permit."
       },
       {
         "type": "heading",
@@ -1772,7 +1772,7 @@
     ],
     "specificationGroups": [
       {
-        "title": "Published SP-617H Product Listing",
+        "title": "Published SP-50H Product Listing",
         "headers": [
           "Parameter name",
           "Parameter value"
@@ -1805,7 +1805,7 @@
         ]
       },
       {
-        "title": "Functions and Controls (RF-50H family description; applicability to SP-617H to be confirmed)",
+        "title": "Functions and Controls (RF-50H family description; applicability to SP-50H to be confirmed)",
         "headers": [
           "Parameter name",
           "Parameter value"
@@ -1838,7 +1838,7 @@
         ]
       },
       {
-        "title": "Separate RF-50H-III Reference Data — NOT confirmed for SP-617H",
+        "title": "Separate RF-50H-III Reference Data — NOT confirmed for SP-50H",
         "headers": [
           "Parameter name",
           "RF-50H-III source value"
@@ -1894,7 +1894,7 @@
     "specificationNotes": [],
     "faqs": [
       {
-        "question": "Can the SP-617H treat SF6 without shutting down the switchgear?",
+        "question": "Can the SP-50H treat SF6 without shutting down the switchgear?",
         "answer": "The system is intended for online treatment while the connected switchgear remains energized, subject to the equipment's operating limits and approved site procedures."
       },
       {
@@ -1903,7 +1903,7 @@
       },
       {
         "question": "Can it connect to switchgear with only one gas port?",
-        "answer": "The product family documentation describes single-port and dual-port operating modes. Confirm the supplied SP-617H configuration before installation."
+        "answer": "The product family documentation describes single-port and dual-port operating modes. Confirm the supplied SP-50H configuration before installation."
       },
       {
         "question": "How is the progress of gas drying monitored?",
@@ -1912,23 +1912,23 @@
     ],
     "categorySlug": "recovery-treatment",
     "categoryOrder": 4,
-    "cardImage": "/images/services/equipment/sp-617h/01-card.png"
+    "cardImage": "/images/services/equipment/sp-50h/01-card.png"
   },
   {
-    "slug": "sh-6120",
-    "model": "SH-6120",
+    "slug": "eqh603",
+    "model": "EQH603",
     "name": "UHV GIS SF6 Gas Handling System",
     "category": "Recovery & treatment",
     "tag": "Multi-cylinder Filling · Wireless Control",
     "summary": "Full-process SF6 handling for 1000 kV GIS installation and maintenance.",
     "images": [
       {
-        "src": "/images/services/equipment/sh-6120/01.png",
-        "alt": "SH-6120 UHV GIS SF6 Gas Handling System"
+        "src": "/images/services/equipment/eqh603/01.png",
+        "alt": "EQH603 UHV GIS SF6 Gas Handling System"
       },
       {
-        "src": "/images/services/equipment/sh-6120/02.png",
-        "alt": "SH-6120 UHV GIS SF6 Gas Handling System – view 2"
+        "src": "/images/services/equipment/eqh603/02.png",
+        "alt": "EQH603 UHV GIS SF6 Gas Handling System – view 2"
       }
     ],
     "keySpecifications": [
@@ -1956,7 +1956,7 @@
       },
       {
         "type": "paragraph",
-        "text": "The SH-6120 UHV GIS SF6 Gas Handling System is designed for installation and maintenance of 1000 kV GIS. It combines recovery, evacuation, liquid filling and cylinder handling for large-volume field operations."
+        "text": "The EQH603 UHV GIS SF6 Gas Handling System is designed for installation and maintenance of 1000 kV GIS. It combines recovery, evacuation, liquid filling and cylinder handling for large-volume field operations."
       },
       {
         "type": "paragraph",
@@ -2057,11 +2057,11 @@
     "specificationNotes": [],
     "faqs": [
       {
-        "question": "What equipment is the SH-6120 designed to service?",
-        "answer": "The SH-6120 is designed for full-process SF6 recovery, evacuation, liquid filling, and cylinder handling during installation and maintenance of 1000 kV UHV GIS."
+        "question": "What equipment is the EQH603 designed to service?",
+        "answer": "The EQH603 is designed for full-process SF6 recovery, evacuation, liquid filling, and cylinder handling during installation and maintenance of 1000 kV UHV GIS."
       },
       {
-        "question": "How fast can the SH-6120 transfer liquid SF6 from cylinders?",
+        "question": "How fast can the EQH603 transfer liquid SF6 from cylinders?",
         "answer": "Using two four-cylinder groups operated alternately with automatic cylinder tilting, approximately 50 kg of SF6 can be transferred from a 40 L cylinder in about 5–8 minutes, with a specified refilling rate of 250 kg/h."
       },
       {
@@ -2070,28 +2070,28 @@
       }
     ],
     "categorySlug": "recovery-treatment",
-    "categoryOrder": 5,
-    "cardImage": "/images/services/equipment/sh-6120/01-card.png"
+    "categoryOrder": 7,
+    "cardImage": "/images/services/equipment/eqh603/01-card.png"
   },
   {
-    "slug": "sh-660",
-    "model": "SH-660",
+    "slug": "eqh604",
+    "model": "EQH604",
     "name": "Integrated Mobile SF6 Service Workstation",
     "category": "Recovery & treatment",
     "tag": "Full-process Handling · Remote Control",
     "summary": "Mobile full-process SF6 handling for large GIS and GIL project sites.",
     "images": [
       {
-        "src": "/images/services/equipment/sh-660/01.png",
-        "alt": "SH-660 Integrated Mobile SF6 Service Workstation"
+        "src": "/images/services/equipment/eqh604/01.png",
+        "alt": "EQH604 Integrated Mobile SF6 Service Workstation"
       },
       {
-        "src": "/images/services/equipment/sh-660/02.png",
-        "alt": "SH-660 Integrated Mobile SF6 Service Workstation – view 2"
+        "src": "/images/services/equipment/eqh604/02.png",
+        "alt": "EQH604 Integrated Mobile SF6 Service Workstation – view 2"
       },
       {
-        "src": "/images/services/equipment/sh-660/03.png",
-        "alt": "SH-660 Integrated Mobile SF6 Service Workstation – view 3"
+        "src": "/images/services/equipment/eqh604/03.png",
+        "alt": "EQH604 Integrated Mobile SF6 Service Workstation – view 3"
       }
     ],
     "keySpecifications": [
@@ -2119,7 +2119,7 @@
       },
       {
         "type": "paragraph",
-        "text": "The SH-660 Mobile Integrated SF6 Service Workstation brings a complete SF6 service capability directly to large GIS and GIL project sites. By integrating the main handling processes into one vehicle-mounted facility, it reduces the need to mobilize and coordinate multiple independent service units during installation, commissioning and maintenance."
+        "text": "The EQH604 Mobile Integrated SF6 Service Workstation brings a complete SF6 service capability directly to large GIS and GIL project sites. By integrating the main handling processes into one vehicle-mounted facility, it reduces the need to mobilize and coordinate multiple independent service units during installation, commissioning and maintenance."
       },
       {
         "type": "paragraph",
@@ -2135,7 +2135,7 @@
       },
       {
         "type": "paragraph",
-        "text": "A digital control system coordinates the main operating sections and provides local and remote access to process parameters. This centralized operating concept allows the SH-660 to function as a mobile SF6 service center rather than a collection of independent handling devices."
+        "text": "A digital control system coordinates the main operating sections and provides local and remote access to process parameters. This centralized operating concept allows the EQH604 to function as a mobile SF6 service center rather than a collection of independent handling devices."
       }
     ],
     "applications": [
@@ -2221,7 +2221,7 @@
     "specificationNotes": [],
     "faqs": [
       {
-        "question": "What operations are combined in the SH-660 mobile workstation?",
+        "question": "What operations are combined in the EQH604 mobile workstation?",
         "answer": "It integrates SF6 recovery, evacuation, centralized storage in six tanks (1,600 L total tank volume), dual-column rectification, gas-quality analysis, and gas refilling in one vehicle-mounted platform."
       },
       {
@@ -2229,37 +2229,37 @@
         "answer": "The specifications list a recovery speed of 60 m³/h (160 m³/h negative-pressure recovery), vacuum pumping speed of 500 m³/h down to ≤0.8 Pa final vacuum, and gas-filling speed of 150 kg/h at 0.1–1.0 MPa."
       },
       {
-        "question": "What power supply does the SH-660 require?",
+        "question": "What power supply does the EQH604 require?",
         "answer": "The specified power supply is 3-phase, 5-core AC 380 V ± 10%, 50 Hz, with a rated power of 70 kW."
       }
     ],
     "categorySlug": "recovery-treatment",
-    "categoryOrder": 6,
-    "cardImage": "/images/services/equipment/sh-660/01-card.png"
+    "categoryOrder": 8,
+    "cardImage": "/images/services/equipment/eqh604/01-card.png"
   },
   {
-    "slug": "sh-680j",
-    "model": "SH-680J",
+    "slug": "eqh601",
+    "model": "EQH601",
     "name": "Centralized SF6 Recovery and Treatment System",
     "category": "Recovery & treatment",
     "tag": "Rectification · Quality Control",
     "summary": "Centralized treatment of recovered SF6 for purification, quality verification and reuse preparation.",
     "images": [
       {
-        "src": "/images/services/equipment/sh-680j/01.png",
-        "alt": "SH-680J Centralized SF6 Recovery and Treatment System"
+        "src": "/images/services/equipment/eqh601/01.png",
+        "alt": "EQH601 Centralized SF6 Recovery and Treatment System"
       },
       {
-        "src": "/images/services/equipment/sh-680j/02.png",
-        "alt": "SH-680J Centralized SF6 Recovery and Treatment System – view 2"
+        "src": "/images/services/equipment/eqh601/02.png",
+        "alt": "EQH601 Centralized SF6 Recovery and Treatment System – view 2"
       },
       {
-        "src": "/images/services/equipment/sh-680j/03.png",
-        "alt": "SH-680J Centralized SF6 Recovery and Treatment System – view 3"
+        "src": "/images/services/equipment/eqh601/03.png",
+        "alt": "EQH601 Centralized SF6 Recovery and Treatment System – view 3"
       },
       {
-        "src": "/images/services/equipment/sh-680j/04.png",
-        "alt": "SH-680J Centralized SF6 Recovery and Treatment System – view 4"
+        "src": "/images/services/equipment/eqh601/04.png",
+        "alt": "EQH601 Centralized SF6 Recovery and Treatment System – view 4"
       }
     ],
     "keySpecifications": [
@@ -2287,11 +2287,11 @@
       },
       {
         "type": "paragraph",
-        "text": "The SH-680J Centralized SF6 Recovery and Treatment System is designed for facilities that process recovered SF6 from multiple maintenance operations. It combines pre-treatment, purification, gas analysis and storage preparation in one centralized system."
+        "text": "The EQH601 Centralized SF6 Recovery and Treatment System is designed for facilities that process recovered SF6 from multiple maintenance operations. It combines pre-treatment, purification, gas analysis and storage preparation in one centralized system."
       },
       {
         "type": "paragraph",
-        "text": "With a purification rate of 80 kg/h and an annual processing capacity of approximately 60 t, the SH-680J is suitable for repeated and large-volume SF6 treatment."
+        "text": "With a purification rate of 80 kg/h and an annual processing capacity of approximately 60 t, the EQH601 is suitable for repeated and large-volume SF6 treatment."
       },
       {
         "type": "heading",
@@ -2417,11 +2417,11 @@
     "specificationNotes": [],
     "faqs": [
       {
-        "question": "What is the treatment capacity of the SH-680J?",
-        "answer": "The SH-680J has a specified purification and maximum filling rate of 80 kg/h and an annual processing capacity of approximately 60 t."
+        "question": "What is the treatment capacity of the EQH601?",
+        "answer": "The EQH601 has a specified purification and maximum filling rate of 80 kg/h and an annual processing capacity of approximately 60 t."
       },
       {
-        "question": "How does the SH-680J purify and verify recovered SF6?",
+        "question": "How does the EQH601 purify and verify recovered SF6?",
         "answer": "Recovered SF6 can be sampled and analyzed before treatment, processed through pre-treatment, rectification, and cryogenic separation, and analyzed again before storage, refilling, or reuse. The specification states treated gas quality meets the new gas standard in IEC 60480."
       },
       {
@@ -2430,36 +2430,36 @@
       }
     ],
     "categorySlug": "recovery-treatment",
-    "categoryOrder": 7,
-    "cardImage": "/images/services/equipment/sh-680j/01-card.png"
+    "categoryOrder": 5,
+    "cardImage": "/images/services/equipment/eqh601/01-card.png"
   },
   {
-    "slug": "sh-6150j",
-    "model": "SH-6150J",
+    "slug": "eqh602",
+    "model": "EQH602",
     "name": "SF6 Recovery and Rectification System",
     "category": "Recovery & treatment",
     "tag": "Rectification · Reuse",
     "summary": "SF6 recovery and dual-column rectification for gas purification and reuse.",
     "images": [
       {
-        "src": "/images/services/equipment/sh-6150j/01.png",
-        "alt": "SH-6150J SF6 Recovery and Rectification System"
+        "src": "/images/services/equipment/eqh602/01.png",
+        "alt": "EQH602 SF6 Recovery and Rectification System"
       },
       {
-        "src": "/images/services/equipment/sh-6150j/02.png",
-        "alt": "SH-6150J SF6 Recovery and Rectification System – view 2"
+        "src": "/images/services/equipment/eqh602/02.png",
+        "alt": "EQH602 SF6 Recovery and Rectification System – view 2"
       },
       {
-        "src": "/images/services/equipment/sh-6150j/03.png",
-        "alt": "SH-6150J SF6 Recovery and Rectification System – view 3"
+        "src": "/images/services/equipment/eqh602/03.png",
+        "alt": "EQH602 SF6 Recovery and Rectification System – view 3"
       },
       {
-        "src": "/images/services/equipment/sh-6150j/04.png",
-        "alt": "SH-6150J SF6 Recovery and Rectification System – view 4"
+        "src": "/images/services/equipment/eqh602/04.png",
+        "alt": "EQH602 SF6 Recovery and Rectification System – view 4"
       },
       {
-        "src": "/images/services/equipment/sh-6150j/05.png",
-        "alt": "SH-6150J SF6 Recovery and Rectification System – view 5"
+        "src": "/images/services/equipment/eqh602/05.png",
+        "alt": "EQH602 SF6 Recovery and Rectification System – view 5"
       }
     ],
     "keySpecifications": [
@@ -2483,7 +2483,7 @@
     "overview": [
       {
         "type": "paragraph",
-        "text": "The SH-6150J Recovery and Rectification System is designed for applications where recovered SF6 requires more than basic filtration before reuse. After recovery and preliminary filtration, the gas can be further treated through a dual-column rectification process to improve gas quality before storage or refilling."
+        "text": "The EQH602 Recovery and Rectification System is designed for applications where recovered SF6 requires more than basic filtration before reuse. After recovery and preliminary filtration, the gas can be further treated through a dual-column rectification process to improve gas quality before storage or refilling."
       },
       {
         "type": "paragraph",
@@ -2597,45 +2597,45 @@
     "specificationNotes": [],
     "faqs": [
       {
-        "question": "What type of SF6 treatment is the SH-6150J designed for?",
-        "answer": "The SH-6150J is designed for recovered SF6 that requires further purification before storage, refilling or reuse. In addition to recovery and basic filtration, it uses dual-column rectification for deeper gas treatment."
+        "question": "What type of SF6 treatment is the EQH602 designed for?",
+        "answer": "The EQH602 is designed for recovered SF6 that requires further purification before storage, refilling or reuse. In addition to recovery and basic filtration, it uses dual-column rectification for deeper gas treatment."
       },
       {
-        "question": "How is the SH-6150J different from a standard SF6 gas handling unit?",
-        "answer": "A standard gas handling unit mainly focuses on recovery, evacuation, filtration and refilling. The SH-6150J adds dual-column rectification, allowing recovered SF6 to receive deeper purification within the same system."
+        "question": "How is the EQH602 different from a standard SF6 gas handling unit?",
+        "answer": "A standard gas handling unit mainly focuses on recovery, evacuation, filtration and refilling. The EQH602 adds dual-column rectification, allowing recovered SF6 to receive deeper purification within the same system."
       },
       {
-        "question": "What gas quality can the SH-6150J achieve after purification?",
+        "question": "What gas quality can the EQH602 achieve after purification?",
         "answer": "The specified purification performance includes SF6 purity of ≥99.9%, moisture ≤40 ppmv, CF4 ≤0.01% and air ≤0.03%. Final reuse should still be based on the applicable gas-quality requirements."
       },
       {
         "question": "Can the purified SF6 be returned directly to the equipment?",
-        "answer": "The SH-6150J can refill treated SF6 back into the equipment, but gas quality should be verified before return to service. Purification performance and the applicable gas-quality requirements should both be considered before reuse."
+        "answer": "The EQH602 can refill treated SF6 back into the equipment, but gas quality should be verified before return to service. Purification performance and the applicable gas-quality requirements should both be considered before reuse."
       }
     ],
     "categorySlug": "recovery-treatment",
-    "categoryOrder": 8,
-    "cardImage": "/images/services/equipment/sh-6150j/01-card.png"
+    "categoryOrder": 6,
+    "cardImage": "/images/services/equipment/eqh602/01-card.png"
   },
   {
-    "slug": "sh-6300n",
-    "model": "SH-6300N",
+    "slug": "eqh605",
+    "model": "EQH605",
     "name": "Mobile SF6 Recovery and Purification Unit",
     "category": "Recovery & treatment",
     "tag": "On-site Recovery · Purification · Reuse",
     "summary": "Mobile SF6 gas recovery, deep purification, evacuation and refilling in one PLC-controlled unit.",
     "images": [
       {
-        "src": "/images/services/equipment/sh-6300n/01.png",
-        "alt": "SH-6300N Mobile SF6 Recovery and Purification Unit"
+        "src": "/images/services/equipment/eqh605/01.png",
+        "alt": "EQH605 Mobile SF6 Recovery and Purification Unit"
       },
       {
-        "src": "/images/services/equipment/sh-6300n/02.png",
-        "alt": "SH-6300N Mobile SF6 Recovery and Purification Unit – view 2"
+        "src": "/images/services/equipment/eqh605/02.png",
+        "alt": "EQH605 Mobile SF6 Recovery and Purification Unit – view 2"
       },
       {
-        "src": "/images/services/equipment/sh-6300n/03.png",
-        "alt": "SH-6300N Mobile SF6 Recovery and Purification Unit – view 3"
+        "src": "/images/services/equipment/eqh605/03.png",
+        "alt": "EQH605 Mobile SF6 Recovery and Purification Unit – view 3"
       }
     ],
     "keySpecifications": [
@@ -2659,7 +2659,7 @@
     "overview": [
       {
         "type": "paragraph",
-        "text": "The SH-6300N Mobile SF6 Recovery and Purification Unit combines gas handling and deep purification in one mobile system. Maintenance teams can evacuate SF6-filled equipment, recover gas into the storage system or external cylinders, purify recovered gas and refill equipment using the same unit. PLC control coordinates these functions, and the touchscreen displays vacuum readings during evacuation."
+        "text": "The EQH605 Mobile SF6 Recovery and Purification Unit combines gas handling and deep purification in one mobile system. Maintenance teams can evacuate SF6-filled equipment, recover gas into the storage system or external cylinders, purify recovered gas and refill equipment using the same unit. PLC control coordinates these functions, and the touchscreen displays vacuum readings during evacuation."
       },
       {
         "type": "heading",
@@ -2780,11 +2780,11 @@
     "specificationNotes": [],
     "faqs": [
       {
-        "question": "Can the SH-6300N recover SF6 directly into external cylinders?",
+        "question": "Can the EQH605 recover SF6 directly into external cylinders?",
         "answer": "Yes. The unit supports recovery into its storage system or external cylinders. Confirm the cylinder connection and permitted filling mass before operation."
       },
       {
-        "question": "How does the SH-6300N purify recovered SF6?",
+        "question": "How does the EQH605 purify recovered SF6?",
         "answer": "The filtration system removes moisture, decomposition products and solid particles. The adjustable distillation tower provides deeper purification before storage or reuse."
       },
       {
@@ -2802,7 +2802,7 @@
     ],
     "categorySlug": "recovery-treatment",
     "categoryOrder": 9,
-    "cardImage": "/images/services/equipment/sh-6300n/01-card.png"
+    "cardImage": "/images/services/equipment/eqh605/01-card.png"
   },
   {
     "slug": "sv-s",
