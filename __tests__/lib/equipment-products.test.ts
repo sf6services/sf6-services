@@ -7,14 +7,14 @@ import {
   getEquipmentBySlug,
 } from "@/lib/equipment-products";
 
-describe("Equipment 25-product catalog integrity", () => {
-  it("contains all 25 unique products matching the final model lineup", () => {
-    expect(equipmentProducts).toHaveLength(25);
+describe("Equipment 26-product catalog integrity", () => {
+  it("contains all 26 unique products matching the final model lineup", () => {
+    expect(equipmentProducts).toHaveLength(26);
 
     const slugs = equipmentProducts.map((p) => p.slug);
     const models = equipmentProducts.map((p) => p.model);
-    expect(new Set(slugs).size).toBe(25);
-    expect(new Set(models).size).toBe(25);
+    expect(new Set(slugs).size).toBe(26);
+    expect(new Set(models).size).toBe(26);
 
     const expectedModels = [
       "SR-S10",
@@ -27,6 +27,7 @@ describe("Equipment 25-product catalog integrity", () => {
       "EQH603",
       "EQH604",
       "EQH605",
+      "EQR058",
       "SV-S",
       "SF-JFC+",
       "SF-AS2",

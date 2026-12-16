@@ -343,7 +343,7 @@
       }
     ],
     "categorySlug": "evacuation-refilling",
-    "categoryOrder": 11,
+    "categoryOrder": 12,
     "cardImage": "/images/services/equipment/sf-jfc-plus/01-card.png"
   },
   {
@@ -567,7 +567,7 @@
       }
     ],
     "categorySlug": "gas-analysis",
-    "categoryOrder": 15,
+    "categoryOrder": 16,
     "cardImage": "/images/services/equipment/sa-914/01-card.png"
   },
   {
@@ -740,7 +740,7 @@
       }
     ],
     "categorySlug": "leak-detection",
-    "categoryOrder": 17,
+    "categoryOrder": 18,
     "cardImage": "/images/services/equipment/ld-32/01-card.png"
   },
   {
@@ -1005,7 +1005,7 @@
       }
     ],
     "categorySlug": "leak-detection",
-    "categoryOrder": 18,
+    "categoryOrder": 19,
     "cardImage": "/images/services/equipment/lm-1000/01-card.png"
   },
   {
@@ -1168,7 +1168,7 @@
       }
     ],
     "categorySlug": "density-monitoring",
-    "categoryOrder": 22,
+    "categoryOrder": 23,
     "cardImage": "/images/services/equipment/sd-1100p/01-card.png"
   },
   {
@@ -2070,7 +2070,7 @@
       }
     ],
     "categorySlug": "recovery-treatment",
-    "categoryOrder": 7,
+    "categoryOrder": 5,
     "cardImage": "/images/services/equipment/eqh603/01-card.png"
   },
   {
@@ -2234,7 +2234,7 @@
       }
     ],
     "categorySlug": "recovery-treatment",
-    "categoryOrder": 8,
+    "categoryOrder": 6,
     "cardImage": "/images/services/equipment/eqh604/01-card.png"
   },
   {
@@ -2430,7 +2430,7 @@
       }
     ],
     "categorySlug": "recovery-treatment",
-    "categoryOrder": 5,
+    "categoryOrder": 7,
     "cardImage": "/images/services/equipment/eqh601/01-card.png"
   },
   {
@@ -2614,7 +2614,7 @@
       }
     ],
     "categorySlug": "recovery-treatment",
-    "categoryOrder": 6,
+    "categoryOrder": 8,
     "cardImage": "/images/services/equipment/eqh602/01-card.png"
   },
   {
@@ -2803,6 +2803,223 @@
     "categorySlug": "recovery-treatment",
     "categoryOrder": 9,
     "cardImage": "/images/services/equipment/eqh605/01-card.png"
+  },
+  {
+    "slug": "eqr058",
+    "model": "EQR058",
+    "name": "Modular SF6 Gas Recovery Unit",
+    "category": "Recovery & treatment",
+    "tag": "Modular Design · Oil-Free Recovery · External Cylinder Storage",
+    "summary": "A modular SF6 gas recovery and refilling unit designed for restricted-access substations, remote sites, and switchgear maintenance.",
+    "images": [
+      {
+        "src": "/images/services/equipment/eqr058/01.png",
+        "alt": "EQR058 Modular SF6 Gas Recovery Unit"
+      },
+      {
+        "src": "/images/services/equipment/eqr058/02.png",
+        "alt": "EQR058 Modular SF6 Gas Recovery Unit – view 2"
+      }
+    ],
+    "keySpecifications": [
+      {
+        "name": "Combined recovery rate",
+        "value": "8 m³/h"
+      },
+      {
+        "name": "Final compressor pressure",
+        "value": "50 bar"
+      },
+      {
+        "name": "Scroll pump pumping speed",
+        "value": "7.2 m³/h"
+      },
+      {
+        "name": "Ultimate vacuum",
+        "value": "≤1 mbar"
+      },
+      {
+        "name": "Particle filtration rating",
+        "value": "≤1 μm"
+      }
+    ],
+    "overview": [
+      {
+        "type": "paragraph",
+        "text": "The EQR058 recovers SF6 from electrical equipment and compresses the gas into external cylinders. Technicians can separate the modules for transportation through restricted access routes and assemble them at the work site. The unit combines two oil-free compressors, a vacuum compressor, and mechanical refrigeration to support positive- and negative-pressure recovery. It also supports gas refilling through the specified external connections."
+      }
+    ],
+    "applications": [
+      "SF6-filled switchgear (10–40.5 kV).",
+      "Porcelain-column circuit breakers (72.5–220 kV and 500 kV).",
+      "SF6 recovery and refilling for 110 kV gas-insulated switchgear (GIS).",
+      "Indoor substations and remote sites with difficult equipment access.",
+      "Technical demonstrations and personnel training."
+    ],
+    "features": [
+      "Detachable modular construction for easier transport and on-site assembly.",
+      "Individual modules can operate separately or as part of the assembled unit, as appropriate to the task.",
+      "Dual oil-free compressors and two-stage positive- and negative-pressure recovery.",
+      "Mechanical refrigeration assists recovery in warm environments within the specified operating conditions.",
+      "Inlet and outlet pressure gauges display recovery pressure.",
+      "Solid-particle filtration.",
+      "Gas compression and storage in external cylinders."
+    ],
+    "specificationGroups": [
+      {
+        "title": "Recovery, Vacuum & Cooling",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Oil-free compressor recovery rate",
+            "8 m³/h (combined); 4 m³/h per compressor"
+          ],
+          [
+            "Final compressor pressure",
+            "50 bar"
+          ],
+          [
+            "Oil-free scroll pump pumping speed",
+            "7.2 m³/h"
+          ],
+          [
+            "Ultimate vacuum",
+            "≤1 mbar"
+          ],
+          [
+            "Filter",
+            "Solid-particle filter"
+          ],
+          [
+            "Particle filtration rating",
+            "≤1 μm"
+          ],
+          [
+            "Cooling method",
+            "Mechanical refrigeration"
+          ],
+          [
+            "Cooling system rating",
+            "1.5P (source designation)"
+          ],
+          [
+            "Inlet pressure gauge range",
+            "-1 to 10 bar"
+          ],
+          [
+            "Outlet pressure gauge range",
+            "0 to 70 bar"
+          ],
+          [
+            "Vacuum gauge range",
+            "-1 to 1 bar"
+          ]
+        ]
+      },
+      {
+        "title": "Connections, Power & Operating Limits",
+        "headers": [
+          "Parameter name",
+          "Parameter value"
+        ],
+        "rows": [
+          [
+            "Recovery hose",
+            "DN13 × 10 m; DN20 self-sealing coupling at one end, ball valve and cylinder connection at the other"
+          ],
+          [
+            "Refilling hose",
+            "DN13 × 3 m; DN20 self-sealing coupling at one end, ball valve and cylinder connection at the other"
+          ],
+          [
+            "Power supply",
+            "Three-phase, five-wire, AC 380 V, 50 Hz"
+          ],
+          [
+            "Rated power",
+            "5 kW"
+          ],
+          [
+            "Annual leakage rate",
+            "≤1% (manual specification)"
+          ],
+          [
+            "Operating ambient temperature",
+            "-10 to +40 °C"
+          ],
+          [
+            "Relative humidity",
+            "<85%, non-condensing"
+          ],
+          [
+            "Dimensions (L × W × H)",
+            "1180 × 630 × 970 mm"
+          ],
+          [
+            "Total equipment weight",
+            "Approx. 230 kg"
+          ]
+        ]
+      },
+      {
+        "title": "Module Weights",
+        "headers": [
+          "Module",
+          "Weight"
+        ],
+        "rows": [
+          [
+            "Compressor module 1",
+            "58 kg"
+          ],
+          [
+            "Compressor module 2",
+            "56 kg"
+          ],
+          [
+            "Refrigeration module",
+            "55.4 kg"
+          ],
+          [
+            "Vacuum compressor module",
+            "36.85 kg"
+          ],
+          [
+            "Electrical cabinet",
+            "20.65 kg"
+          ]
+        ]
+      }
+    ],
+    "specificationNotes": [],
+    "faqs": [
+      {
+        "question": "Why use a modular SF6 gas recovery unit?",
+        "answer": "Technicians can transport the modules separately and assemble them at sites where moving a complete recovery unit is difficult."
+      },
+      {
+        "question": "Does the EQR058 have an integrated gas storage tank?",
+        "answer": "No. The unit compresses recovered SF6 into suitable external gas cylinders."
+      },
+      {
+        "question": "Can the unit recover gas under negative pressure?",
+        "answer": "Yes. The vacuum compressor supports negative-pressure recovery after the positive-pressure recovery stage."
+      },
+      {
+        "question": "Can this unit regenerate contaminated SF6 for reuse?",
+        "answer": "The unit provides recovery and solid-particle filtration, not deep purification or regeneration. Gas requiring further treatment must be assessed separately before reuse."
+      },
+      {
+        "question": "What information is needed to select the unit?",
+        "answer": "Confirm the SF6 quantity, gas composition, required recovery time, final pressure, cylinder configuration, and required functions. Compatibility with SF6/N2 and SF6/CF4 mixtures has not been verified."
+      }
+    ],
+    "categorySlug": "recovery-treatment",
+    "categoryOrder": 10,
+    "cardImage": "/images/services/equipment/eqr058/01-card.png"
   },
   {
     "slug": "sv-s",
@@ -3122,7 +3339,7 @@
       }
     ],
     "categorySlug": "evacuation-refilling",
-    "categoryOrder": 10,
+    "categoryOrder": 11,
     "cardImage": "/images/services/equipment/sv-s/01-card.png"
   },
   {
@@ -3316,7 +3533,7 @@
       }
     ],
     "categorySlug": "evacuation-refilling",
-    "categoryOrder": 12,
+    "categoryOrder": 13,
     "cardImage": "/images/services/equipment/sf-as2/01-card.png"
   },
   {
@@ -3514,7 +3731,7 @@
       }
     ],
     "categorySlug": "gas-analysis",
-    "categoryOrder": 13,
+    "categoryOrder": 14,
     "cardImage": "/images/services/equipment/sa-912/01-card.png"
   },
   {
@@ -3743,7 +3960,7 @@
       }
     ],
     "categorySlug": "gas-analysis",
-    "categoryOrder": 14,
+    "categoryOrder": 15,
     "cardImage": "/images/services/equipment/sa-913/01-card.png"
   },
   {
@@ -3946,7 +4163,7 @@
       }
     ],
     "categorySlug": "gas-analysis",
-    "categoryOrder": 16,
+    "categoryOrder": 17,
     "cardImage": "/images/services/equipment/sa-915/01-card.png"
   },
   {
@@ -4119,7 +4336,7 @@
       }
     ],
     "categorySlug": "density-monitoring",
-    "categoryOrder": 19,
+    "categoryOrder": 20,
     "cardImage": "/images/services/equipment/sd-01/01-card.png"
   },
   {
@@ -4292,7 +4509,7 @@
       }
     ],
     "categorySlug": "density-monitoring",
-    "categoryOrder": 20,
+    "categoryOrder": 21,
     "cardImage": "/images/services/equipment/sd-100p/01-card.png"
   },
   {
@@ -4481,7 +4698,7 @@
       }
     ],
     "categorySlug": "density-monitoring",
-    "categoryOrder": 21,
+    "categoryOrder": 22,
     "cardImage": "/images/services/equipment/sd-100pt/01-card.png"
   },
   {
@@ -4648,7 +4865,7 @@
       }
     ],
     "categorySlug": "density-monitoring",
-    "categoryOrder": 23,
+    "categoryOrder": 24,
     "cardImage": "/images/services/equipment/sd-1100p-w/01-card.png"
   },
   {
@@ -4758,7 +4975,7 @@
       }
     ],
     "categorySlug": "connections",
-    "categoryOrder": 24,
+    "categoryOrder": 25,
     "cardImage": "/images/services/equipment/sc-jfp/01-card.png"
   }
 ]
