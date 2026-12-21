@@ -41,6 +41,7 @@ export interface EquipmentProduct {
   tag: string;
   summary: string;
   cardImage: string;
+  brochureUrl?: string;
   images: EquipmentImage[];
   keySpecifications: KeySpecification[];
   overview: OverviewBlock[];

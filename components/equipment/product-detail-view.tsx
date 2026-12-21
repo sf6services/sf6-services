@@ -2,6 +2,7 @@ import Link from "@/components/i18n/link";
 import { ArrowRight } from "lucide-react";
 import type { EquipmentProduct } from "@/lib/equipment-products";
 import { ProductGallery } from "./product-gallery";
+import { BrochureDownloadButton } from "./brochure-download-button";
 
 interface ProductDetailViewProps {
   product: EquipmentProduct;
@@ -104,15 +105,20 @@ export function ProductDetailView({ product }: ProductDetailViewProps) {
               </div>
             )}
 
-            {/* Primary Inquiry CTA */}
-            <div>
+            {/* Primary Inquiry CTA + Data Sheet Download */}
+            <div className="flex flex-wrap items-start gap-3">
               <Link
                 href={inquiryHref}
-                className="inline-flex items-center gap-2 rounded-[6px] bg-[#BA0C2F] px-8 py-4 text-[14px] font-semibold leading-[20px] text-white transition hover:bg-[#960925]"
+                className="inline-flex items-center justify-center gap-2 rounded-[6px] border border-[#BA0C2F] bg-[#BA0C2F] px-8 py-[15px] text-[14px] font-semibold leading-[20px] text-white transition hover:border-[#960925] hover:bg-[#960925]"
               >
                 <span>Enquire About {product.model}</span>
                 <ArrowRight className="h-4 w-4 shrink-0" />
               </Link>
+
+              <BrochureDownloadButton
+                model={product.model}
+                brochureUrl={product.brochureUrl}
+              />
             </div>
           </div>
         </section>
