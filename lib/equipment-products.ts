@@ -42,6 +42,7 @@ export interface EquipmentProduct {
   summary: string;
   cardImage: string;
   brochureUrl?: string;
+  brochureFileName?: string;
   images: EquipmentImage[];
   keySpecifications: KeySpecification[];
   overview: OverviewBlock[];

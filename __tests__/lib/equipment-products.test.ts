@@ -72,7 +72,16 @@ describe("Equipment 26-product catalog integrity", () => {
     }
   });
 
-  it("ensures every product has valid category and existing image files on disk", () => {
+  it("matches SD-1100P (Wired) and SD-1100P-W (Battery-Powered Wireless) correctly", () => {
+    const wired = getEquipmentBySlug("sd-1100p");
+    const wireless = getEquipmentBySlug("sd-1100p-w");
+    expect(wired?.name).toBe("Wired SF6 Gas Density Sensor");
+    expect(wired?.images).toHaveLength(4);
+    expect(wireless?.name).toBe("Battery-Powered Wireless SF6 Gas Density Sensor");
+    expect(wireless?.images).toHaveLength(2);
+  });
+
+  it("ensures every product has valid category, existing image files, and PDF brochure on disk", () => {
     const validCatSlugs = new Set(equipmentCategories.map((c) => c.slug));
     for (const product of equipmentProducts) {
       expect(validCatSlugs.has(product.categorySlug)).toBe(true);
@@ -83,6 +92,10 @@ describe("Equipment 26-product catalog integrity", () => {
       for (const img of product.images) {
         expect(existsSync(join(process.cwd(), "public", img.src))).toBe(true);
       }
+      expect(product.brochureUrl).toBe(`/brochures/${product.slug}.pdf`);
+      expect(
+        existsSync(join(process.cwd(), "public", product.brochureUrl!))
+      ).toBe(true);
     }
   });
 });

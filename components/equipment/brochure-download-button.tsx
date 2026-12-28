@@ -6,6 +6,7 @@ import { Download } from "lucide-react";
 interface BrochureDownloadButtonProps {
   model: string;
   brochureUrl?: string;
+  brochureFileName?: string;
 }
 
 const secondaryButtonClass =
@@ -14,6 +15,7 @@ const secondaryButtonClass =
 export function BrochureDownloadButton({
   model,
   brochureUrl,
+  brochureFileName,
 }: BrochureDownloadButtonProps) {
   const [showPendingNotice, setShowPendingNotice] = useState(false);
 
@@ -21,9 +23,7 @@ export function BrochureDownloadButton({
     return (
       <a
         href={brochureUrl}
-        download
-        target="_blank"
-        rel="noopener noreferrer"
+        download={brochureFileName || true}
         className={secondaryButtonClass}
       >
         <Download className="h-4 w-4 shrink-0" aria-hidden="true" />

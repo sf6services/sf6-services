@@ -118,6 +118,7 @@ export function ProductDetailView({ product }: ProductDetailViewProps) {
               <BrochureDownloadButton
                 model={product.model}
                 brochureUrl={product.brochureUrl}
+                brochureFileName={product.brochureFileName}
               />
             </div>
           </div>

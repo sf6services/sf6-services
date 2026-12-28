@@ -179,7 +179,9 @@
     ],
     "categorySlug": "recovery-treatment",
     "categoryOrder": 0,
-    "cardImage": "/images/services/equipment/sr-s10/01-card.png"
+    "cardImage": "/images/services/equipment/sr-s10/01-card.png",
+    "brochureUrl": "/brochures/sr-s10.pdf",
+    "brochureFileName": "SR-S10 Portable SF6 Gas Recovery Unit.pdf"
   },
   {
     "slug": "sf-jfc-plus",
@@ -344,7 +346,9 @@
     ],
     "categorySlug": "evacuation-refilling",
     "categoryOrder": 12,
-    "cardImage": "/images/services/equipment/sf-jfc-plus/01-card.png"
+    "cardImage": "/images/services/equipment/sf-jfc-plus/01-card.png",
+    "brochureUrl": "/brochures/sf-jfc-plus.pdf",
+    "brochureFileName": "SF-JFC+ Mobile SF6 Gas Filling Unit.pdf"
   },
   {
     "slug": "sa-914",
@@ -568,7 +572,9 @@
     ],
     "categorySlug": "gas-analysis",
     "categoryOrder": 16,
-    "cardImage": "/images/services/equipment/sa-914/01-card.png"
+    "cardImage": "/images/services/equipment/sa-914/01-card.png",
+    "brochureUrl": "/brochures/sa-914.pdf",
+    "brochureFileName": "SA-914 SF6 Gas Comprehensive Analyzer (8-in-1).pdf"
   },
   {
     "slug": "ld-32",
@@ -741,7 +747,9 @@
     ],
     "categorySlug": "leak-detection",
     "categoryOrder": 18,
-    "cardImage": "/images/services/equipment/ld-32/01-card.png"
+    "cardImage": "/images/services/equipment/ld-32/01-card.png",
+    "brochureUrl": "/brochures/ld-32.pdf",
+    "brochureFileName": "LD-32 Portable SF6 Infrared Leak Detector.pdf"
   },
   {
     "slug": "lm-1000",
@@ -1006,23 +1014,33 @@
     ],
     "categorySlug": "leak-detection",
     "categoryOrder": 19,
-    "cardImage": "/images/services/equipment/lm-1000/01-card.png"
+    "cardImage": "/images/services/equipment/lm-1000/01-card.png",
+    "brochureUrl": "/brochures/lm-1000.pdf",
+    "brochureFileName": "LM-1000 SF6 Gas Leakage Online Monitoring and Alarm System.pdf"
   },
   {
     "slug": "sd-1100p",
     "model": "SD-1100P",
-    "name": "Battery-Powered Wireless SF6 Gas Density Sensor",
+    "name": "Wired SF6 Gas Density Sensor",
     "category": "Density monitoring",
-    "tag": "LoRa Communication · Battery Powered",
-    "summary": "Battery-powered LoRa sensor for monitoring SF6 gas density, pressure, and temperature.",
+    "tag": "RS-485 Output · Wired Monitoring",
+    "summary": "Wired RS-485 sensor for monitoring SF6 gas density, pressure, and temperature.",
     "images": [
       {
         "src": "/images/services/equipment/sd-1100p/01.png",
-        "alt": "SD-1100P Battery-Powered Wireless SF6 Gas Density Sensor"
+        "alt": "SD-1100P Wired SF6 Gas Density Sensor"
       },
       {
         "src": "/images/services/equipment/sd-1100p/02.png",
-        "alt": "SD-1100P Battery-Powered Wireless SF6 Gas Density Sensor – view 2"
+        "alt": "SD-1100P Wired SF6 Gas Density Sensor – view 2"
+      },
+      {
+        "src": "/images/services/equipment/sd-1100p/03.png",
+        "alt": "SD-1100P Wired SF6 Gas Density Sensor – view 3"
+      },
+      {
+        "src": "/images/services/equipment/sd-1100p/04.png",
+        "alt": "SD-1100P Wired SF6 Gas Density Sensor – view 4"
       }
     ],
     "keySpecifications": [
@@ -1040,17 +1058,17 @@
       },
       {
         "name": "Communication",
-        "value": "LoRa wireless transmission"
+        "value": "RS-485 wired output"
       }
     ],
     "overview": [
       {
         "type": "paragraph",
-        "text": "The SD-1100P Battery-Powered Wireless SF6 Gas Density Sensor monitors SF6 gas density, pressure, and temperature in high-voltage electrical equipment. It combines pressure and temperature measurement units and applies temperature compensation. The connected monitoring platform can display trends and generate abnormal-condition alarms."
+        "text": "The SD-1100P Wired SF6 Gas Density Sensor monitors SF6 gas density, pressure, and temperature in high-voltage electrical equipment. It combines pressure and temperature measurement units and applies temperature compensation. The connected monitoring platform can display trends and generate abnormal-condition alarms."
       },
       {
         "type": "paragraph",
-        "text": "LoRa communication provides a stated transmission distance of 300–500 m, with relay extension available. The sensor is battery-powered, with a stated battery service life of five years. Site conditions and receiver placement affect wireless coverage."
+        "text": "The sensor transmits measurement data through an RS-485 wired interface. It has no battery."
       }
     ],
     "applications": [
@@ -1082,7 +1100,7 @@
           ],
           [
             "Communication method",
-            "LoRa wireless transmission"
+            "RS-485 wired output"
           ],
           [
             "Pressure measurement range",
@@ -1138,12 +1156,8 @@
             "SF6, SF6/N2, SF6/CF4"
           ],
           [
-            "Wireless transmission distance",
-            "300–500 m; relay extension available"
-          ],
-          [
-            "Battery service life",
-            "5 years"
+            "Battery",
+            "None"
           ]
         ]
       }
@@ -1156,7 +1170,7 @@
       },
       {
         "question": "How are readings transmitted?",
-        "answer": "Through LoRa wireless communication to a compatible receiving system."
+        "answer": "Through an RS-485 wired interface."
       },
       {
         "question": "Can it monitor SF6 gas mixtures?",
@@ -1169,7 +1183,9 @@
     ],
     "categorySlug": "density-monitoring",
     "categoryOrder": 23,
-    "cardImage": "/images/services/equipment/sd-1100p/01-card.png"
+    "cardImage": "/images/services/equipment/sd-1100p/01-card.png",
+    "brochureUrl": "/brochures/sd-1100p.pdf",
+    "brochureFileName": "SD-1100P Wired SF6 Gas Density Sensor.pdf"
   },
   {
     "slug": "eqr050",
@@ -1333,7 +1349,9 @@
     ],
     "categorySlug": "recovery-treatment",
     "categoryOrder": 1,
-    "cardImage": "/images/services/equipment/eqr050/01-card.png"
+    "cardImage": "/images/services/equipment/eqr050/01-card.png",
+    "brochureUrl": "/brochures/eqr050.pdf",
+    "brochureFileName": "EQR050 SF6 Gas Recovery and Filling Equipment.pdf"
   },
   {
     "slug": "eqr052",
@@ -1518,7 +1536,9 @@
     ],
     "categorySlug": "recovery-treatment",
     "categoryOrder": 2,
-    "cardImage": "/images/services/equipment/eqr052/01-card.png"
+    "cardImage": "/images/services/equipment/eqr052/01-card.png",
+    "brochureUrl": "/brochures/eqr052.pdf",
+    "brochureFileName": "EQR052 SF6 Gas Recycling and Filling Equipment.pdf"
   },
   {
     "slug": "eqr053",
@@ -1703,7 +1723,9 @@
     ],
     "categorySlug": "recovery-treatment",
     "categoryOrder": 3,
-    "cardImage": "/images/services/equipment/eqr053/01-card.png"
+    "cardImage": "/images/services/equipment/eqr053/01-card.png",
+    "brochureUrl": "/brochures/eqr053.pdf",
+    "brochureFileName": "EQR053 Large-Scale SF6 Gas Recovery and Filling Equipment.pdf"
   },
   {
     "slug": "sp-50h",
@@ -1912,7 +1934,9 @@
     ],
     "categorySlug": "recovery-treatment",
     "categoryOrder": 4,
-    "cardImage": "/images/services/equipment/sp-50h/01-card.png"
+    "cardImage": "/images/services/equipment/sp-50h/01-card.png",
+    "brochureUrl": "/brochures/sp-50h.pdf",
+    "brochureFileName": "SP-50H Live-Line SF6 Gas Purification System.pdf"
   },
   {
     "slug": "eqh603",
@@ -2071,7 +2095,9 @@
     ],
     "categorySlug": "recovery-treatment",
     "categoryOrder": 5,
-    "cardImage": "/images/services/equipment/eqh603/01-card.png"
+    "cardImage": "/images/services/equipment/eqh603/01-card.png",
+    "brochureUrl": "/brochures/eqh603.pdf",
+    "brochureFileName": "EQH603 UHV GIS SF6 Gas Handling System.pdf"
   },
   {
     "slug": "eqh604",
@@ -2235,7 +2261,9 @@
     ],
     "categorySlug": "recovery-treatment",
     "categoryOrder": 6,
-    "cardImage": "/images/services/equipment/eqh604/01-card.png"
+    "cardImage": "/images/services/equipment/eqh604/01-card.png",
+    "brochureUrl": "/brochures/eqh604.pdf",
+    "brochureFileName": "EQH604 Integrated Mobile SF6 Service Workstation.pdf"
   },
   {
     "slug": "eqh601",
@@ -2431,7 +2459,9 @@
     ],
     "categorySlug": "recovery-treatment",
     "categoryOrder": 7,
-    "cardImage": "/images/services/equipment/eqh601/01-card.png"
+    "cardImage": "/images/services/equipment/eqh601/01-card.png",
+    "brochureUrl": "/brochures/eqh601.pdf",
+    "brochureFileName": "EQH601 Centralized SF6 Recovery and Treatment System.pdf"
   },
   {
     "slug": "eqh602",
@@ -2615,7 +2645,9 @@
     ],
     "categorySlug": "recovery-treatment",
     "categoryOrder": 8,
-    "cardImage": "/images/services/equipment/eqh602/01-card.png"
+    "cardImage": "/images/services/equipment/eqh602/01-card.png",
+    "brochureUrl": "/brochures/eqh602.pdf",
+    "brochureFileName": "EQH602 SF6 Recovery and Rectification System.pdf"
   },
   {
     "slug": "eqh605",
@@ -2802,7 +2834,9 @@
     ],
     "categorySlug": "recovery-treatment",
     "categoryOrder": 9,
-    "cardImage": "/images/services/equipment/eqh605/01-card.png"
+    "cardImage": "/images/services/equipment/eqh605/01-card.png",
+    "brochureUrl": "/brochures/eqh605.pdf",
+    "brochureFileName": "EQH605 Mobile SF6 Recovery and Purification Unit.pdf"
   },
   {
     "slug": "eqr058",
@@ -3019,7 +3053,9 @@
     ],
     "categorySlug": "recovery-treatment",
     "categoryOrder": 10,
-    "cardImage": "/images/services/equipment/eqr058/01-card.png"
+    "cardImage": "/images/services/equipment/eqr058/01-card.png",
+    "brochureUrl": "/brochures/eqr058.pdf",
+    "brochureFileName": "EQR058 Modular SF6 Gas Recovery Unit.pdf"
   },
   {
     "slug": "sv-s",
@@ -3340,7 +3376,9 @@
     ],
     "categorySlug": "evacuation-refilling",
     "categoryOrder": 11,
-    "cardImage": "/images/services/equipment/sv-s/01-card.png"
+    "cardImage": "/images/services/equipment/sv-s/01-card.png",
+    "brochureUrl": "/brochures/sv-s.pdf",
+    "brochureFileName": "SV-S SF6 Vacuum Pumping Equipment.pdf"
   },
   {
     "slug": "sf-as2",
@@ -3534,7 +3572,9 @@
     ],
     "categorySlug": "evacuation-refilling",
     "categoryOrder": 13,
-    "cardImage": "/images/services/equipment/sf-as2/01-card.png"
+    "cardImage": "/images/services/equipment/sf-as2/01-card.png",
+    "brochureUrl": "/brochures/sf-as2.pdf",
+    "brochureFileName": "SF-AS2 Automatic SF6 Gas Filling and Leak Assessment Unit.pdf"
   },
   {
     "slug": "sa-912",
@@ -3732,7 +3772,9 @@
     ],
     "categorySlug": "gas-analysis",
     "categoryOrder": 14,
-    "cardImage": "/images/services/equipment/sa-912/01-card.png"
+    "cardImage": "/images/services/equipment/sa-912/01-card.png",
+    "brochureUrl": "/brochures/sa-912.pdf",
+    "brochureFileName": "SA-912 High-Accuracy SF6 Gas Analyzer.pdf"
   },
   {
     "slug": "sa-913",
@@ -3961,7 +4003,9 @@
     ],
     "categorySlug": "gas-analysis",
     "categoryOrder": 15,
-    "cardImage": "/images/services/equipment/sa-913/01-card.png"
+    "cardImage": "/images/services/equipment/sa-913/01-card.png",
+    "brochureUrl": "/brochures/sa-913.pdf",
+    "brochureFileName": "SA-913 SF6 Gas Analyzer with Pump-Back System.pdf"
   },
   {
     "slug": "sa-915",
@@ -4164,7 +4208,9 @@
     ],
     "categorySlug": "gas-analysis",
     "categoryOrder": 17,
-    "cardImage": "/images/services/equipment/sa-915/01-card.png"
+    "cardImage": "/images/services/equipment/sa-915/01-card.png",
+    "brochureUrl": "/brochures/sa-915.pdf",
+    "brochureFileName": "SA-915 Smart SF6 Gas Analyzer.pdf"
   },
   {
     "slug": "sd-01",
@@ -4337,7 +4383,9 @@
     ],
     "categorySlug": "density-monitoring",
     "categoryOrder": 20,
-    "cardImage": "/images/services/equipment/sd-01/01-card.png"
+    "cardImage": "/images/services/equipment/sd-01/01-card.png",
+    "brochureUrl": "/brochures/sd-01.pdf",
+    "brochureFileName": "SD-01 Electronic SF6 Gas Density Monitor.pdf"
   },
   {
     "slug": "sd-100p",
@@ -4510,7 +4558,9 @@
     ],
     "categorySlug": "density-monitoring",
     "categoryOrder": 21,
-    "cardImage": "/images/services/equipment/sd-100p/01-card.png"
+    "cardImage": "/images/services/equipment/sd-100p/01-card.png",
+    "brochureUrl": "/brochures/sd-100p.pdf",
+    "brochureFileName": "SD-100P SF6 Gas Density Monitor.pdf"
   },
   {
     "slug": "sd-100pt",
@@ -4699,31 +4749,25 @@
     ],
     "categorySlug": "density-monitoring",
     "categoryOrder": 22,
-    "cardImage": "/images/services/equipment/sd-100pt/01-card.png"
+    "cardImage": "/images/services/equipment/sd-100pt/01-card.png",
+    "brochureUrl": "/brochures/sd-100pt.pdf",
+    "brochureFileName": "SD-100PT SF6 Gas Density Monitor with Remote Transmission.pdf"
   },
   {
     "slug": "sd-1100p-w",
     "model": "SD-1100P-W",
-    "name": "Wired SF6 Gas Density Sensor",
+    "name": "Battery-Powered Wireless SF6 Gas Density Sensor",
     "category": "Density monitoring",
-    "tag": "RS-485 Output · Wired Monitoring",
-    "summary": "Wired RS-485 sensor for monitoring SF6 gas density, pressure, and temperature.",
+    "tag": "LoRa Communication · Battery Powered",
+    "summary": "Battery-powered LoRa sensor for monitoring SF6 gas density, pressure, and temperature.",
     "images": [
       {
         "src": "/images/services/equipment/sd-1100p-w/01.png",
-        "alt": "SD-1100P-W Wired SF6 Gas Density Sensor"
+        "alt": "SD-1100P-W Battery-Powered Wireless SF6 Gas Density Sensor"
       },
       {
         "src": "/images/services/equipment/sd-1100p-w/02.png",
-        "alt": "SD-1100P-W Wired SF6 Gas Density Sensor – view 2"
-      },
-      {
-        "src": "/images/services/equipment/sd-1100p-w/03.png",
-        "alt": "SD-1100P-W Wired SF6 Gas Density Sensor – view 3"
-      },
-      {
-        "src": "/images/services/equipment/sd-1100p-w/04.png",
-        "alt": "SD-1100P-W Wired SF6 Gas Density Sensor – view 4"
+        "alt": "SD-1100P-W Battery-Powered Wireless SF6 Gas Density Sensor – view 2"
       }
     ],
     "keySpecifications": [
@@ -4741,17 +4785,17 @@
       },
       {
         "name": "Communication",
-        "value": "RS-485 wired output"
+        "value": "LoRa wireless transmission"
       }
     ],
     "overview": [
       {
         "type": "paragraph",
-        "text": "The SD-1100P-W Wired SF6 Gas Density Sensor monitors SF6 gas density, pressure, and temperature in high-voltage electrical equipment. It combines pressure and temperature measurement units and applies temperature compensation. The connected monitoring platform can display trends and generate abnormal-condition alarms."
+        "text": "The SD-1100P-W Battery-Powered Wireless SF6 Gas Density Sensor monitors SF6 gas density, pressure, and temperature in high-voltage electrical equipment. It combines pressure and temperature measurement units and applies temperature compensation. The connected monitoring platform can display trends and generate abnormal-condition alarms."
       },
       {
         "type": "paragraph",
-        "text": "The sensor transmits measurement data through an RS-485 wired interface. It has no battery."
+        "text": "LoRa communication provides a stated transmission distance of 300–500 m, with relay extension available. The sensor is battery-powered, with a stated battery service life of five years. Site conditions and receiver placement affect wireless coverage."
       }
     ],
     "applications": [
@@ -4783,7 +4827,7 @@
           ],
           [
             "Communication method",
-            "RS-485 wired output"
+            "LoRa wireless transmission"
           ],
           [
             "Pressure measurement range",
@@ -4839,8 +4883,12 @@
             "SF6, SF6/N2, SF6/CF4"
           ],
           [
-            "Battery",
-            "None"
+            "Wireless transmission distance",
+            "300–500 m; relay extension available"
+          ],
+          [
+            "Battery service life",
+            "5 years"
           ]
         ]
       }
@@ -4853,7 +4901,7 @@
       },
       {
         "question": "How are readings transmitted?",
-        "answer": "Through an RS-485 wired interface."
+        "answer": "Through LoRa wireless communication to a compatible receiving system."
       },
       {
         "question": "Can it monitor SF6 gas mixtures?",
@@ -4866,7 +4914,9 @@
     ],
     "categorySlug": "density-monitoring",
     "categoryOrder": 24,
-    "cardImage": "/images/services/equipment/sd-1100p-w/01-card.png"
+    "cardImage": "/images/services/equipment/sd-1100p-w/01-card.png",
+    "brochureUrl": "/brochures/sd-1100p-w.pdf",
+    "brochureFileName": "SD-1100P-W Battery-Powered Wireless SF6 Gas Density Sensor.pdf"
   },
   {
     "slug": "sc-jfp",
@@ -4976,6 +5026,8 @@
     ],
     "categorySlug": "connections",
     "categoryOrder": 25,
-    "cardImage": "/images/services/equipment/sc-jfp/01-card.png"
+    "cardImage": "/images/services/equipment/sc-jfp/01-card.png",
+    "brochureUrl": "/brochures/sc-jfp.pdf",
+    "brochureFileName": "SC-JFP SF6 Filling and Pressure Control Set.pdf"
   }
 ]
